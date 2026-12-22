@@ -202,9 +202,9 @@
     <li>titleLaUne->la</li>
     <li>titleLaUne->une</li>
     <li>titleLaUne-></li>
-    <li>title->[story] de [storyLeUn] [Character]</li>
+    <li>title->[story] {replace: de [storyLeUn] [Character]; "de le a"-"de l'a"; "de le e"-"de l'e"; "de le hip"-"de l'hip"; "de le hist"-"de l'hist"; "de le homm"-"de l'homm"; "de le hy"-"de l'hy"; "de le i"-"de l'i"; "de le o"-"de l'o"; "de le â"-"de l'â"; "de le é"-"de l'é"; "de le ê"-"de l'ê"; "de le "-"du "}</li>
     <li>title->[story] de [storyLaUne] [Character_Feminine]</li>
-    <li>title->[objectAnyAll] de [storyLeUn] [Character]</li>
+    <li>title->[objectAnyAll] {replace: de [storyLeUn] [Character]; "de le a"-"de l'a"; "de le e"-"de l'e"; "de le hip"-"de l'hip"; "de le hist"-"de l'hist"; "de le homm"-"de l'homm"; "de le hy"-"de l'hy"; "de le i"-"de l'i"; "de le o"-"de l'o"; "de le â"-"de l'â"; "de le é"-"de l'é"; "de le ê"-"de l'ê"; "de le "-"du "}</li>
     <li>title->[objectAnyAll] de [storyLaUne] [Character_Feminine]</li>
     <li>title->[titleLeUn] [Character] [placeMasculine]</li>
     <li>title->[titleLaUne] [Character_Feminine] [placeMasculine]</li>
@@ -229,9 +229,9 @@
     <li>titleNaked->[titleNakedlaUne] [ConceptAny_Feminine]</li>
     <li>titleNaked->[titleNakedLeUn] [ConceptAny_Masculine] [adjective]</li>
     <li>titleNaked->[titleNakedlaUne] [ConceptAny_Feminine] [adjectiveFeminine]</li>
-    <li>titleNaked->[ConceptAny] [linkageMasculine] [ConceptAny_Masculine]</li>
-    <li>titleNaked->[titleNakedLeUn] [ConceptAny_Masculine] [linkageMasculine] [ConceptAny_Masculine]</li>
-    <li>titleNaked->[titleNakedlaUne] [ConceptAny_Feminine] [linkageMasculine] [ConceptAny_Masculine]</li>
+    <li>titleNaked->[ConceptAny] {replace: [linkageMasculine] [ConceptAny_Masculine]; "de le a"-"de l'a"; "de le e"-"de l'e"; "de le i"-"de l'i"; "de le é"-"de l'é"; "de le "-"du "}</li>
+    <li>titleNaked->[titleNakedLeUn] [ConceptAny_Masculine] {replace: [linkageMasculine] [ConceptAny_Masculine]; "de le a"-"de l'a"; "de le e"-"de l'e"; "de le i"-"de l'i"; "de le é"-"de l'é"; "de le "-"du "}</li>
+    <li>titleNaked->[titleNakedlaUne] [ConceptAny_Feminine] {replace: [linkageMasculine] [ConceptAny_Masculine]; "de le a"-"de l'a"; "de le e"-"de l'e"; "de le i"-"de l'i"; "de le é"-"de l'é"; "de le "-"du "}</li>
     <li>titleNaked->[ConceptAny] [linkageFeminine] [ConceptAny_Feminine]</li>
     <li>titleNaked->[titleNakedLeUn] [ConceptAny_Masculine] [linkageFeminine] [ConceptAny_Feminine]</li>
     <li>titleNaked->[titleNakedlaUne] [ConceptAny_Feminine] [linkageFeminine] [ConceptAny_Feminine]</li>
@@ -248,7 +248,7 @@
     <li>titleNaked->[titleNakedLeUn] [ConceptAny_Masculine] [placePlural]</li>
     <li>titleNaked->[titleNakedlaUne] [ConceptAny_Feminine] [placePlural]</li>
     <li>titleNaked->[objectAnyAll] [linkageFeminine] [ConceptAny_Feminine]</li>
-    <li>titleNaked->[objectAnyAll] [linkageMasculine] [ConceptAny_Masculine]</li>
+    <li>titleNaked->[objectAnyAll] {replace: [linkageMasculine] [ConceptAny_Masculine]; "de le a"-"de l'a"; "de le e"-"de l'e"; "de le i"-"de l'i"; "de le é"-"de l'é"; "de le "-"du "}</li>
     <li>objectAnyAll->[objectAnyMasculine]</li>
     <li>objectAnyAll->[objectAnyFeminine]</li>
     <li>objectAnyMasculine->Le [Game]</li>
@@ -272,12 +272,12 @@
     <li>proche->aux abords</li>
     <li>proche->à proximité</li>
     <li>linkagePlaceMasculine->dans le</li>
-    <li>linkagePlaceMasculine->au</li>
+    <li>linkagePlaceMasculine->à le</li>
     <li>linkagePlaceMasculine->[proche] de le</li>
     <li>linkagePlaceFeminine->dans la</li>
     <li>linkagePlaceFeminine->à la</li>
     <li>linkagePlaceFeminine->[proche] de la</li>
-    <li>placeMasculine(p=25)->[linkagePlaceMasculine] [TerrainFeature]</li>
+    <li>placeMasculine(p=25)->{replace: [linkagePlaceMasculine] [TerrainFeature]; "de le a"-"de l'a"; "de le o"-"de l'o"; "de le é"-"de l'é"; "de le "-"du "}</li>
     <li>placeFeminine(p=25)->[linkagePlaceFeminine] [TerrainFeature_Feminine]</li>
     <!--placeMasculine-->
     <li>placeMasculine->[placeMasculine_DPA]</li>

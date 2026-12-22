@@ -123,9 +123,9 @@
   <NamerFactionPirate.rulePack.rulesStrings>
     <li>r_name->les [AnimalBadass_AnyPlural]</li>
     <li>r_name->les Hommes-[AnimalBadass_AnyPlural]</li>
-    <li>r_name->les [AnimalBadass_AnyPlural] de le [ConceptBadass]</li>
+    <li>r_name->les [AnimalBadass_AnyPlural] {replace: de le [ConceptBadass]; "de le a"-"de l'a"; "de le "-"du "}</li>
     <li>r_name->les [AnimalBadass_AnyPlural] de la [ConceptBadass_Feminine]</li>
-    <li>r_name->les [PersonBadass_AnyPlural] de le [ConceptBadass]</li>
+    <li>r_name->les [PersonBadass_AnyPlural] {replace: de le [ConceptBadass]; "de le a"-"de l'a"; "de le "-"du "}</li>
     <li>r_name->les [PersonBadass_AnyPlural] de la [ConceptBadass_Feminine]</li>
     <li>r_name->les [PersonBadass_AnyPlural]</li>
     <li>r_name->les [Enemy_AnyPlural]</li>
@@ -154,8 +154,8 @@
     <li>r_name->les [Enemy_FemPlural] [AdjectiveBadass_FemPlural]</li>
     <li>r_name->les [PersonBadass_Plural] [AdjectiveBadass_Plural]</li>
     <li>r_name->les [PersonBadass_FemPlural] [AdjectiveBadass_FemPlural]</li>
-    <li>r_name->les [PersonAlly]s de [ConceptBadass]</li>
-    <li>r_name->les [PersonAlly]s de [ConceptBadass_Feminine]</li>
+    <li>r_name->les [PersonAlly]s {replace: de le [ConceptBadass]; "de le a"-"de l'a"; "de le "-"du "}</li>
+    <li>r_name->les [PersonAlly]s de la [ConceptBadass_Feminine]</li>
     <li>r_name(p=0.4)->les Mangeurs de [Gore]</li>
     <li>r_name->les [Enemy_AnyPlural] de [NamePerson]</li>
     <li>r_name->les [AnimalBadass_AnyPlural] de [NamePerson]</li>
@@ -181,13 +181,13 @@
   <NamerFactionTribal.rulePack.rulesStrings>
     <li>r_name->[PoliticalUnionTribalAny_Def] [WordTribal_Cap]</li>
     <li>r_name->[PoliticalUnionTribalAny_Def] [WordTribal_Cap]</li>
-    <li>r_name->[PoliticalUnionTribalAny_Def] de le [TerrainFeature] [Color]</li>
+    <li>r_name->[PoliticalUnionTribalAny_Def] {replace: de le [TerrainFeature]; "de le a"-"de l'a"; "de le o"-"de l'o"; "de le é"-"de l'é"; "de le "-"du "} [Color]</li>
     <li>r_name->[PoliticalUnionTribalAny_Def] de la [TerrainFeature_Feminine] [Color_Feminine]</li>
     <li>r_name->[PoliticalUnionTribalAny_Def] des [TerrainFeature_FemPlural] [Color_FemPlural]</li>
     <li>r_name->[PoliticalUnionTribalAny_Def] de [WordTribal_Cap]</li>
     <li>r_name->la [WordTribal_Cap] des [Animal_Plural] [Color_Plural]</li>
     <li>r_name->la [WordTribal_Cap] des [Animal_FemPlural] [Color_FemPlural]</li>
-    <li>r_name->[PoliticalUnionTribalAny_Def] de le [TerrainFeature]</li>
+    <li>r_name->[PoliticalUnionTribalAny_Def] {replace: de le [TerrainFeature]; "de le a"-"de l'a"; "de le o"-"de l'o"; "de le é"-"de l'é"; "de le "-"du "}</li>
     <li>r_name->[PoliticalUnionTribalAny_Def] de la [TerrainFeature_Feminine]</li>
     <li>r_name->[PoliticalUnionTribalAny_Def] des [TerrainFeature_FemPlural]</li>
   </NamerFactionTribal.rulePack.rulesStrings>
@@ -274,18 +274,18 @@
     <li>townname_site_Any->[TerrainFeatureAny]</li>
     <li>townname_site_Any->[CommunityAny]</li>
     <!-- <li>townname_combo->[topicalnoun] [townname_site_Any]</li> -->
-    <li>townname_combo->[townname_site_Any] de le [topicalnoun]</li>
+    <li>townname_combo->[townname_site_Any] {replace: de le [topicalnoun]; "de le a"-"de l'a"; "de le o"-"de l'o"; "de le é"-"de l'é"; "de le œ"-"de l'œ"; "de le "-"du "}</li>
     <li>townname_combo->[townname_site_Any] de la [topicalnoun_Feminine]</li>
     <li>townname_combo->[townname_site_Any] des [topicalnoun_AnyPlural]</li>
-    <li>townname_combo(p=2)->[townname_site_Any] de le [ConceptPositive]</li>
+    <li>townname_combo(p=2)->[townname_site_Any] {replace: de le [ConceptPositive]; "de le a"-"de l'a"; "de le e"-"de l'e"; "de le i"-"de l'i"; "de le "-"du "}</li>
     <li>townname_combo(p=2)->[townname_site_Any] de la [ConceptPositive_Feminine]</li>
     <li>townname_combo(p=2)->[townname_site_Any] [ConceptPositive]</li>
     <li>townname_combo(p=2)->[townname_site_Any] [ConceptPositive_Feminine]</li>
     <li>townname_combo(p=3)->[townname_site_Any] de [Character]</li>
     <li>townname_combo(p=3)->[townname_site_Any] de [Character_Feminine]</li>
     <li>townname_combo(p=3)->[townname_site_Any] des [Character_Plural]</li>
-    <li>townname_near->[nearnameinitial] au [TerrainFeature]</li>
-    <li>townname_near->[nearnameinitial] de le [TerrainFeature]</li>
+    <li>townname_near->[nearnameinitial] à le [TerrainFeature]</li>
+    <li>townname_near->[nearnameinitial] {replace: de le [TerrainFeature]; "de le a"-"de l'a"; "de le o"-"de l'o"; "de le é"-"de l'é"; "de le "-"du "}</li>
     <li>townname_near->[nearnameinitial] sur le [TerrainFeature]</li>
     <li>townname_near->[nearnameinitial] à la [TerrainFeature_Feminine]</li>
     <li>townname_near->[nearnameinitial] de la [TerrainFeature_Feminine]</li>
@@ -371,19 +371,19 @@
     <li>r_name(p=4)->[townname_combo]</li>
     <li>r_name->[townname_wordgen]</li>
     <li>townname_combo->[geography] des [AnimalBadass_AnyPlural]</li>
-    <li>townname_combo->[geography] de le [AnimalBadass]</li>
+    <li>townname_combo->[geography] {replace: de le [AnimalBadass]; "de le a"-"de l'a"; "de le o"-"de l'o"; "de le â"-"de l'â"; "de le "-"du "}</li>
     <li>townname_combo->[geography] de la [AnimalBadass_Feminine]</li>
-    <li>townname_combo->[geography] de le [ConceptBadass]</li>
+    <li>townname_combo->[geography] {replace: de le [ConceptBadass]; "de le a"-"de l'a"; "de le "-"du "}</li>
     <li>townname_combo->[geography] de la [ConceptBadass_Feminine]</li>
     <li>townname_combo->[geography_masc] [PersonBadass]</li>
     <li>townname_combo->[geography_fem] [PersonBadass_Feminine]</li>
     <li>townname_combo->[geography] de [PersonBadassAny]</li>
     <li>townname_combo->[geography] des [PersonBadass_AnyPlural]</li>
-    <li>townname_combo->[geography] de le [Enemy]</li>
+    <li>townname_combo->[geography] {replace: de le [Enemy]; "de le e"-"de l'e"; "de le "-"du "}</li>
     <li>townname_combo->[geography] de la [Enemy_Feminine]</li>
     <li>townname_combo->[geography] des [Enemy_AnyPlural]</li>
     <li>townname_combo->[geography] [EnemyAny]</li>
-    <li>townname_combo->[geography] de le [Weapon]</li>
+    <li>townname_combo->[geography] {replace: de le [Weapon]; "de le a"-"de l'a"; "de le o"-"de l'o"; "de le "-"du "}</li>
     <li>townname_combo->[geography] de la [Weapon_Feminine]</li>
     <li>townname_combo->[geography] des [Weapon_AnyPlural]</li>
     <li>townname_combo->[geography_masc] [ColorBadass]</li>

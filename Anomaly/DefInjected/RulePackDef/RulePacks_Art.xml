@@ -38,14 +38,15 @@
     <li>adjectiveCube->blurry</li>
   -->
   <NamerArtCubeSculpture.rulePack.rulesStrings>
-    <li>r_art_name->[AdjectiveAny]Cube </li>
-    <li>r_art_name->[adjectiveCube]Cube </li>
-    <li>r_art_name->Cube [ConceptAny]</li>
+    <li>r_art_name->cube [AdjectiveAny]</li>
+    <li>r_art_name->cube [adjectiveCube]</li>
+    <li>r_art_name(p=0.5)->cube {replace: de le [ConceptAny_Masculine]; "de le a"-"de l'a"; "de le e"-"de l'e"; "de le i"-"de l'i"; "de le é"-"de l'é"; "de le "-"du "}</li>
+    <li>r_art_name(p=0.5)->cube de la [ConceptAny_Feminine]</li>
     <li>adjectiveCube->affaissé</li>
     <li>adjectiveCube->informe</li>
     <li>adjectiveCube->bosselé</li>
     <li>adjectiveCube->hideux</li>
-    <li>adjectiveCube->mal formé</li>
+    <li>adjectiveCube->malformé</li>
     <li>adjectiveCube->multiple</li>
     <li>adjectiveCube->ravissant</li>
     <li>adjectiveCube->parfait</li>
@@ -99,8 +100,8 @@
     <li>adjectiveUnsettling->otherworldly</li>
   -->
   <NamerArtVoidSculpture.rulePack.rulesStrings>
-    <li>r_art_name->[AdjectiveAngsty]sculpture </li>
-    <li>r_art_name->[adjectiveUnsettling]sculpture </li>
+    <li>r_art_name->sculpture [AdjectiveAngsty_Feminine]</li>
+    <li>r_art_name->sculpture [adjectiveUnsettling]</li>
     <li>adjectiveUnsettling->perturbante</li>
     <li>adjectiveUnsettling->dérangeante</li>
     <li>adjectiveUnsettling->mystérieuse</li>
