@@ -435,8 +435,8 @@
     <li>maybe_authorInfo->\n\n[authorInfo]</li>
     <li>authorInfo->On ignore qui est à l'origine de cette carte.</li>
     <li>authorInfo->La carte a été créée par [ANYPAWN_nameFull], {ANYPAWN_gender ? un : une : un(e)} [ANYPAWN_kind] de [ANYPAWN_factionName].</li>
-    <li>authorInfo->[noteLocation], la carte est signée par [ANYPAWN_nameIndef] {ANYPAWN_gender ? "le [PersonJob]" : la [PersonJob_Feminine] : le/la [PersonJob]}.</li>
-    <li>authorInfo->La carte est accompagnée d'une petite biographie de son auteur, [ANYPAWN_nameIndef] {ANYPAWN_gender ? le : "la " : "le/la "}[ANYPAWN_kind].</li>
+    <li>authorInfo->[noteLocation], la carte est signée par [ANYPAWN_nameIndef] {ANYPAWN_gender ? le [PersonJob] : la [PersonJob_Feminine] : le/la [PersonJob]}.</li>
+    <li>authorInfo->La carte est accompagnée d'une petite biographie de son auteur, [ANYPAWN_nameIndef] {ANYPAWN_gender ? le : la : le/la} [ANYPAWN_kind].</li>
     <li>authorInfo->L'{ANYPAWN_gender ? ancien détenteur : ancienne détentrice : ancien(ne) détenteur(trice)} de cette carte semble avoir été {ANYPAWN_gender ? un dénommé : une dénommée : un(e) dénommé(e)} [ANYPAWN_nameIndef].</li>
     <li>authorInfo->Cette carte a appartenu à {ANYPAWN_gender ? un : une : un(e)} [ANYPAWN_kind] anonyme. Les marques suggèrent qu'[ANYPAWN_pronoun] était membre de [ANYPAWN_factionName].</li>
     <li>has->a</li>

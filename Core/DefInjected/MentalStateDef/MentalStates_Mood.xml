@@ -19,14 +19,14 @@
   <Berserk.beginLetter>{0} est deven{PAWN_gender ? u : ue : u(e)} {PAWN_gender ? fou : folle : fou/folle} furieu{PAWN_gender ? x : se : x/se} ! [PAWN_pronoun] attaque n'importe qui à vue !</Berserk.beginLetter>
   <Berserk.beginLetterLabel>folie furieuse</Berserk.beginLetterLabel>
   <!-- EN: {0}'s berserk rage has come to an end. -->
-  <Berserk.recoveryMessage>{0} s'est calm{0_gender ? é : ée : é(e)}.</Berserk.recoveryMessage>
+  <Berserk.recoveryMessage>{0} s'est calm{PAWN_gender ? é : ée : é(e)}.</Berserk.recoveryMessage>
   
   <!-- EN: berserk -->
   <BerserkPermanent.label>folie furieuse</BerserkPermanent.label>
   <!-- EN: Mental state: Berserk -->
   <BerserkPermanent.baseInspectLine>État mental : Folie furieuse</BerserkPermanent.baseInspectLine>
   <!-- EN: {0} has gone berserk.\n\n[PAWN_pronoun] will attack anyone [PAWN_pronoun] sees. -->
-  <BerserkPermanent.beginLetter>{0} est devenu{0_gender ? " fou" : "e folle"}.\n\n[PAWN_pronoun] attaquera quiconque se présentera sur son passage.</BerserkPermanent.beginLetter>
+  <BerserkPermanent.beginLetter>{0} est {PAWN_gender ? devenu fou : devenue folle : devenu(e) fou(folle)}.\n\n[PAWN_pronoun] attaquera quiconque se présentera sur son passage.</BerserkPermanent.beginLetter>
   <!-- EN: {0}'s berserk rage has come to an end. -->
   <BerserkPermanent.recoveryMessage>La rage furieuse de {0} a pris fin.</BerserkPermanent.recoveryMessage>
   
