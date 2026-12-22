@@ -361,7 +361,7 @@
     <li>PersonalCharacteristicsAny_poss->[PersonalCharacteristic_Any_poss]</li>
     <li>PersonalCharacteristicsAny_poss->[PersonalCharacteristic_AnyPlural_poss]</li>
     <li>PersonalCharacteristic_Any_poss->son [PersonalCharacteristic]</li>
-    <li>PersonalCharacteristic_Any_poss->sa [PersonalCharacteristic_Feminine]</li>
+    <li>PersonalCharacteristic_Any_poss->{replace: sa [PersonalCharacteristic_Feminine]; "sa a"-"son a"; "sa e"-"son e"; "sa é"-"son é"; "sa h"-"son h"; "sa i"-"son i"; "sa o"-"son o"; "sa u"-"son u"}</li>
     <li>PersonalCharacteristic_AnyPlural_poss->ses [PersonalCharacteristic_AnyPlural]</li>
     <!-- NOTE : PersonalCharacteristic(s) -->
     <li>PersonalCharacteristic_AnyPlural->[PersonalCharacteristic_Plural]</li>
@@ -467,15 +467,15 @@
   <TalkTopicsUtility.rulePack.rulesStrings>
     <li>TalkTopicAny->[TalkTopicLight]</li>
     <li>TalkTopicAny->[TalkTopicHeavy]</li>
-    <li>TalkTopicHeavy->de [talktopicheavyfile]</li>
+    <li>TalkTopicHeavy->{replace: de [talktopicheavyfile]; "de le "-"du "}</li>
     <li>TalkTopicHeavy(p=0.08)->du lien entre [talktopicheavyfile] et [talktopicheavyfile]</li>
     <li>TalkTopicHeavy(p=0.08)->de la connexion entre [talktopicheavyfile] et [talktopicheavyfile]</li>
     <li>TalkTopicHeavy(p=0.08)->de la relation entre [talktopicheavyfile] et [talktopicheavyfile]</li>
-    <li>TalkTopicLight(p=25)->de [talktopiclightfile]</li>
+    <li>TalkTopicLight(p=25)->{replace: de [talktopiclightfile]; "de le "-"du "}</li>
     <li>TalkTopicLight->des [Vegetable_AnyPlural]</li>
     <li>TalkTopicLight->de manger des [Vegetable_AnyPlural]</li>
     <li>TalkTopicLight->de cuisiner avec des [Vegetable_AnyPlural]</li>
-    <li>TalkTopicLight->de [GameAny]</li>
+    <li>TalkTopicLight->{replace: de [GameAnyDef]; "de le "-"du "}</li>
     <li>TalkTopicLight->de jouer à [GameAnyDef]</li>
     <li>TalkTopicLight->de s'exercer à [GameAnyDef]</li>
     <li>TalkTopicLight->d'apprendre [GameAnyDef]</li>
@@ -488,8 +488,8 @@
     <li>TalkTopicLight->des [Weapon_AnyPlural]</li>
     <li>TalkTopicLight->d'utiliser des [Weapon_AnyPlural]</li>
     <li>TalkTopicLight->de s'entraîner aux [Weapon_AnyPlural]</li>
-    <li>TalkTopicLight->de [TerrainFeature_AnyPlural]</li>
-    <li>TalkTopicLight->de [NaturalObject_AnyPlural]</li>
+    <li>TalkTopicLight->des [TerrainFeature_AnyPlural]</li>
+    <li>TalkTopicLight->des [NaturalObject_AnyPlural]</li>
     <li>TalkTopicLight->des [TreeType_AnyPlural]</li>
     <li>TalkTopicLight->des [PersonJob_AnyPlural]</li>
     <li>TalkTopicLight->des [PersonJob_Plural] amicaux</li>
@@ -500,10 +500,10 @@
     <li>TalkTopicLight->des [Apparel_AnyPlural]</li>
     <li>TalkTopicLight->de porter des [Apparel_AnyPlural]</li>
     <li>TalkTopicLight->de fabriquer des [Apparel_AnyPlural]</li>
-    <li>talktopicheavyfile(p=0.15)->sexe</li>
-    <li>talktopicheavyfile(p=0.15)->séduction</li>
-    <li>talktopicheavyfile(p=0.15)->sexualité animale</li>
-    <li>talktopicheavyfile(p=0.15)->fétiches sexuels</li>
+    <li>talktopicheavyfile(p=0.15)->le sexe</li>
+    <li>talktopicheavyfile(p=0.15)->la séduction</li>
+    <li>talktopicheavyfile(p=0.15)->la sexualité animale</li>
+    <li>talktopicheavyfile(p=0.15)->les fétiches sexuels</li>
   </TalkTopicsUtility.rulePack.rulesStrings>
   
 </LanguageData>

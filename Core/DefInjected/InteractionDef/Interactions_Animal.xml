@@ -29,8 +29,8 @@
   -->
   <AnimalChat.logRulesInitiator.rulesStrings>
     <li>r_logentry(p=5)->[INITIATOR_nameDef] [tamed] [RECIPIENT_nameDef].</li>
-    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] s'est assis près de [RECIPIENT_nameDef] et se mit à parler [TalkTopicAny].</li>
-    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] s'est assise près de [RECIPIENT_nameDef] et se mit à parler [TalkTopicAny].</li>
+    <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] s'est assis près de [RECIPIENT_nameDef] et s'est mis à parler [TalkTopicAny].</li>
+    <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] s'est assise près de [RECIPIENT_nameDef] et s'est mise à parler [TalkTopicAny].</li>
     <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] s'est approché de [RECIPIENT_nameDef] tout en chuchotant à [INITIATOR_objective]-même à propos [TalkTopicAny].</li>
     <li>r_logentry(INITIATOR_gender==Female)->[INITIATOR_nameDef] s'est approchée de [RECIPIENT_nameDef] tout en chuchotant à [INITIATOR_objective]-même à propos [TalkTopicAny].</li>
     <li>r_logentry(INITIATOR_gender!=Female)->[INITIATOR_nameDef] s'est approché de [RECIPIENT_nameDef] en se parlant [TalkTopicAny].</li>
@@ -101,7 +101,7 @@
     <li>nuzzleadverb->solidairement</li>
     <li>nuzzleadverb->légèrement</li>
     <li>nuzzleadverb->chaleureusement</li>
-    <li>nuzzleadverb->franchement</li>
+    <li>nuzzleadverb->plaintivement</li>
     <li>nuzzleadverb->amoureusement</li>
     <li>nuzzleadverb->affectueusement</li>
     <li>rubbedpart->la jambe</li>
@@ -135,19 +135,19 @@
     <li>farewell->[INITIATOR_nameDef] a caressé gentiment [RECIPIENT_nameDef] pour une dernière fois</li>
     <li>farewell->[INITIATOR_nameDef] a prononcé quelques mots chaleureux à l'égard de [RECIPIENT_nameDef]</li>
     <li>farewell->[INITIATOR_nameDef] a retiré le collier de [RECIPIENT_nameDef]</li>
-    <li>farewell->[INITIATOR_nameDef] se remémore du bon temps qu'[INITIATOR_pronoun] a passé avec [RECIPIENT_nameDef]</li>
+    <li>farewell->[INITIATOR_nameDef] s'est remémoré le bon temps passé avec [RECIPIENT_nameDef]</li>
     <li>released(RECIPIENT_gender!=Female)->, puis l'a relâché dans la nature.</li>
     <li>released(RECIPIENT_gender==Female)->, puis l'a relâchée dans la nature.</li>
     <li>released(RECIPIENT_gender!=Female)->, puis l'a libéré.</li>
     <li>released(RECIPIENT_gender==Female)->, puis l'a libérée.</li>
-    <li>released(RECIPIENT_gender!=Female)->, puis l'a chassé au loin.</li>
-    <li>released(RECIPIENT_gender==Female)->, puis l'a chassée au loin.</li>
+    <li>released(RECIPIENT_gender!=Female)->, puis l'a laissé s'en aller.</li>
+    <li>released(RECIPIENT_gender==Female)->, puis l'a laissée s'en aller.</li>
     <li>released(RECIPIENT_gender!=Female)->, puis l'a laissé partir.</li>
     <li>released(RECIPIENT_gender==Female)->, puis l'a laissée partir.</li>
-    <li>released(RECIPIENT_gender!=Female)->, puis se retourne et le laisse quitter la colonie.</li>
-    <li>released(RECIPIENT_gender==Female)->, puis se retourne et la laisse quitter la colonie.</li>
-    <li>released(RECIPIENT_gender!=Female)->avant de le laisser partir vivre en liberté.</li>
-    <li>released(RECIPIENT_gender==Female)->avant de la laisser partir vivre en liberté.</li>
+    <li>released(RECIPIENT_gender!=Female)->, puis a tourné les talons et l'a laissé quitter la colonie.</li>
+    <li>released(RECIPIENT_gender==Female)->, puis a tourné les talons et l'a laissée quitter la colonie.</li>
+    <li>released(RECIPIENT_gender!=Female)->, puis l'a laissé partir vivre en liberté.</li>
+    <li>released(RECIPIENT_gender==Female)->, puis l'a laissée partir vivre en liberté.</li>
   </ReleaseToWild.logRulesInitiator.rulesStrings>
   
   <!-- EN: tame attempt -->
@@ -175,13 +175,13 @@
     <li>r_logentry->[INITIATOR_nameDef] a tenté de mettre le collier à [RECIPIENT_nameDef].</li>
     <li>r_logentry->[INITIATOR_nameDef] a exigé l'obéissance de [RECIPIENT_nameDef].</li>
     <li>r_logentry->[INITIATOR_nameDef] a appelé [RECIPIENT_nameDef] à venir à [INITIATOR_objective].</li>
-    <li>r_logentry->[INITIATOR_nameDef] a essayé de faire asseoir [RECIPIENT_nameDef] sans bouger.</li>
-    <li>r_logentry->[INITIATOR_nameDef] s'est emparé de [RECIPIENT_nameDef] brusquement et a aboyé un ordre.</li>
+    <li>r_logentry->[INITIATOR_nameDef] a essayé de faire tenir [RECIPIENT_nameDef] tranquille.</li>
+    <li>r_logentry->[INITIATOR_nameDef] a saisi [RECIPIENT_nameDef] brusquement et a aboyé un ordre.</li>
     <li>r_logentry->[INITIATOR_nameDef] a tenté de tenir [RECIPIENT_nameDef] immobile.</li>
     <li>r_logentry->[INITIATOR_nameDef] a crié un ordre à [RECIPIENT_nameDef].</li>
     <li>r_logentry->[INITIATOR_nameDef] a giflé [RECIPIENT_nameDef] pour montrer sa domination.</li>
-    <li>r_logentry->[INITIATOR_nameDef] a dirigé [RECIPIENT_nameDef] de nouveau vers la communauté.</li>
-    <li>r_logentry->[INITIATOR_nameDef] a appelé [RECIPIENT_nameDef] pour revenir dans la communauté.</li>
+    <li>r_logentry->[INITIATOR_nameDef] a ramené [RECIPIENT_nameDef] vers la communauté.</li>
+    <li>r_logentry->[INITIATOR_nameDef] a rappelé [RECIPIENT_nameDef] vers la communauté.</li>
     <li>r_logentry->[INITIATOR_nameDef] a touché une partie vulnérable de [RECIPIENT_nameDef], exigeant l'obéissance.</li>
     <li>r_logentry->[INITIATOR_nameDef] a pointé du doigt le sol, exigeant que [RECIPIENT_nameDef] vienne.</li>
     <li>r_logentry->[INITIATOR_nameDef] a donné un premier ordre à [RECIPIENT_nameDef].</li>
@@ -207,9 +207,9 @@
     <li>trained->[tried] de montrer un nouveau tour à</li>
     <li>trained->[tried] de discipliner</li>
     <li>trained->[tried] d'instruire</li>
-    <li>trained->[tried] d'encourager une nouvelle compétence de</li>
+    <li>trained->[tried] d'encourager une nouvelle compétence chez</li>
     <li>trained->a fait la démonstration d'une compétence à</li>
-    <li>trained->a encouragé une nouvelle réaction de</li>
+    <li>trained->a encouragé une nouvelle réaction chez</li>
     <li>tried->a tenté</li>
     <li>tried->a essayé</li>
   </TrainAttempt.logRulesInitiator.rulesStrings>

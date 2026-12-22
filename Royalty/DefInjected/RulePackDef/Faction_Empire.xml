@@ -29,14 +29,14 @@
     <li>r_name(p=2)->[the_empire] [ofThing]</li>
     <li>r_name->[the_empire] de l'Exode</li>
     <li>r_name->[the_empire] des Réfugiés</li>
-    <li>r_name(p=0.5)->[the_empire_masc] brisé</li>
-    <li>r_name(p=0.5)->[the_empire_masc] éclaté</li>
-    <li>r_name(p=0.5)->[the_empire_masc] déchu</li>
-    <li>r_name(p=0.5)->[the_empire_masc] [Color]</li>
-    <li>r_name(p=0.5)->[the_empire_fem] brisée</li>
-    <li>r_name(p=0.5)->[the_empire_fem] éclatée</li>
-    <li>r_name(p=0.5)->[the_empire_fem] déchue</li>
-    <li>r_name(p=0.5)->[the_empire_fem] [Color_Feminine]</li>
+    <li>r_name(p=0.875)->[the_empire_masc] brisé</li>
+    <li>r_name(p=0.875)->[the_empire_masc] éclaté</li>
+    <li>r_name(p=0.875)->[the_empire_masc] déchu</li>
+    <li>r_name(p=0.875)->[the_empire_masc] [Color]</li>
+    <li>r_name(p=0.125)->[the_empire_fem] brisée</li>
+    <li>r_name(p=0.125)->[the_empire_fem] éclatée</li>
+    <li>r_name(p=0.125)->[the_empire_fem] déchue</li>
+    <li>r_name(p=0.125)->[the_empire_fem] [Color_Feminine]</li>
     <li>empire(p=4)->Empire</li>
     <li>empire->Commonwealth</li>
     <li>empire->Imperium</li>
@@ -47,10 +47,10 @@
     <li>the_empire->l'Imperium</li>
     <li>the_empire->le Dominion</li>
     <li>the_empire->la Souveraineté</li>
+    <li>the_empire_masc(p=4)->l'Empire</li>
     <li>the_empire_masc->le Commonwealth</li>
     <li>the_empire_masc->l'Imperium</li>
     <li>the_empire_masc->le Dominion</li>
-    <li>the_empire_fem(p=4)->l'Empire</li>
     <li>the_empire_fem->la Souveraineté</li>
     <li>ofThing(p=4)->de [WordImperial]</li>
     <li>ofThing->du Soleil</li>

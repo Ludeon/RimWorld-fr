@@ -42,9 +42,9 @@
   <BuildRapport.logRulesInitiator.rulesStrings>
     <li>r_logentry->[INITIATOR_nameDef] [toldastoryabout] [subject] à [RECIPIENT_nameDef].</li>
     <li>r_logentry->[INITIATOR_nameDef] a parlé à [RECIPIENT_nameDef] au sujet [subject].</li>
-    <li>r_logentry->[INITIATOR_nameDef] a évoqué le sujet [subject] à [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] a évoqué le sujet [subject] auprès de [RECIPIENT_nameDef].</li>
     <li>r_logentry->[INITIATOR_nameDef] a encouragé [RECIPIENT_nameDef] à [talkabout] [subject].</li>
-    <li>r_logentry->[INITIATOR_nameDef] a offert une chance pour [RECIPIENT_nameDef] de [talkabout] [subject].</li>
+    <li>r_logentry->[INITIATOR_nameDef] a donné à [RECIPIENT_nameDef] l'occasion de [talkabout] [subject].</li>
     <li>r_logentry->[INITIATOR_nameDef] a exprimé son intérêt pour [PersonalCharacteristicsAny_def] de [RECIPIENT_nameDef].</li>
     <li>r_logentry->[INITIATOR_nameDef] a questionné [RECIPIENT_nameDef] sur [PersonalCharacteristicsAny_poss].</li>
     <li>toldastoryabout(p=2)->a raconté une histoire</li>
@@ -57,7 +57,7 @@
     <li>talkabout->parler</li>
     <li>talkabout->discuter</li>
     <li>talkabout->commencer une discussion à propos</li>
-    <li>talkabout->demander à propos</li>
+    <li>talkabout->se renseigner à propos</li>
     <li>talkabout->réfléchir à propos</li>
     <li>talkabout->trouver un terrain d'entente autour</li>
     <li>subject->de la colonie</li>
@@ -68,11 +68,11 @@
     <li>subject->de rencontrer de nouvelles personnes</li>
     <li>subject->de reconsidérer ses idées</li>
     <li>subject->de repenser sa loyauté</li>
-    <li>subject->de santé</li>
-    <li>subject->du futur</li>
+    <li>subject->de la santé</li>
+    <li>subject->de l'avenir</li>
     <li>subject->de lâcher prise</li>
-    <li>subject(p=4)->de [ConceptPositive]</li>
-    <li>subject(p=4)->de [ConceptPositive_Feminine]</li>
+    <li>subject(p=4)->{replace: de le [ConceptPositive]; "de le a"-"de l'a"; "de le e"-"de l'e"; "de le i"-"de l'i"; "de le "-"du "}</li>
+    <li>subject(p=4)->de la [ConceptPositive_Feminine]</li>
     <li>subject(p=2)->de [PersonalCharacteristicsAny_poss]</li>
     <li>subject(p=8)->[TalkTopicLight]</li>
   </BuildRapport.logRulesInitiator.rulesStrings>
@@ -107,14 +107,14 @@
     <li>freedom->self-determination</li>
   -->
   <SparkJailbreak.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] a parlé de la joie [freedom], et offert un moyen pour s'échapper.</li>
+    <li>r_logentry->[INITIATOR_nameDef] a parlé de la joie de [freedom], et offert un moyen pour s'échapper.</li>
     <li>r_logentry->[INITIATOR_nameDef] a parlé de la beauté des [TerrainFeature_AnyPlural], et offert la liberté.</li>
     <li>r_logentry->[INITIATOR_nameDef] a montré un moyen de s'échapper à [RECIPIENT_nameDef], et promis [freedom].</li>
-    <li>r_logentry->[INITIATOR_nameDef] a dit à [RECIPIENT_nameDef] que la sécurité est laxiste, et a encouragé à l'évasion.</li>
-    <li>freedom->de la liberté</li>
-    <li>freedom->de l'opportunité</li>
-    <li>freedom->de rentrer chez-soi</li>
-    <li>freedom->de l'auto-détermination</li>
+    <li>r_logentry->[INITIATOR_nameDef] a dit à [RECIPIENT_nameDef] que la sécurité était laxiste, et a encouragé l'évasion.</li>
+    <li>freedom->la liberté</li>
+    <li>freedom->une nouvelle vie</li>
+    <li>freedom->la chaleur du foyer</li>
+    <li>freedom->l'autodétermination</li>
   </SparkJailbreak.logRulesInitiator.rulesStrings>
   
 </LanguageData>
