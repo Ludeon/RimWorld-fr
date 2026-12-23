@@ -723,6 +723,9 @@
     <li>PlaceOutlander_vowel->[CapSylE_vowel][SylE][place_end]</li>
     <li>PlaceOutlander_vowel->[CapSylE_vowel][SylE][SylE][place_end]</li>
     <li>mapSubjectAdj(p=6)->[direction]</li>
+    <li>mapSubjectAdj_feminine(p=6)->[direction]</li>
+    <li>mapSubjectAdj(p=15)->[mapSubjectAdj_indef]</li>
+    <li>mapSubjectAdj_feminine(p=15)->[mapSubjectAdj_indef]</li>
     <li>mapSubjectAdj_before->anciens</li>
     <li>mapSubjectAdj_feminine_before->anciens</li>
     <li>mapSubjectAdj_indef->historiques</li>
@@ -744,11 +747,11 @@
     <li>mapSubjectAdj_indef->bizarres</li>
     <li>mapSubjectAdj_indef->étranges</li>
     <li>mapSubjectAdj_indef->magnifiques</li>
-    <li>mapSubjectAdj_indef->qui valait la peine</li>
+    <li>mapSubjectAdj_indef->dignes d'intérêt</li>
     <li>mapSubjectAdj->précieux</li>
-    <li>mapSubjectAdj_feminine->précieuse</li>
-    <li>mapSubjectAdj->enchanteur</li>
-    <li>mapSubjectAdj_feminine->enchanteresse</li>
+    <li>mapSubjectAdj_feminine->précieuses</li>
+    <li>mapSubjectAdj->enchanteurs</li>
+    <li>mapSubjectAdj_feminine->enchanteresses</li>
     <li>mapSubjectAdj_indef->glamour</li>
     <li>mapSubjectAdj->scandaleux</li>
     <li>mapSubjectAdj_feminine->scandaleuses</li>
@@ -760,7 +763,7 @@
     <li>mapSubjectAdj_before->petits</li>
     <li>mapSubjectAdj_feminine_before->petites</li>
     <li>mapSubjectAdj->mauvais</li>
-    <li>mapSubjectAdj_feminine->mauvaise</li>
+    <li>mapSubjectAdj_feminine->mauvaises</li>
     <li>mapSubjectAdj_indef->horribles</li>
     <li>mapSubjectAdj_indef->mystiques</li>
     <li>mapSubjectAdj->sacrés</li>
@@ -773,7 +776,7 @@
     <li>mapSubjectAdj_indef->à proximité</li>
     <li>mapSubjectAdj_indef->planétaires</li>
     <li>mapSubjectAdj->dangereux</li>
-    <li>mapSubjectAdj_feminine->dangereuse</li>
+    <li>mapSubjectAdj_feminine->dangereuses</li>
     <li>mapSubjectAdj->mortels</li>
     <li>mapSubjectAdj_feminine->meurtrières</li>
     <li>mapSubjectAdj_indef->toxiques</li>
@@ -786,21 +789,21 @@
     <li>direction->de l'Est</li>
     <li>direction->du Sud</li>
     <li>direction->de l'Ouest</li>
-    <li>direction(p=0.2)->souterrain</li>
-    <li>direction(p=0.2)->souterrain</li>
+    <li>direction(p=0.2)->sous terre</li>
+    <li>direction(p=0.2)->sous terre</li>
     <li>mapSubjectAny_indef->[mapSubject]</li>
     <li>mapSubjectAny_indef->[mapSubject_feminine]</li>
     <li>mapSubject_feminine->routes</li>
     <li>mapSubject->sentiers</li>
     <li>mapSubject->chemins</li>
-    <li>mapSubject_feminine->caves</li>
+    <li>mapSubject_feminine->grottes</li>
     <li>mapSubject_feminine->collines</li>
     <li>mapSubject_feminine->montagnes</li>
     <li>mapSubject_feminine->rivières</li>
     <li>mapSubject_feminine->forêts</li>
     <li>mapSubject->marais</li>
     <li>mapSubject_feminine->mauvaises terres</li>
-    <li>mapSubject->points de repères</li>
+    <li>mapSubject->points de repère</li>
     <li>mapSubject->bassins versants</li>
     <li>mapSubject->lacs</li>
     <li>mapSubject_feminine->vallées</li>
@@ -810,7 +813,7 @@
     <li>mapSubject->secrets</li>
     <li>mapSubject_feminine->bordures</li>
     <li>mapSubject_feminine->frontières</li>
-    <li>mapSubject_feminine->locations</li>
+    <li>mapSubject->emplacements</li>
     <li>mapSubject_feminine->ressources</li>
     <li>mapSubject->artéfacts</li>
     <li>mapSubject_feminine->reliques</li>
@@ -819,7 +822,7 @@
     <li>mapSubject_feminine->forteresses</li>
     <li>mapSubject_feminine->ruines</li>
     <li>mapSubject->clans</li>
-    <li>mapSubject->peuple</li>
+    <li>mapSubject->peuples</li>
     <li>mapSubject_feminine->histoires</li>
     <li>mapSubject->territoires</li>
     <li>mapSubject_feminine->masses terrestres</li>
@@ -972,10 +975,10 @@
     <li>title->[mapNounAny_indef] [mapType] : [subject]</li>
     <li>title->[mapNounAny_indef] des [mapSubject] [mapSubjectAdj]</li>
     <li>title->[mapNounAny_indef] des [mapSubject_feminine] [mapSubjectAdj_feminine]</li>
-    <li>title->[mapNounAny_feminine] [AdjectiveAny_Feminine]</li>
-    <li>title->[mapNounAny] [AdjectiveAny]</li>
-    <li>title(p=0.5)->cartes pour les [mapSubject] [mapSubjectAdj_feminine]</li>
-    <li>title(p=0.5)->[mapNounAny_indef] [place_au]</li>
+    <li>title->[maybeThe_feminine][mapNoun_feminine] [AdjectiveAny_Feminine]</li>
+    <li>title->[maybeThe][mapNoun] [AdjectiveAny]</li>
+    <li>title(p=0.5)->cartes pour les [mapSubject] [mapSubjectAdj]</li>
+    <li>title(p=0.5)->[mapNounAny_indef] [place_D]</li>
     <li>maybeAdjective-></li>
     <li>maybeAdjective->{ANYPAWN_gender ? le : la : le/la} [adjective]</li>
     <li>adjective->{ANYPAWN_gender ? [AdjectiveAny] : [AdjectiveAny_Feminine]}</li>
@@ -988,9 +991,9 @@
     <li>maybeThe_vowel-></li>
     <li>maybeThe_vowel->l'</li>
     <li>map->[mapNounAny_indef]</li>
-    <li>map(p=2)->[mapNounAny_indef] [place_au]</li>
+    <li>map(p=2)->[mapNounAny_indef] [place_D]</li>
     <li>map->[mapNounAny_indef] des [mapSubjectAny_indef]</li>
-    <li>map->[mapNounAny_indef] des [mapSubject] [mapSubjectAdj_feminine]</li>
+    <li>map->[mapNounAny_indef] des [mapSubject] [mapSubjectAdj]</li>
     <li>mapNounAny_indef->[maybeThe][mapNoun]</li>
     <li>mapNounAny_indef->[maybeThe_feminine][mapNoun_feminine]</li>
     <li>mapNounAny_indef->[maybeThe_vowel][mapNoun_vowel]</li>
@@ -1008,8 +1011,8 @@
     <li>mapType->du relief</li>
     <li>mapType->de la population</li>
     <li>mapType->du trésor</li>
-    <li>mapType->annotée</li>
-    <li>mapType->illustrée</li>
+    <li>mapType->avec annotations</li>
+    <li>mapType->avec illustrations</li>
     <li>mapType->de la confédération</li>
     <li>mapType->de la coalition</li>
     <li>mapType->de la fédération</li>
@@ -1017,7 +1020,7 @@
     <li>mapType->de papier</li>
     <li>mapType->de cuir</li>
     <li>mapType->de peau de porc</li>
-    <li>mapType->laminée</li>
+    <li>mapType->sous film plastique</li>
     <li>mapType->holographique</li>
   </Namer_Map.rulePack.rulesStrings>
   

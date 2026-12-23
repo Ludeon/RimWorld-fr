@@ -104,7 +104,7 @@
     <!-- -->
     <li>r_name(p=1)->[ship_word] du [narrative_name]</li>
     <li>r_name(p=1)->[ship_word_feminine] de la [narrative_name_feminine]</li>
-    <li>r_name(p=1)->[ship_word_feminine_vowel] de l'[narrative_nameAny_vowel]</li>
+    <li>r_name(p=1)->[ship_word_feminine_vowel] de la [narrative_name_feminine]</li>
     <li>r_name(p=0.5)->[ship_prefix_masculine] [ship_word] [Color]</li>
     <li>r_name(p=0.5)->[ship_prefix_feminine] [ship_word_feminine] [Color_Feminine]</li>
     <li>r_name(p=0.5)->[ship_prefix_vowel] [ship_word_feminine_vowel] [Color_Feminine]</li>
@@ -112,14 +112,14 @@
     <li>r_name(p=0.5)->[ship_prefix_feminine] [ship_word_feminine] [AdjectiveBadass_Feminine]</li>
     <li>r_name(p=0.5)->[ship_prefix_vowel] [ship_word_feminine_vowel] [AdjectiveBadass_Feminine]</li>
     <li>r_name(p=0.5)->[ship_prefix_masculine] [bird] [AdjectiveBadass]</li>
-    <li>r_name(p=0.5)->[ship_prefix_feminine] [bird_feminine] [AdjectiveBadass_feminine]</li>
+    <li>r_name(p=0.5)->[ship_prefix_feminine] [bird_feminine] [AdjectiveBadass_Feminine]</li>
     <li>r_name(p=0.5)->[ship_prefix_vowel] [bird_vowel] [AdjectiveBadass]</li>
     <li>r_name(p=0.5)->[ship_prefix_masculine] [ship_word] [AdjectiveFriendly]</li>
     <li>r_name(p=0.5)->[ship_prefix_feminine] [ship_word_feminine] [AdjectiveFriendly_Feminine]</li>
     <li>r_name(p=0.5)->[ship_prefix_vowel] [ship_word_feminine_vowel] [AdjectiveFriendly_Feminine]</li>
     <li>r_name(p=0.5)->[AnimalBadass] [flying_adjective]</li>
     <!-- Can't use [ship_prefix] with [Animal] at the moment-->
-    <li>r_name(p=0.5)->[AnimalBadass_Feminine] [flying_adjective_Feminine]</li>
+    <li>r_name(p=0.5)->[AnimalBadass_Feminine] [flying_adjective_feminine]</li>
     <!-- Can't use [ship_prefix] with [Animal] at the moment-->
     <li>r_name(p=0.5)->[storyname]</li>
     <li>r_name(p=0.2)->[greekmyth_nounAny] [Color]</li>
@@ -132,19 +132,19 @@
     <li>ship_prefix_masculine(p=2)-></li>
     <li>ship_prefix_feminine(p=2)->la</li>
     <li>ship_prefix_feminine(p=2)-></li>
-    <li>ship_prefix_vowel(p=2)->l'</li>
+    <li>ship_prefix_vowel(p=2)->le</li>
     <li>ship_prefix_vowel(p=2)-></li>
     <li>narrative_name->[thing_badass] [AdjectiveNatural]</li>
-    <li>narrative_name_feminine->[thing_badass_Feminine] [AdjectiveNatural_Feminine]</li>
+    <li>narrative_name_feminine->[thing_badass_feminine] [AdjectiveNatural_Feminine]</li>
     <li>narrative_name_feminine->[thing_badass_feminine_vowel] [AdjectiveNatural_Feminine]</li>
     <li>narrative_name->[thing_badass] [AdjectiveLarge]</li>
-    <li>narrative_name_feminine->[thing_badass_Feminine] [AdjectiveLarge_Feminine]</li>
+    <li>narrative_name_feminine->[thing_badass_feminine] [AdjectiveLarge_Feminine]</li>
     <li>narrative_name_feminine->[thing_badass_feminine_vowel] [AdjectiveLarge_Feminine]</li>
     <li>narrative_name->[thing_badass] [Direction]</li>
-    <li>narrative_name_feminine->[thing_badass_Feminine] [Direction]</li>
+    <li>narrative_name_feminine->[thing_badass_feminine] [Direction]</li>
     <li>narrative_name_feminine->[thing_badass_feminine_vowel] [Direction]</li>
     <li>narrative_name->[thing_badass]</li>
-    <li>narrative_name_feminine->[thing_badass_Feminine]</li>
+    <li>narrative_name_feminine->[thing_badass_feminine]</li>
     <li>narrative_name_feminine->[thing_badass_feminine_vowel]</li>
     <!-- Animal-specific section, as we currently can't know if the first character is a vowel or not. -->
     <li>narrative_animal_name->[animal_badass] [AdjectiveNatural]</li>

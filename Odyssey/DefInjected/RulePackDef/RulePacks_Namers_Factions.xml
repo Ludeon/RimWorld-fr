@@ -40,19 +40,19 @@
   <NamerFactionSalvagers.rulePack.rulesStrings>
     <li>r_name->Les récupérateurs [spaceAdj]</li>
     <li>r_name->Les charognards [spaceAdj]</li>
-    <li>r_name->[spaceAdj] [AnimalBadass]</li>
-    <li>r_name->Les [AnimalBadass] [spaceAdj]</li>
-    <li>r_name->Les [Enemy] [spaceAdj]</li>
-    <li>r_name->Les [spaceNoun_feminine] [Enemy_Feminine]</li>
-    <li>r_name->Les [spaceNoun_feminine_vowel] [Enemy_Feminine]</li>
-    <li>r_name->Les [spaceNoun_vowel] [Enemy]</li>
-    <li>r_name->Les [spaceNoun] de [groupname]</li>
-    <li>r_name->Les [groupname] [spaceAdj]</li>
-    <li>r_name->Les [spaceNoun_feminine] [ColorBadass_Feminine]</li>
-    <li>r_name->Les [spaceNoun_feminine_vowel] [ColorBadass_Feminine]</li>
+    <li>r_name->[AnimalBadass_Plural] [spaceAdj]</li>
+    <li>r_name->Les [AnimalBadass_Plural] [spaceAdj]</li>
+    <li>r_name->Les [Enemy_Plural] [spaceAdj]</li>
+    <li>r_name->Les [Enemy_AnyPlural] de la [spaceNoun_feminine]</li>
+    <li>r_name->Les [Enemy_AnyPlural] de l'[spaceNoun_feminine_vowel]</li>
+    <li>r_name->Les [Enemy_AnyPlural] de l'[spaceNoun_vowel]</li>
+    <li>r_name->Le [GroupName_Masculine] de la [spaceNoun_feminine]</li>
+    <li>r_name->Le [GroupName_Masculine] [spaceAdj_singular]</li>
+    <li>r_name->La [spaceNoun_feminine] [ColorBadass_Feminine]</li>
+    <li>r_name->L'[spaceNoun_feminine_vowel] [ColorBadass_Feminine]</li>
     <li>r_name->L'[spaceNoun_vowel] [ColorBadass]</li>
     <li>r_name->La [spaceNoun_feminine] [AdjectiveBadass_Feminine]</li>
-    <li>r_name->La [spaceNoun_feminine_vowel] [AdjectiveBadass_Feminine]</li>
+    <li>r_name->L'[spaceNoun_feminine_vowel] [AdjectiveBadass_Feminine]</li>
     <li>r_name->L'[spaceNoun_vowel] [AdjectiveBadass]</li>
     <li>r_name->Les [spaceCollectiveNoun_plurial] [ColorBadass_Plural] </li>
     <li>r_name->Les [spaceCollectiveNoun_plurial] [AdjectiveBadass_Plural] </li>
@@ -62,22 +62,29 @@
     <li>r_name->L'[spaceCollectiveNoun_feminine_vowel] [AdjectiveBadass_Feminine] </li>
     <li>r_name->Les [spaceCollectiveNoun_feminine_plurial] [ColorBadass_FemPlural]</li>
     <li>r_name->Les [spaceCollectiveNoun_feminine_plurial] [AdjectiveBadass_FemPlural] </li>
-    <li>r_name->Les [spaceNoun] de [ConceptBadass]</li>
+    <li>r_name(p=0.5)->La [spaceNoun_feminine] {replace: de le [ConceptBadass]; "de le a"-"de l'a"; "de le "-"du "}</li>
+    <li>r_name(p=0.5)->L'[spaceNoun_vowel] de la [ConceptBadass_Feminine]</li>
     <li>r_name(p=2)->La [spaceNoun_feminine] de [NamePerson]</li>
     <li>r_name(p=2)->l'[spaceNounAny_vowel] de [NamePerson]</li>
     <li>r_name(p=2)->La [spaceCollectiveNoun_feminine] de [NamePerson]</li>
     <li>r_name(p=2)->les [spaceCollectiveNounAny_plurial] de [NamePerson]</li>
     <li>r_name(p=2)->les [spaceCollectiveNoun_plurial] [spaceAdj] de [NamePerson]</li>
     <li>r_name(p=2)->les [spaceCollectiveNoun_feminine_plurial] [spaceAdj_feminine] de [NamePerson]</li>
-    <li>spaceAdjAny->[spaceAdj]</li>
-    <li>spaceAdjAny->[spaceAdj_indef]</li>
-    <li>spaceAdj->Orbitaux</li>
-    <li>spaceAdj_feminine->Orbitales</li>
-    <li>spaceAdj_indef->Cosmiques</li>
-    <li>spaceAdj->Astraux</li>
-    <li>spaceAdj_feminine->Astrales</li>
-    <li>spaceAdj_indef->Solaires</li>
-    <li>spaceAdj_indef->Célestes</li>
+    <li>spaceAdj->orbitaux</li>
+    <li>spaceAdj_feminine->orbitales</li>
+    <li>spaceAdj->cosmiques</li>
+    <li>spaceAdj_feminine->cosmiques</li>
+    <li>spaceAdj->astraux</li>
+    <li>spaceAdj_feminine->astrales</li>
+    <li>spaceAdj->solaires</li>
+    <li>spaceAdj_feminine->solaires</li>
+    <li>spaceAdj->célestes</li>
+    <li>spaceAdj_feminine->célestes</li>
+    <li>spaceAdj_singular->orbital</li>
+    <li>spaceAdj_singular->cosmique</li>
+    <li>spaceAdj_singular->astral</li>
+    <li>spaceAdj_singular->solaire</li>
+    <li>spaceAdj_singular->céleste</li>
     <li>spaceNounAny_vowel->[spaceNoun_feminine_vowel]</li>
     <li>spaceNounAny_vowel->[spaceNoun_vowel]</li>
     <li>spaceNoun_feminine_vowel->Étoile</li>
@@ -129,12 +136,12 @@
   <NamerFactionTradersGuild.rulePack.rulesStrings>
     <li>r_name->[tradeNoun] [tradeAdj]</li>
     <li>tradeAdj->du marchand</li>
-    <li>tradeAdj->l'orbite</li>
-    <li>tradeAdj->commerce</li>
+    <li>tradeAdj->de l'orbite</li>
+    <li>tradeAdj->du commerce</li>
     <li>tradeAdj->de l'espace</li>
     <li>tradeAdj->cosmique</li>
     <li>tradeAdj->céleste</li>
-    <li>tradeAdj->né de la faille</li>
+    <li>tradeAdj->du vide</li>
     <li>tradeAdj->exo</li>
     <li>tradeNoun->guilde</li>
     <li>tradeNoun->consortium</li>
@@ -148,7 +155,7 @@
     <li>tradeNoun->entreprise</li>
     <li>tradeNoun->réseau</li>
     <li>tradeNoun->échange</li>
-    <li>tradeNoun->bazaar</li>
+    <li>tradeNoun->bazar</li>
     <li>tradeNoun->magasin</li>
     <li>tradeNoun->nexus</li>
   </NamerFactionTradersGuild.rulePack.rulesStrings>
