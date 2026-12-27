@@ -165,7 +165,7 @@
   <!-- EN: Auto-sort mods -->
   <ResolveModOrder>Tri auto. des mods</ResolveModOrder>
   <!-- EN: Save and apply changes -->
-  <SaveModChanges>Sauver et appliquer les modif.</SaveModChanges>
+  <SaveModChanges>Sauver et appliquer les modifications</SaveModChanges>
   <!-- EN: Mod changes have not been saved. Are you sure you want to continue? -->
   <DiscardModChanges>Les changements liés aux mods n'ont pas été sauvegardés. Voulez-vous vraiment continuer ?</DiscardModChanges>
   <!-- EN: Cannot move {0}: It must be loaded after {1}. -->
@@ -223,7 +223,7 @@
   <!-- EN: All disabled mods -->
   <AllDisabledMods>Tous les mods désactivés</AllDisabledMods>
   <!-- EN: All incompatible mods -->
-  <AllIncompatibleMods>Tous les mods incompatible</AllIncompatibleMods>
+  <AllIncompatibleMods>Tous les mods incompatibles</AllIncompatibleMods>
   <!-- EN: Workshop page -->
   <WorkshopPage>Page du Workshop</WorkshopPage>
   <!-- EN: Upload to Steam Workshop -->
@@ -279,7 +279,7 @@
   <!-- EN: This mod was made for a newer version of RimWorld than this, and will probably not work correctly. -->
   <ModNotMadeForThisVersion_Newer>Ce mod a été fait pour une nouvelle version de RimWorld, il ne fonctionnera peut-être pas correctement.</ModNotMadeForThisVersion_Newer>
   <!-- EN: Mod needs properly formatted supported version information in About.xml. Like this: <supportedVersions><li>{0}</li></supportedVersions> - <targetVersion> is deprecated. Check log for further information. -->
-  <MessageModNeedsWellFormattedTargetVersion>Le mod nécessite une liste de versions supportées correctement formatée dans About.xml. Comme ceci : {0}. Le tag est obsolète. Vérifiez le fichier journal pour plus d'information.</MessageModNeedsWellFormattedTargetVersion>
+  <MessageModNeedsWellFormattedTargetVersion>Le mod nécessite une liste de versions supportées correctement formatée dans About.xml. Comme ceci : &lt;supportedVersions>&lt;li>{0}&lt;/li>&lt;/supportedVersions>. Le tag &lt;targetVersion> est obsolète. Vérifiez le fichier journal pour plus d'information.</MessageModNeedsWellFormattedTargetVersion>
   <!-- EN: Mod needs a unique, properly formatted packageId in About.xml. It must must meet following requirements:\n\n  - Alphanumeric characters and dot only.\n  - No spaces.\n  - At least one dot.\n  - No repeated dots in a row, or starting or ending with a dot.\n  - 60 characters or less.\n  - Cannot contain word "Ludeon".\n\nFor example:\n<packageId>AuthorName.ModName</packageId>\n<packageId>AuthorName.ModName.Specific</packageId> -->
   <MessageModNeedsWellFormattedPackageId>Le mod a besoin d'un packageId unique et correctement formaté dans About.xml. Il doit répondre aux exigences suivantes :\n\n - Caractères alphanumériques et point uniquement.\n - Pas d'espaces.\n - Au moins un point.\n - Pas de points répétés à la suite, ou une ID commençant ou se terminant par un point.\n - 60 caractères ou moins.\n - Ne peut pas contenir le mot "Ludeon".\n\nPar exemple :\nAuthorName.ModName\nAuthorName.ModName.Specific</MessageModNeedsWellFormattedPackageId>
   <!-- EN: This mod has issues in LoadFolders.xml, that you need to resolve before uploading: -->
@@ -297,7 +297,7 @@
   <!-- EN: Invalid version order: 'default' should be defined first. -->
   <ModLoadFolderOutOfOrderDefault>Ordre de version non valide : «par défaut» doit être défini en premier.</ModLoadFolderOutOfOrderDefault>
   <!-- EN: Using 'default' in load folders is deprecated. Please define folders for each version using the <v...> tags. -->
-  <ModLoadFolderDefaultDeprecated>L'utilisation de "default" dans les dossiers de chargement est obsolète. Veuillez définir des dossiers pour chaque version à l'aide des balises  &lt;v…></ModLoadFolderDefaultDeprecated>
+  <ModLoadFolderDefaultDeprecated>L'utilisation de "default" dans les dossiers de chargement est obsolète. Veuillez définir des dossiers pour chaque version à l'aide des balises &lt;v…></ModLoadFolderDefaultDeprecated>
   <!-- EN: Version {0} is defined in load folders, but is not listed in 'supportedVersions' of mod's About.xml. -->
   <ModLoadFolderDefinesUnsupportedGameVersion>La version {0} est définie dans les dossiers de chargement, mais n'est pas répertoriée dans les 'versions prises en charge' du mod About.xml.</ModLoadFolderDefinesUnsupportedGameVersion>
   <!-- EN: Drag to reorder -->
