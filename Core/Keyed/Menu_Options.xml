@@ -52,6 +52,10 @@
   <HatsShownOnlyOnMap>Masquer les chapeaux sur l'interface utilisateur</HatsShownOnlyOnMap>
   <!-- EN: UI scale -->
   <UIScale>Échelle de l'interface</UIScale>
+  <!-- EN: Respect system display scaling -->
+  <RespectSystemScaling>Respecter l'échelle d'affichage du système</RespectSystemScaling>
+  <!-- EN: When enabled, the UI scale is multiplied by the operating system's display scaling. Disable to apply the UI scale as-is. -->
+  <RespectSystemScaling_Tooltip>Si cette option est activée, l'échelle de l'interface est multipliée par l'échelle d'affichage du système d'exploitation. Désactivez-la pour appliquer l'échelle de l'interface telle quelle.</RespectSystemScaling_Tooltip>
   <!-- EN: Keyboard configuration -->
   <KeyboardConfig>Configuration du clavier</KeyboardConfig>
   <!-- EN: Controller configuration -->
@@ -138,6 +142,8 @@
   <TextureCompression>Compression des textures</TextureCompression>
   <!-- EN: Turning off texture compression will use much more video memory, but makes textures look slightly better in detailed areas. Only turn this off if you know you have lots of extra video memory.\n\nNote that using certain mods will often consume much more video memory, so you may need to turn this on if you add certain mods. -->
   <TextureCompression_Tooltip>La désactivation de la compression des textures utilisera beaucoup plus de mémoire vidéo, mais rendra les textures légèrement meilleures dans les zones détaillées. Ne désactivez cette option que si vous savez que vous disposez de beaucoup de mémoire vidéo supplémentaire.\n\nNotez que l'utilisation de certains mods consomme souvent beaucoup plus de mémoire vidéo, vous devrez donc peut-être activer cette option si vous ajoutez certains mods.</TextureCompression_Tooltip>
+  <!-- EN: Texture compression in the Waylith engine is higher quality and always enabled. -->
+  <TextureCompressionAlwaysOn_Tooltip>Avec le moteur Waylith, la compression des textures est de meilleure qualité et toujours activée.</TextureCompressionAlwaysOn_Tooltip>
   <!-- EN: Smooth camera jumps -->
   <SmoothCameraJumps>Sauts de caméra fluides</SmoothCameraJumps>
   <!-- EN: When enabled, the camera will quickly pan when focusing on a new location. When disabled, the camera will jump instantly. -->
@@ -154,6 +160,24 @@
   <Fullscreen>Plein écran</Fullscreen>
   <!-- EN: Borderless fullscreen -->
   <BorderlessFullscreen>Plein écran sans bordure</BorderlessFullscreen>
+  <!-- EN: Display mode -->
+  <DisplayMode>Mode d'affichage</DisplayMode>
+  <!-- EN: Windowed -->
+  <DisplayMode_Windowed>Fenêtré</DisplayMode_Windowed>
+  <!-- EN: Exclusive fullscreen -->
+  <DisplayMode_ExclusiveFullscreen>Plein écran exclusif</DisplayMode_ExclusiveFullscreen>
+  <!-- EN: Monitor -->
+  <Monitor>Moniteur</Monitor>
+  <!-- EN: Automatic -->
+  <Monitor_Automatic>Automatique</Monitor_Automatic>
+  <!-- EN: Graphics card -->
+  <Gpu>Carte graphique</Gpu>
+  <!-- EN: Automatic -->
+  <Gpu_Automatic>Automatique</Gpu_Automatic>
+  <!-- EN: {0} (in use) -->
+  <Gpu_InUse>{0} (utilisée)</Gpu_InUse>
+  <!-- EN: Changing the graphics card requires a restart. Unsaved progress will be lost.\n\nRestart now? -->
+  <GpuChangedRestart>Le changement de carte graphique nécessite un redémarrage. Tous les progrès non enregistrés seront perdus.\n\nRedémarrer maintenant ?</GpuChangedRestart>
   <!-- EN: To run RimWorld in borderless fullscreen mode:\n\n1) Open Steam\n2) Go to the "Library" tab at the top\n3) Find RimWorld on the list and right-click it\n4) Choose "Properties..."\n5) Add "-popupwindow" without quotes to "Launch options" in the "General" tab\n6) Restart game\n7) If done correctly, you won't see this window\n\nHint: Use Windows Key + Shift + Left/Right to move the window between your monitors. -->
   <BorderlessFullscreenInstructions>Pour exécuter RimWorld en mode plein écran sans bordure :\n\n1) Ouvrez Steam\n2) Allez dans l'onglet "Bibliothèque" en haut\n3) Trouvez RimWorld dans la liste et faites un clic droit dessus\n4) Choisissez "Propriétés... "\n5) Ajoutez "-popupwindow" sans guillemets à "Options de lancement" dans l'onglet "Général"\n6) Redémarrez le jeu\n7) Si c'est fait correctement, vous ne verrez pas cette fenêtre\n\nAstuce : utilisez la touche Windows + Maj + Gauche/Droite pour déplacer la fenêtre entre vos moniteurs.</BorderlessFullscreenInstructions>
 
