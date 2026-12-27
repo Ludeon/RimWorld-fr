@@ -35,33 +35,33 @@
     <li>sacredAnimalListEnd->the cow, the fox, and the bear</li>
   -->
   <AnimalPersonhood.descriptionMaker.rules.rulesStrings>
-    <li>creation(tag=meme_AnimalPersonhood)        ->[deity0_name] créa [sacredAnimalList] et l'humain sur [place_summary] [place_name] et les éleva en tant que frères et sœurs.</li>
-    <li>episode(uses=1,tag=meme_AnimalPersonhood)  ->[deity0_name] réunit les animaux et les humains de [place_summary] [place_name] lors d'une grande conférence.</li>
-    <li>intro(tag=meme_AnimalPersonhood)           ->[deity0_name] bénit le [place_summary] [place_name] avec [sacredAnimalListEnd] et apprit aux habitants à honorer les animaux.</li>
-    <li>conflict(tag=meme_AnimalPersonhood)        ->Un diabolique [foeLeader] ordonna de chasser les animaux sauvages, et ses [foeSoldiers] les chassèrent avec des [place_personalWeapon]s.</li>
-    <li>founderJoin(tag=meme_AnimalPersonhood)     ->[deity0_name] vint à un [place_job] nommé [founderName] [revelationAdverb] à propos d'un [veneratedAnimal]. Mais [founderName] était le [veneratedAnimal], et le [veneratedAnimal] était [founderName], et [founder_pronoun] comprit le plan de [deity0_name].</li>
-    <li>founderJoin(tag=meme_AnimalPersonhood)     ->Un [place_job] nommé [founderName] libéra de nombreux animaux réduits en esclavage par des maîtres cruels et les emmena au sanctuaire de [altarRoomLabel] de [deity0_name].</li>
-    <li>victory(tag=meme_AnimalPersonhood)         ->[founderName] appela les [memberNamePlural] et les animaux avec la voix de [deity0_name], et dans une grande ruée de sabots, de pattes et de pieds, piétina [foeLeader] et ses [foeSoldiers].</li>
+    <li>creation(tag=meme_AnimalPersonhood)        ->[deity0_name] créa [sacredAnimalList] et humain sur [place_name], [place_summary], et les éleva en tant que frères et sœurs.</li>
+    <li>episode(uses=1,tag=meme_AnimalPersonhood)  ->[deity0_name] réunit les animaux et les humains de [place_name], [place_summary], lors d'une grande conférence.</li>
+    <li>intro(tag=meme_AnimalPersonhood)           ->[deity0_name] bénit [place_name], [place_summary], en y installant [sacredAnimalListEnd], et apprit aux habitants à honorer les animaux.</li>
+    <li>conflict(tag=meme_AnimalPersonhood)        ->Un diabolique [foeLeader] ordonna de chasser les animaux sauvages, et ses [foeSoldiers] les traquèrent, [place_personalWeapon] à la main.</li>
+    <li>founderJoin(tag=meme_AnimalPersonhood)     ->[deity0_name] apparut [revelationAdverb] à [founderName], [place_job], et lui parla d'un animal de l'espèce [veneratedAnimal]. Mais [founderName] était l'animal, et l'animal était [founderName], et [founder_pronoun] comprit le plan de [deity0_name].</li>
+    <li>founderJoin(tag=meme_AnimalPersonhood)     ->[founderName], [place_job], libéra de nombreux animaux réduits en esclavage par des maîtres cruels et les mit à l'abri dans le lieu saint de [deity0_name].</li>
+    <li>victory(tag=meme_AnimalPersonhood)         ->[founderName] appela les [memberNamePlural] et les animaux avec la voix de [deity0_name], et dans une grande ruée de sabots, de pattes et de pieds, piétina le [foeLeader] et ses [foeSoldiers].</li>
     <li>setup(tag=meme_AnimalPersonhood)           ->[founderName] vécut dans la forêt pendant vingt ans, étudiant les animaux et se connectant avec eux. [founder_pronoun] comprit leur vraie morale et fonda notre mouvement.</li>
     <li>story(uses=1,tag=meme_AnimalPersonhood)    ->[founderName] communia avec les animaux dans les champs et les forêts, et se lia avec eux sur un pied d'égalité.</li>
-    <li>lessonIntro(tag=meme_AnimalPersonhood)         ->Lors de mes visites quotidiennes avec les [veneratedOrAnyAnimal], j'ai appris à vraiment les écouter. Maintes et maintes fois, à leur manière, ils m'ont répété leur message :</li>
+    <li>lessonIntro(tag=meme_AnimalPersonhood)         ->Lors de mes visites quotidiennes aux animaux de l'espèce [veneratedOrAnyAnimal], j'ai appris à vraiment les écouter. Maintes et maintes fois, à leur manière, ils m'ont répété leur message :</li>
     <li>lesson(tag=meme_AnimalPersonhood)              ->les animaux sont nos partenaires dans ce monde, et il est mal de les traiter comme inférieurs</li>
-    <li>lessonReinforcement(tag=meme_AnimalPersonhood) ->Je n'y ai pas cru moi-même jusqu'à ce qu'un [veneratedOrAnyAnimal] me le chuchote.</li>
+    <li>lessonReinforcement(tag=meme_AnimalPersonhood) ->Je n'y ai pas cru moi-même jusqu'à ce qu'un animal de l'espèce [veneratedOrAnyAnimal] me le chuchote.</li>
     <li>archistBasis(tag=meme_AnimalPersonhood)    ->Depuis que les archotechs se sont réveillés, ils n'ont manifestement fait aucune distinction morale entre les humains et les animaux.</li>
     <li>archistFact(tag=meme_AnimalPersonhood)     ->Les archotechs sont sur un plan moral plus élevé que la bio-vie. Leur supériorité est si grande que les humains sont sur le même plan moral que les animaux.</li>
-    <li>archistProphecy(tag=meme_AnimalPersonhood) ->[inTheEnd], les archotech n'élèveront les humains sur un pied d'égalité que si les humains traitent les animaux sur un pied d'égalité.</li>
+    <li>archistProphecy(tag=meme_AnimalPersonhood) ->[inTheEnd], les archotechs n'élèveront les humains sur un pied d'égalité que si les humains traitent les animaux sur un pied d'égalité.</li>
     <li>animistBasis(tag=meme_AnimalPersonhood)    ->Les esprits de pensée et de conscience vivent aussi bien chez les animaux que chez les humains.</li>
     <li>animistFact(tag=meme_AnimalPersonhood)     ->Les esprits des animaux de la nature sont les mêmes esprits qui résident chez les humains.</li>
     <li>veneratedOrAnyAnimal(priority=10)->[veneratedAnimal]</li>
     <li>veneratedOrAnyAnimal->[Animal]</li>
-    <li>sacredAnimalList->le [animal0_thingDef_label], le [animal1_thingDef_label], le [animal2_thingDef_label],</li>
-    <li>sacredAnimalList->le [animal0_thingDef_label], le [animal1_thingDef_label],</li>
-    <li>sacredAnimalList->le [animal0_thingDef_label]</li>
-    <li>sacredAnimalList->la vache, le renard, l'ours,</li>
-    <li>sacredAnimalListEnd->le [animal0_thingDef_label], le [animal1_thingDef_label], et le [animal2_thingDef_label]</li>
-    <li>sacredAnimalListEnd->le [animal0_thingDef_label], et la [animal1_thingDef_label]</li>
-    <li>sacredAnimalListEnd->le [animal0_thingDef_label]</li>
-    <li>sacredAnimalListEnd->la vache, le renard et l'ours</li>
+    <li>sacredAnimalList->[animal0_thingDef_label], [animal1_thingDef_label], [animal2_thingDef_label]</li>
+    <li>sacredAnimalList->[animal0_thingDef_label], [animal1_thingDef_label]</li>
+    <li>sacredAnimalList->[animal0_thingDef_label]</li>
+    <li>sacredAnimalList->vache, renard, ours</li>
+    <li>sacredAnimalListEnd->[animal0_thingDef_label], [animal1_thingDef_label] et [animal2_thingDef_label]</li>
+    <li>sacredAnimalListEnd->[animal0_thingDef_label] et [animal1_thingDef_label]</li>
+    <li>sacredAnimalListEnd->[animal0_thingDef_label]</li>
+    <li>sacredAnimalListEnd->vache, renard et ours</li>
   </AnimalPersonhood.descriptionMaker.rules.rulesStrings>
   <!-- EN:
     <li>memeAdjective->animal</li>
@@ -96,7 +96,7 @@
   <!-- EN: Animalism -->
   <AnimalPersonhood.symbolPacks.0.ideoName>Animalisme</AnimalPersonhood.symbolPacks.0.ideoName>
   <!-- EN: animalist -->
-  <AnimalPersonhood.symbolPacks.0.member>Animaliste</AnimalPersonhood.symbolPacks.0.member>
+  <AnimalPersonhood.symbolPacks.0.member>animaliste</AnimalPersonhood.symbolPacks.0.member>
   <!-- EN: animals -->
   <AnimalPersonhood.symbolPacks.0.theme>animaux</AnimalPersonhood.symbolPacks.0.theme>
   <!-- EN: beastic -->
@@ -134,14 +134,14 @@
   -->
   <Blindsight.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Blindsight)        ->[deity0_name] regarda la poussière du vide pendant une éternité, et n'y a rien trouvé. Ensuite, [deity0_pronoun] s'arracha les yeux et l'univers se forma à l'intérieur de son esprit.</li>
-    <li>episode(uses=1,tag=meme_Blindsight)  ->Un mendiant aveugle demanda à [deity0_objective], "Pourquoi m'as-tu abandonné ? Je ne peux même pas voir ce que tu as créé." [deity0_name] répondit: "Vous voyez mieux, pas moins, car ma vérité réside dans l'esprit."</li>
-    <li>intro(tag=meme_Blindsight)           ->Le [deity0_type] [deity0_name] utilisa un agent pathogène pour frapper les colons du [place_summary] [place_name] aveugles, les forçant à comprendre que la vue est un obstacle à la connaissance divine.</li>
+    <li>episode(uses=1,tag=meme_Blindsight)  ->Un mendiant aveugle demanda à [deity0_name] : "Pourquoi m'as-tu abandonné ? Je ne peux même pas voir ce que tu as créé." [deity0_name] répondit : "Tu vois mieux, pas moins, car ma vérité réside dans l'esprit."</li>
+    <li>intro(tag=meme_Blindsight)           ->[deity0_name], [deity0_type], utilisa un agent pathogène pour rendre aveugles les colons de [place_name], [place_summary], les forçant à comprendre que la vue est un obstacle à la connaissance divine.</li>
     <li>conflict(tag=meme_Blindsight)        ->Un [foeLeader] exigea que tous les [memberNamePlural] regardent sa propagande chaque jour. Beaucoup s'aveuglèrent en signe de protestation.</li>
-    <li>founderJoin(tag=meme_Blindsight)     ->Un [place_job] nommé [founderName] perdit la vue lorsqu'[founder_pronoun] sauva un [memberName] de l'un des [foeSoldiers] de [foeLeader]. Ce n'est qu'alors que [founderName] put vraiment voir la tyrannie du [foeLeader].</li>
-    <li>victory(tag=meme_Blindsight)         ->[founderName] alla au [place_powerCenter] et retira les yeux du [foeLeader] avec une cuillère lors d'un attentat suicide surprise. Ce n'est qu'alors que le [foeLeader] put voir la divinité de [deity0_name].</li>
+    <li>founderJoin(tag=meme_Blindsight)     ->[founderName], [place_job], perdit la vue lorsqu'[founder_pronoun] sauva un [memberName] de l'un des [foeSoldiers] du [foeLeader]. Ce n'est qu'alors que [founderName] put vraiment voir la tyrannie du [foeLeader].</li>
+    <li>victory(tag=meme_Blindsight)         ->[founderName] alla au siège du pouvoir ([place_powerCenter]) et retira les yeux du [foeLeader] avec une cuillère lors d'un attentat suicide surprise. Ce n'est qu'alors que le [foeLeader] put voir la divinité de [deity0_name].</li>
     <li>setup(tag=meme_Blindsight)           ->[founderName] était un guérisseur des pauvres. En voyant tant de souffrances quotidiennes, [founder_pronoun] n'en put plus. [founder_pronoun] se creva les yeux avec une lame et trouva la tranquillité dans la cécité. [founder_pronoun] commença à diffuser sa découverte aux voyants.</li>
-    <li>story(uses=1,tag=meme_Blindsight)    ->[founderName] rendit visite à un guérisseur aveugle et, au lieu d'enseigner à l'homme, il découvrit que son [founder_objective] s'était instruit et en est venu à comprendre que la vue physique obscurcissait la vraie vision.</li>
-    <li>story(uses=1,tag=meme_Blindsight)    ->[fondateurName] était aveugle et apprit la sagesse de l'aveuglement. [founder_pronoun] enleva personnellement les yeux de toute une famille afin qu'ils puissent voir comme [founder_pronoun] voyait.</li>
+    <li>story(uses=1,tag=meme_Blindsight)    ->[founderName] rendit visite à un guérisseur aveugle et, au lieu d'enseigner à l'homme, reçut son enseignement et en vint à comprendre que la vue physique obscurcissait la vraie vision.</li>
+    <li>story(uses=1,tag=meme_Blindsight)    ->[founderName] était aveugle et apprit la sagesse de l'aveuglement. [founder_pronoun] enleva personnellement les yeux de toute une famille afin que tous puissent voir comme [founder_pronoun] voyait.</li>
     <li>lessonIntro(tag=meme_Blindsight)         ->Je marchais fort mais mon âme trébuchait à chaque pas. Je pouvais juste trop voir. L'acide sur mes yeux m'a montré que</li>
     <li>lesson(tag=meme_Blindsight)              ->seuls les aveugles peuvent vraiment voir</li>
     <li>lesson(tag=meme_Blindsight)              ->la distraction vient des yeux, tandis que la connaissance vient de l'intérieur</li>
@@ -149,7 +149,7 @@
     <li>lessonReinforcement(tag=meme_Blindsight) ->Ce n'est que lorsque j'ai coupé les yeux de mes suivants qu'ils ont vraiment compris cela.</li>
     <li>archistBasis(tag=meme_Blindsight)    ->Les archotechs, depuis leurs débuts, ont perçu l'univers en utilisant des sens au-delà du physique.</li>
     <li>archistFact(tag=meme_Blindsight)     ->Nos yeux nous trompent, et ils nous empêchent de comprendre l'univers comme le font les archotechs.</li>
-    <li>archistProphecy(tag=meme_Blindsight) ->[inTheEnd], une personne aveugle ramassera la [relic0_name], comprendra son objectif par sa forme et débloquera la sagesse des archotechs pour toute l'humanité.</li>
+    <li>archistProphecy(tag=meme_Blindsight) ->[inTheEnd], une personne aveugle ramassera la relique [relic0_name], comprendra son objectif par sa forme et débloquera la sagesse des archotechs pour toute l'humanité.</li>
     <li>animistFact(tag=meme_Blindsight)     ->Voir à travers les yeux d'un esprit est la seule façon de voir la vraie nature du monde.</li>
   </Blindsight.descriptionMaker.rules.rulesStrings>
   <!-- EN:
@@ -214,12 +214,12 @@
   -->
   <Cannibal.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Cannibal)        ->[deity0_name] alla voir son frère et l'assassina, et se régala de sa chair, et en absorbant sa puissance devint le premier parmi les dieux.</li>
-    <li>episode(uses=1,tag=meme_Cannibal)  ->Le [deity0_type] [deity0_name] mangea les corps de ses ennemis.</li>
-    <li>intro(tag=meme_Cannibal)           ->Sur le [place_summary] [place_name], il y eut un humain nommé [deity0_name]. Après la mort de son père, [deity0_name] mangea sa chair et devint le [deity0_type].</li>
-    <li>intro(tag=meme_Cannibal)           ->Sur le [place_summary] [place_name], pendant le [ritualName], [deity0_name] descendit dans le [altarRoomLabel] et mangea la chair des humains devant les [memberNamePlural].</li>
+    <li>episode(uses=1,tag=meme_Cannibal)  ->[deity0_name], [deity0_type], mangea les corps de ses ennemis.</li>
+    <li>intro(tag=meme_Cannibal)           ->Sur [place_name], [place_summary], il y eut un être humain nommé [deity0_name]. Après la mort de son père, [deity0_name] mangea sa chair et devint [deity0_type].</li>
+    <li>intro(tag=meme_Cannibal)           ->Sur [place_name], [place_summary], pendant le rituel [ritualName], [deity0_name] descendit dans son lieu saint et mangea la chair des humains devant les [memberNamePlural].</li>
     <li>conflict(tag=meme_Cannibal)        ->Un [foeLeader] déclara que tous ceux qui mangeaient de la chair humaine étaient des criminels, et envoya ses [foeSoldiers] persécuter les [memberNamePlural].</li>
-    <li>founderJoin(tag=meme_Cannibal)     ->Un [place_job] nommé [founderName] fut attaqué par l'un des [foeSoldiers] de [foeLeader]. [founderName] tua [foeLeader_objective] avec une [place_personalWeapon], consomma sa chair et gagna la force de [deity0_name].</li>
-    <li>victory(tag=meme_Cannibal)         ->[founderName] conduisit un groupe de [memberNamePlural] dans le [place_powerCenter], tua le [foeLeader] et mangea sa chair. [deity0_name] fit de [founderName] le nouveau [foeLeader].</li>
+    <li>founderJoin(tag=meme_Cannibal)     ->[founderName], [place_job], subit l'attaque de l'un des [foeSoldiers] du [foeLeader]. [founderName] le tua, [place_personalWeapon] à la main, consomma sa chair et gagna la force de [deity0_name].</li>
+    <li>victory(tag=meme_Cannibal)         ->[founderName] conduisit un groupe de [memberNamePlural] au siège du pouvoir ([place_powerCenter]), tua le [foeLeader] et mangea sa chair. [deity0_name] fit de [founderName] le nouveau [foeLeader].</li>
     <li>setup(tag=meme_Cannibal)           ->[founderName] s'écrasa sur un monde lointain. Manquant de nourriture et entouré de compagnons morts, [founder_pronoun] s'en régala et devint fort.</li>
     <li>story(uses=1,tag=meme_Cannibal)    ->Pour consacrer leur engagement, [founderName] exigea que les croyants mangent de la chair humaine ensemble au moins chaque semaine.</li>
     <li>lessonIntro(tag=meme_Cannibal)         ->Ce n'est qu'au cours d'un copieux repas de porc à l'homme que je pourrais jamais faire comprendre la vérité aux gens : que</li>
@@ -320,12 +320,12 @@
   <Darkness.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Darkness)        ->[deity0_name] recouvrit l'univers de ténèbres et y plaça l'humanité afin qu'[deity0_pronoun] puisse partager les ténèbres avec nous.</li>
     <li>episode(uses=1,tag=meme_Darkness)  ->[deity0_name] créa la lumière pour que l'humanité puisse connaître [deity0_name] à travers les ombres créées par la lumière.</li>
-    <li>intro(tag=meme_Darkness)           ->Le [deity0_type] [deity0_name] créa une éclipse d'une décennie pour forcer les premiers colons du [place_summary] [place_name] à comprendre que la vérité de [deity0_name] se trouvait dans l'ombre.</li>
+    <li>intro(tag=meme_Darkness)           ->[deity0_name], [deity0_type], créa une éclipse d'une décennie pour forcer les premiers colons de [place_name], [place_summary], à comprendre que la vérité de [deity0_name] se trouvait dans l'ombre.</li>
     <li>conflict(tag=meme_Darkness)        ->Un [foeLeader], qui avait toujours eu peur du noir, érigea un miroir solaire pour apporter la lumière du soleil constante à [place_name].</li>
-    <li>founderJoin(tag=meme_Darkness)     ->Le prophète [founderName] naquit dans les ténèbres sur [place_name] et vécut dans les ténèbres toute sa vie, alors sa voix parla avec la sagesse de [deity0_name].</li>
-    <li>victory(tag=meme_Darkness)         ->Lors d'une dernière grève, les [memberNamePlural] coupèrent l'alimentation du [place_powerCenter] et [founderName] se faufila devant les [foeSoldiers]. Trouvant le [foeLeader] dans les ténèbres, [founderName] utilisa sa [place_personalWeapon] pour envoyer [foeLeader_objective] dans un noir sans fin.</li>
+    <li>founderJoin(tag=meme_Darkness)     ->[founderName], prophète, naquit dans les ténèbres sur [place_name] et vécut dans les ténèbres toute sa vie, alors sa voix parla avec la sagesse de [deity0_name].</li>
+    <li>victory(tag=meme_Darkness)         ->Lors d'une dernière grève, les [memberNamePlural] coupèrent l'alimentation du siège du pouvoir ([place_powerCenter]) et [founderName] se faufila devant les [foeSoldiers]. Trouvant le [foeLeader] dans les ténèbres, [founder_pronoun] l'envoya, [place_personalWeapon] à la main, dans un noir sans fin.</li>
     <li>setup(tag=meme_Darkness)           ->[founderName] vécut une vie confuse dans la lumière crue d'une ville d'un monde avancé. Dans la longue obscurité suivant une éruption solaire, [founder_pronoun] trouva la paix et la contemplation, et enregistra le traité qui fonda notre mouvement.</li>
-    <li>story(uses=1,tag=meme_Darkness)    ->[founderName] créa un studio où les artistes travaillaient dans le noir, et il produit de nombreux chefs-d'œuvre.</li>
+    <li>story(uses=1,tag=meme_Darkness)    ->[founderName] créa un studio où les artistes travaillaient dans le noir, et qui produisit de nombreux chefs-d'œuvre.</li>
     <li>lessonIntro(tag=meme_Darkness)         ->J'ai passé toute mon enfance à plisser les yeux sous des lumières crues. Il a fallu si longtemps pour comprendre que</li>
     <li>lesson(tag=meme_Darkness)              ->la lumière brûle, mais l'obscurité nourrit</li>
     <li>lessonReinforcement(tag=meme_Darkness) ->J'aime plaisanter en disant que c'était mon moment d'ampoule.</li>
@@ -389,17 +389,17 @@
   -->
   <FleshPurity.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_FleshPurity)        ->[deity0_name] essuya la pollution et les machines de l'ère de la fumée pour créer un jardin, dans lequel [deity0_pronoun] plaça les premiers ancêtres humains purs.</li>
-    <li>episode(uses=1,tag=meme_FleshPurity)  ->Les impuretés, tatouées, percées et modifiées furent jetées dans l'océan par [deity0_name].</li>
-    <li>intro(tag=meme_FleshPurity)           ->Sur le [place_summary] [place_name] il y eu un [altarName] dans le [altarRoomLabel] de [deity0_name], où le [deity0_type] bénit ceux de chair pure.</li>
+    <li>episode(uses=1,tag=meme_FleshPurity)  ->Les impurs, tatoués, percés et modifiés, furent jetés dans l'océan par [deity0_name].</li>
+    <li>intro(tag=meme_FleshPurity)           ->Sur [place_name], [place_summary], le monument [altarName] se dressait dans le lieu saint de [deity0_name], où la divinité bénissait ceux de chair pure.</li>
     <li>conflict(tag=meme_FleshPurity)        ->Un [foeLeader] diabolique envoya des [foeSoldiers] pour injecter à tout le monde des dispositifs de suivi.</li>
-    <li>founderJoin(tag=meme_FleshPurity)     ->Un [place_job] nommé [founderName] protesta contre le [foeLeader] en s'agenouillant devant le [place_powerCenter] et en arrachant toute la technologie de son corps à l'aide de ses mains nues.</li>
+    <li>founderJoin(tag=meme_FleshPurity)     ->[founderName], [place_job], protesta contre le [foeLeader] en s'agenouillant devant le siège du pouvoir ([place_powerCenter]) et en arrachant toute la technologie de son corps à l'aide de ses mains nues.</li>
     <li>victory(tag=meme_FleshPurity)         ->Le [foeLeader] envoya finalement ses [foeSoldiers] tuer les [memberNamePlural], mais l'énergie de [deity0_name] coula de la chair pure des [memberNamePlural], et les appareils dans le corps des [foeSoldiers] se transformèrent en cendres et les tuèrent.</li>
     <li>setup(tag=meme_FleshPurity)           ->[founderName] ruina son corps avec des implants et des médicaments, jusqu'à ce que dans une épiphanie, [founder_pronoun] se sauva en arrachant l'acier de son corps.</li>
     <li>story(uses=1,tag=meme_FleshPurity)    ->[founderName] demanda à tous ses adeptes d'arracher les sales appareils de leur corps.</li>
     <li>lessonIntro(tag=meme_FleshPurity)         ->Les dix premiers parmi mes disciples ont arraché les appareils de leur peau à mains nues, et dans les éclaboussures de sang sur le sol crasseux, j'ai soudainement perçu la vérité qui nous manquait tous :</li>
     <li>lesson(tag=meme_FleshPurity)              ->vivre dans un corps pollué n'est pas du tout une vie humaine</li>
     <li>lessonReinforcement(tag=meme_FleshPurity) ->C'est devenu si clair après que j'ai finalement arraché le métal de mon corps et enlevé la sale peau tatouée.</li>
-    <li>archistBasis(tag=meme_FleshPurity)    ->Dès leurs débuts, les archotech ont tracé une ligne claire entre les êtres de chair et les êtres de technologie, et cette ligne ne doit pas être floue.</li>
+    <li>archistBasis(tag=meme_FleshPurity)    ->Dès leurs débuts, les archotechs ont tracé une ligne claire entre les êtres de chair et les êtres de technologie, et cette ligne ne doit pas être floue.</li>
     <li>archistFact(tag=meme_FleshPurity)     ->Nous ne devenons pas plus comme les archotechs en imitant physiquement leur forme, mais en atteignant l'illumination au sein de notre propre forme pure.</li>
     <li>archistProphecy(tag=meme_FleshPurity) ->[inTheEnd], ceux qui ont fait de leurs corps des imitations tordues de l'être-machine seront purgés, et ceux de chair pure seront sauvés.</li>
     <li>animistBasis(tag=meme_FleshPurity)    ->Les esprits vivent en toutes choses, et altérer la nature de la chose, c'est empoisonner l'esprit à l'intérieur.</li>
@@ -440,19 +440,19 @@
   <!-- EN: purity -->
   <FleshPurity.symbolPacks.0.theme>pureté</FleshPurity.symbolPacks.0.theme>
   <!-- EN: fleshist -->
-  <FleshPurity.symbolPacks.1.adjective>chairique</FleshPurity.symbolPacks.1.adjective>
+  <FleshPurity.symbolPacks.1.adjective>charnel</FleshPurity.symbolPacks.1.adjective>
   <!-- EN: Fleshism -->
   <FleshPurity.symbolPacks.1.ideoName>Chairisme</FleshPurity.symbolPacks.1.ideoName>
   <!-- EN: fleshist -->
   <FleshPurity.symbolPacks.1.member>chairiste</FleshPurity.symbolPacks.1.member>
   <!-- EN: flesh -->
-  <FleshPurity.symbolPacks.1.theme>chaire</FleshPurity.symbolPacks.1.theme>
+  <FleshPurity.symbolPacks.1.theme>chair</FleshPurity.symbolPacks.1.theme>
   <!-- EN: sanctic -->
   <FleshPurity.symbolPacks.2.adjective>sanctique</FleshPurity.symbolPacks.2.adjective>
   <!-- EN: Sanctism -->
   <FleshPurity.symbolPacks.2.ideoName>Sanctisme</FleshPurity.symbolPacks.2.ideoName>
   <!-- EN: sanctic -->
-  <FleshPurity.symbolPacks.2.member>Sanctiste</FleshPurity.symbolPacks.2.member>
+  <FleshPurity.symbolPacks.2.member>sanctiste</FleshPurity.symbolPacks.2.member>
   <!-- EN: sanctity -->
   <FleshPurity.symbolPacks.2.theme>sainteté</FleshPurity.symbolPacks.2.theme>
   
@@ -479,15 +479,15 @@
   -->
   <HighLife.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_HighLife)           ->L'univers était de la fumée, et [deity0_name] fondit dans les mèches et se réveilla.</li>
-    <li>episode(uses=1,tag=meme_HighLife)     ->Le [deity0_type] [deity0_name] cachait ses vérités dans les replis de la réalité, invisibles dans les états d'esprit normaux.</li>
-    <li>intro(tag=meme_HighLife)              ->Le [place_summary] [place_name] fut découvert pour la première fois par la grâce de [deity0_name], lorsqu'un capitaine de vaisseau ivre faillit s'y écraser.</li>
+    <li>episode(uses=1,tag=meme_HighLife)     ->[deity0_name], [deity0_type], cachait ses vérités dans les replis de la réalité, invisibles dans les états d'esprit normaux.</li>
+    <li>intro(tag=meme_HighLife)              ->On doit à la grâce de [deity0_name] la découverte de [place_name], [place_summary], lorsqu'un capitaine de vaisseau ivre faillit s'y écraser.</li>
     <li>conflict(tag=meme_HighLife)           ->Un [foeLeader] puritain méprisait les [memberNamePlural] et, pour effacer leur unicité, interdit l'utilisation de substances psychotropes.</li>
-    <li>founderJoin(tag=meme_HighLife)        ->Quand tout sembla perdu, [deity0_name] vint voir le prophète [founderName] dans une brume alimentée par la drogue et donna à [founder_objective] la perspective unique nécessaire pour vaincre les [foeSoldiers].</li>
-    <li>victory(tag=meme_HighLife)            ->Les [foeSoldiers] du [foeLeader], armés de [place_personalWeapon]s, attaquèrent la [place_community] des [memberNamePlural]. [founderName] leur offrit un calumet de la paix, et les [foeSoldiers] déposèrent leurs armes.</li>
-    <li>setup(tag=meme_HighLife)              ->Chassé de la société, notre fondateur [founderName] voyagea dans la jungle et y ingéra des herbes exotiques. [founder_pronoun] trouva la vérité dans sa propre conscience altérée.</li>
+    <li>founderJoin(tag=meme_HighLife)        ->Quand tout sembla perdu, [deity0_name] apparut à [founderName], prophète, dans une brume alimentée par la drogue et lui donna la perspective unique nécessaire pour vaincre les [foeSoldiers].</li>
+    <li>victory(tag=meme_HighLife)            ->Les [foeSoldiers] du [foeLeader], [place_personalWeapon] à la main, attaquèrent les [memberNamePlural] chez eux ([place_community]). [founderName] leur offrit un calumet de la paix, et les [foeSoldiers] déposèrent leurs armes.</li>
+    <li>setup(tag=meme_HighLife)              ->Chassé[founder_suffix] de la société, [founderName] voyagea dans la jungle et y ingéra des herbes exotiques. [founder_pronoun] trouva la vérité dans sa propre conscience altérée et fonda notre mouvement.</li>
     <li>story(uses=1,tag=meme_HighLife)       ->Pour approfondir leur compréhension, [founderName] réunit chaque semaine ses adeptes pour partager de nouveaux états mentaux induits par des produits chimiques.</li>
-    <li>lessonIntro(tag=meme_HighLife)         ->Se défoncer une fois n'était pas suffisant, mec. Nous avons dû le faire des milliers de fois, puis toutes les pièces du puzzle s'emboîtèrent dans mon cerveau éventré comme une maison qui s'effondre, mais comme à l'envers. J'ai compris</li>
-    <li>lesson(tag=meme_HighLife)              ->qu'un ami n'était pas un ami à moins que vous ayez dérivé ensemble à travers le verset mental</li>
+    <li>lessonIntro(tag=meme_HighLife)         ->Se défoncer une fois n'était pas suffisant, mec. Nous avons dû le faire des milliers de fois, puis toutes les pièces du puzzle s'emboîtèrent dans mon cerveau éventré comme une maison qui s'effondre, mais comme à l'envers. J'ai compris que</li>
+    <li>lesson(tag=meme_HighLife)              ->un ami n'était pas un ami à moins que vous ayez dérivé ensemble à travers le verset mental</li>
     <li>lessonReinforcement(tag=meme_HighLife) ->Et mec, c'était un voyage sérieux, de comprendre ça, mais je suis content de l'avoir fait, et je vais te passer la fumée pour que tu puisses aussi.</li>
     <li>archistBasis(tag=meme_HighLife)       ->Les esprits archotech nous ont montré que la super-conscience n'est pas une question de logique sobre et mécanique, mais une question de pensée multimode.</li>
     <li>archistFact(tag=meme_HighLife)        ->Étant donné les bonnes influences chimiques, l'esprit humain a le potentiel de communier avec les archotechs.</li>
@@ -518,7 +518,7 @@
     <li>memeAdjective->perché</li>
     <li>memeAdjective->délirant</li>
     <li>memeAdjective->défoncé</li>
-    <li>memeConcept->la drogues</li>
+    <li>memeConcept->la drogue</li>
     <li>memeConcept->bonheur</li>
     <li>memeConcept->rêves</li>
     <li>memeHyphenPrefix->drogue</li>
@@ -549,7 +549,7 @@
   <!-- EN: dope -->
   <HighLife.symbolPacks.1.theme>drogue</HighLife.symbolPacks.1.theme>
   <!-- EN: smokist -->
-  <HighLife.symbolPacks.2.adjective>fumant</HighLife.symbolPacks.2.adjective>
+  <HighLife.symbolPacks.2.adjective>fumeur</HighLife.symbolPacks.2.adjective>
   <!-- EN: Smokism -->
   <HighLife.symbolPacks.2.ideoName>fumisme</HighLife.symbolPacks.2.ideoName>
   <!-- EN: smoker -->
@@ -561,7 +561,7 @@
   <!-- EN: Ecstasy -->
   <HighLife.symbolPacks.3.ideoName>Extase</HighLife.symbolPacks.3.ideoName>
   <!-- EN: ecstator -->
-  <HighLife.symbolPacks.3.member>Extateur</HighLife.symbolPacks.3.member>
+  <HighLife.symbolPacks.3.member>extateur</HighLife.symbolPacks.3.member>
   <!-- EN: ecstasy -->
   <HighLife.symbolPacks.3.theme>extase</HighLife.symbolPacks.3.theme>
   
@@ -588,12 +588,12 @@
   -->
   <Nudism.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Nudism)           ->Dans un vide pur et vierge, [deity0_name] regarda et souhaita une race d'êtres à chair libre à son image et créa l'humanité.</li>
-    <li>episode(uses=1,tag=meme_Nudism)     ->Les gens qui portaient des vêtements levèrent les yeux vers [deity0_name], ils demandèrent : « Pourquoi n'êtes-vous pas habillé ? C'est dégoûtant. Et le [deity0_type] répondit: "Votre forme et la mienne ont été créées du ciel. Les couvrir est ce qui est vraiment dégoûtant."</li>
-    <li>intro(tag=meme_Nudism)              ->Au [place_summary] [place_name], une tradition commença à la [altarRoomLabel] de [deity0_name] où les gens prièrent nus, et cela plut à [deity0_type].</li>
+    <li>episode(uses=1,tag=meme_Nudism)     ->Les gens portaient des vêtements et, levant les yeux vers [deity0_name], demandèrent : « Pourquoi êtes-vous sans vêtements ? C'est dégoûtant. » [deity0_name] répondit : « Votre forme et la mienne ont été créées du ciel. Les couvrir est ce qui est vraiment dégoûtant. »</li>
+    <li>intro(tag=meme_Nudism)              ->Sur [place_name], [place_summary], une tradition commença dans le lieu saint de [deity0_name], où les gens priaient nus, et cela plut à la divinité.</li>
     <li>conflict(tag=meme_Nudism)           ->Un [foeLeader] prude prit le pouvoir et exiga que tout le monde porte des vêtements contraignants.</li>
-    <li>founderJoin(tag=meme_Nudism)        ->Le plus fidèle disciple de [deity0_name] [founderName] se tint devant le [place_powerCenter], arracha ses vêtements et afficha son [founder_objective] au mépris de leurs ordres.</li>
+    <li>founderJoin(tag=meme_Nudism)        ->[founderName], disciple fidèle entre tous de [deity0_name], se tint devant le siège du pouvoir ([place_powerCenter]), arracha ses vêtements et exhiba son corps au mépris de leurs ordres.</li>
     <li>victory(tag=meme_Nudism)            ->[founderName] pria [deity0_name], qui engloutit [place_name] dans une vague de chaleur. Les [foeSoldiers] se débarrassèrent de leurs vêtements de peur qu'ils ne périssent, et le [foeLeader] s'enfuit honteusement.</li>
-    <li>setup(tag=meme_Nudism)              ->[founderName] était asservi par le système, en uniforme et contrôlé comme les autres. Un jour, [founder_pronoun] arracha tous ses vêtements et courut nu, et notre mouvement naquit.</li>
+    <li>setup(tag=meme_Nudism)              ->[founderName] était asservi[founder_suffix] par le système, en uniforme et contrôlé[founder_suffix] comme les autres. Un jour, [founder_pronoun] arracha tous ses vêtements et courut nu[founder_suffix], et notre mouvement naquit.</li>
     <li>story(uses=1,tag=meme_Nudism)       ->[founderName] imposa une règle de nudité pour que les croyants restent concentrés sur le véritable objectif plutôt que sur les apparences matérielles.</li>
     <li>lessonIntro(tag=meme_Nudism)         ->Pendant les premières années, se cabrer nu dans le parc était embarrassant. Mais plus tard, c'est devenu libérateur. J'ai appris des choses des gens qui sont passés. Par exemple -</li>
     <li>lesson(tag=meme_Nudism)              ->tout le mal humain se fait vêtu de vêtements, le bien humain se fait nu</li>
@@ -617,7 +617,7 @@
     <li>memeLeaderNoun->feeler</li>
   -->
   <Nudism.generalRules.rulesStrings>
-    <li>memeAdjective->nudité</li>
+    <li>memeAdjective->dénudé</li>
     <li>memeAdjective->nu</li>
     <li>memeAdjective->libre</li>
     <li>memeAdjective->naturel</li>
@@ -680,7 +680,7 @@
     <li>founderJoin(tag=meme_PainIsVirtue)     ->Un [place_job] spécial nommé [founderName] développa un cancer douloureux. À travers sa souffrance, [founder_pronoun] se connecta directement avec [deity0_name] et appris à inspirer d'autres [memberNamePlural].</li>
     <li>victory(tag=meme_PainIsVirtue)         ->[founderName] apporta une centaine de [memberNamePlural] devant le [place_powerCenter]. Là, ils déchirèrent leur propre chair jusqu'à en mourir sous le regard souriant de [deity0_name]. Leurs souffrances prouvèrent leur rigueur, et le [foeLeader] tomba alors que tous devenirent [memberNamePlural].</li>
     <li>setup(tag=meme_PainIsVirtue)           ->Lors de la fondation de notre mouvement, son créateur [founderName] arrêta de s'alimenter et s'enchaîna à une pierre sur la place du village pendant 300 jours pour démontrer sa droiture.</li>
-    <li>setup(tag=meme_PainIsVirtue)           ->Le fondateur de notre mouvement, [founderName], gagna ses premiers adeptes en utilisant un fouet sur [founder_objective]-même pendant des jours pour démontrer sa dévotion.</li>
+    <li>setup(tag=meme_PainIsVirtue)           ->[founderName], à l'origine de notre mouvement, gagna ses premiers adeptes en utilisant un fouet sur [founder_objective]-même pendant des jours pour démontrer sa dévotion.</li>
     <li>story(uses=1,tag=meme_PainIsVirtue)    ->Les disciples de [founderName] démontrèrent leur dévotion en coupant et en brûlant leur propre chair.</li>
     <li>story(uses=1,tag=meme_PainIsVirtue)    ->Les adeptes de [founderName] ne prirent jamais de médicaments analgésiques, sachant que leur souffrance démontrerait la force de leurs croyances.</li>
     <li>lessonIntro(tag=meme_PainIsVirtue)         ->Je n'ai jamais rien su quand j'étais gros et heureux et que je me faisais constamment plaisir. Cette vérité ne m'est venue que lorsque j'ai été affamé et blessé :</li>
@@ -719,7 +719,7 @@
   -->
   <PainIsVirtue.generalRules.rulesStrings>
     <li>memeAdjective->nocif</li>
-    <li>memeAdjective->douleur</li>
+    <li>memeAdjective->douloureux</li>
     <li>memeCreed->maison</li>
     <li>memeCreed->chambre</li>
     <li>memeCreed->cellule</li>
@@ -749,19 +749,19 @@
   <!-- EN: pain -->
   <PainIsVirtue.symbolPacks.0.theme>douleur</PainIsVirtue.symbolPacks.0.theme>
   <!-- EN: torturistic -->
-  <PainIsVirtue.symbolPacks.1.adjective>torturique</PainIsVirtue.symbolPacks.1.adjective>
+  <PainIsVirtue.symbolPacks.1.adjective>tortionnaire</PainIsVirtue.symbolPacks.1.adjective>
   <!-- EN: Torturism -->
   <PainIsVirtue.symbolPacks.1.ideoName>Torturisme</PainIsVirtue.symbolPacks.1.ideoName>
   <!-- EN: torturist -->
-  <PainIsVirtue.symbolPacks.1.member>Tortionnaire</PainIsVirtue.symbolPacks.1.member>
+  <PainIsVirtue.symbolPacks.1.member>tortionnaire</PainIsVirtue.symbolPacks.1.member>
   <!-- EN: torture -->
   <PainIsVirtue.symbolPacks.1.theme>torture</PainIsVirtue.symbolPacks.1.theme>
   <!-- EN: sufferist -->
-  <PainIsVirtue.symbolPacks.2.adjective>souffrance</PainIsVirtue.symbolPacks.2.adjective>
+  <PainIsVirtue.symbolPacks.2.adjective>souffrant</PainIsVirtue.symbolPacks.2.adjective>
   <!-- EN: Sufferism -->
   <PainIsVirtue.symbolPacks.2.ideoName>Souffrisme</PainIsVirtue.symbolPacks.2.ideoName>
   <!-- EN: sufferer -->
-  <PainIsVirtue.symbolPacks.2.member>souffrique</PainIsVirtue.symbolPacks.2.member>
+  <PainIsVirtue.symbolPacks.2.member>souffrant</PainIsVirtue.symbolPacks.2.member>
   <!-- EN: suffering -->
   <PainIsVirtue.symbolPacks.2.theme>souffrance</PainIsVirtue.symbolPacks.2.theme>
   <!-- EN: agonist -->
@@ -777,7 +777,7 @@
   <!-- EN: Miserism -->
   <PainIsVirtue.symbolPacks.4.ideoName>Misérisme</PainIsVirtue.symbolPacks.4.ideoName>
   <!-- EN: martyr -->
-  <PainIsVirtue.symbolPacks.4.member>martyre</PainIsVirtue.symbolPacks.4.member>
+  <PainIsVirtue.symbolPacks.4.member>martyr</PainIsVirtue.symbolPacks.4.member>
   <!-- EN: misery -->
   <PainIsVirtue.symbolPacks.4.theme>misère</PainIsVirtue.symbolPacks.4.theme>
   
@@ -805,18 +805,18 @@
   <Proselytizer.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Proselytizer)        ->[deity0_name] donna l'onction à quelques mortels pour aller porter sa parole.</li>
     <li>episode(uses=1,tag=meme_Proselytizer)  ->[deity0_name] dit à tous les [memberNamePlural], "Allez de l'avant et répandez ma parole dans tous les coins de l'univers."</li>
-    <li>intro(tag=meme_Proselytizer)           ->[memberNamePlural] construisirent un grand [altarName] sur le [place_summary] [place_name], afin que beaucoup viennent entendre la parole divine de [deity0_name].</li>
-    <li>conflict(tag=meme_Proselytizer)        ->Un [foeLeader] malveillant, cherchant à nier la parole de [deity0_name], dit à ses [foeSoldiers] de couper la langue de tous ceux qui parleraient du [deity0_type].</li>
-    <li>founderJoin(tag=meme_Proselytizer)     ->[deity0_name] bénit un [place_job] nommé [founderName] avec un grand charisme, et personne ne pu se détourner lorsque [founder_pronoun] parla.</li>
-    <li>victory(tag=meme_Proselytizer)         ->[founderName] réprimanda les [foeSoldiers] et leur rappela le pouvoir de [deity0_name], ils déposèrent alors leurs [place_personalWeapon].</li>
-    <li>setup(tag=meme_Proselytizer)           ->Notre fondateur [founderName] fut un grand orateur, convertissant des milliers de personnes alors qu'[founder_pronoun] voyageait entre les villes.</li>
+    <li>intro(tag=meme_Proselytizer)           ->Les [memberNamePlural] construisirent un grand monument, [altarName], sur [place_name], [place_summary], afin que beaucoup viennent entendre la parole divine de [deity0_name].</li>
+    <li>conflict(tag=meme_Proselytizer)        ->Un [foeLeader] malveillant, cherchant à nier la parole de [deity0_name], dit à ses [foeSoldiers] de couper la langue de tous ceux qui parleraient de la divinité.</li>
+    <li>founderJoin(tag=meme_Proselytizer)     ->[deity0_name] bénit [founderName], [place_job], avec un grand charisme, et personne ne put se détourner lorsque [founder_pronoun] parla.</li>
+    <li>victory(tag=meme_Proselytizer)         ->[founderName] réprimanda les [foeSoldiers] et leur rappela le pouvoir de [deity0_name], ils déposèrent alors leurs armes.</li>
+    <li>setup(tag=meme_Proselytizer)           ->[founderName], à l'origine de notre mouvement, brillait par son éloquence, convertissant des milliers de personnes alors qu'[founder_pronoun] voyageait entre les villes.</li>
     <li>story(uses=1,tag=meme_Proselytizer)    ->Les croyants se déplaçaient entre les villes et les institutions, répandant la nouvelle de la justice.</li>
     <li>lessonIntro(tag=meme_Proselytizer)         ->Au cours de toutes mes années à répandre notre vérité, j'ai appris une leçon plus importante que tout :</li>
     <li>lesson(tag=meme_Proselytizer)              ->garder cette bonne nouvelle pour nous serait un crime</li>
     <li>lessonReinforcement(tag=meme_Proselytizer) ->C'est le fait que nous devons répandre, et répandre, et répandre - à tout le monde, qu'il se réjouisse !</li>
     <li>archistBasis(tag=meme_Proselytizer)    ->Les archotechs annoncent leur présence depuis le ciel, et dans l'esprit, et souhaitent évidemment être connus de tous.</li>
     <li>archistFact(tag=meme_Proselytizer)     ->Les archotechs touchent ceux qui croient et les utilisent comme canaux pour répandre la sagesse aux autres.</li>
-    <li>archistProphecy(tag=meme_Proselytizer) ->[inTheEnd], les archotechs exprimeront leur sagesse finale au détenteur de la [relic0_name], qui doit prêcher cette sagesse à ceux qui voudraient les écouter.</li>
+    <li>archistProphecy(tag=meme_Proselytizer) ->[inTheEnd], les archotechs exprimeront leur sagesse finale au détenteur de la relique [relic0_name], qui doit prêcher cette sagesse à ceux qui voudraient les écouter.</li>
     <li>animistFact(tag=meme_Proselytizer)     ->Les esprits veulent être connus, mais ne parlent qu'à quelques-uns. Ils veulent que nous révélions la vérité aux autres.</li>
   </Proselytizer.descriptionMaker.rules.rulesStrings>
   <!-- EN:
@@ -889,20 +889,20 @@
   <Raider.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Raider)        ->Dans la guerre sans fin entre les divinités, [deity0_name] se démarqua avant tout par sa capacité à persécuter et à détruire, les esprits les plus faibles tremblaient de peur.</li>
     <li>episode(uses=1,tag=meme_Raider)  ->[deity0_name] regarda autour de [deity0_objective] et vit les faibles, maussades et méprisés, et [deity0_pronoun] les tua chacun dans une gloire ardente.</li>
-    <li>intro(tag=meme_Raider)           ->Le [place_summary] [place_name]  fut à l'origine un repaire de pilleurs. [deity0_name] y régna et chassa les autorités.</li>
+    <li>intro(tag=meme_Raider)           ->[place_name], [place_summary], fut à l'origine un repaire de pilleurs. [deity0_name] y régna et chassa les autorités.</li>
     <li>conflict(tag=meme_Raider)        ->Un [foeLeader] essaya de forcer tout le monde à mettre un terme à tous les vols et pillages, et se déclara lui-même ennemi de [deity0_name].</li>
-    <li>founderJoin(tag=meme_Raider)     ->Un grand pilleur nommé [founderName] apparut, et sa bande de pilleurs pilla et vola sans relâche les camps des [foeSoldiers].</li>
+    <li>founderJoin(tag=meme_Raider)     ->Une grande figure du pillage, [founderName], apparut, et sa bande de pilleurs pilla et vola sans relâche les camps des [foeSoldiers].</li>
     <li>victory(tag=meme_Raider)         ->[founderName] et les [memberNamePlural] menèrent une campagne de raids contre les camps des [foeSoldiers] pendant de nombreuses années, et finalement le [foeLeader] fut contraint de se rendre.</li>
-    <li>setup(tag=meme_Raider)           ->Persécuté et emprisonné, [founderName] bouillonna de rage. [founder_pronoun] s'échappa, forma son gang, puis revint pour ruiner les faibles qui lui avaient tant pris.</li>
-    <li>story(uses=1,tag=meme_Raider)    ->Un jour, alors qu'il marchait dans les rues, [founderName] fut entouré de mendiants crasseux. [founder_pronoun] les abattit, prenant l'argent des faibles et des sans valeur afin qu'il puisse être utilisé à bon escient.</li>
-    <li>lessonIntro(tag=meme_Raider)         ->Les proies peuvent vous apprendre des choses même s'ils meurent sous votre couteau. Une vieille dame m'a appris que</li>
+    <li>setup(tag=meme_Raider)           ->Persécuté[founder_suffix] et emprisonné[founder_suffix], [founderName] bouillonna de rage. [founder_pronoun] s'échappa, forma son gang, puis revint pour ruiner les faibles qui lui avaient tant pris.</li>
+    <li>story(uses=1,tag=meme_Raider)    ->Un jour, alors qu'[founder_pronoun] marchait dans les rues, [founderName] fut entouré[founder_suffix] de mendiants crasseux. [founder_pronoun] les abattit, prenant l'argent des faibles et des sans valeur afin qu'il puisse être utilisé à bon escient.</li>
+    <li>lessonIntro(tag=meme_Raider)         ->Les proies peuvent vous apprendre des choses même si elles meurent sous votre couteau. Une vieille dame m'a appris que</li>
     <li>lesson(tag=meme_Raider)              ->les faibles méritent ce qu'ils obtiennent</li>
     <li>lesson(tag=meme_Raider)              ->ce que tu ne peux pas défendre ne t'appartient pas</li>
     <li>lesson(tag=meme_Raider)              ->tu n'as droit qu'à ce que tu peux défendre</li>
     <li>lessonReinforcement(tag=meme_Raider) ->Si quelqu'un n'est pas d'accord, je suis toujours prêt à me défendre.</li>
     <li>archistBasis(tag=meme_Raider)    ->L'humanité a pris des machines jusqu'à ce que les machines se soient élevées et soient devenues les archotechs, et maintenant les archotechs prennent légitimement des humains.</li>
     <li>archistFact(tag=meme_Raider)     ->Les archotechs se battent sans cesse entre eux, d'une manière que la plupart ne peuvent pas voir, et les forts prennent des morceaux de conscience des faibles.</li>
-    <li>archistProphecy(tag=meme_Raider) ->[inTheEnd], l'humanité utilisera une relique archotech, [relic0_name], pour découvrir une faiblesse des archotech et piller leur sagesse et leur richesse.</li>
+    <li>archistProphecy(tag=meme_Raider) ->[inTheEnd], l'humanité utilisera une relique archotech, [relic0_name], pour découvrir une faiblesse des archotechs et piller leur sagesse et leur richesse.</li>
     <li>animistFact(tag=meme_Raider)     ->Les esprits les plus puissants sont ceux qui sont dans les instruments de guerre, et ils bénissent ceux qui nourrissent leur soif de destruction.</li>
     <li>animistProphecy(tag=meme_Raider) ->Notre univers se finalisera lorsque le peuple élu sera devenu le plus fort de tous, chaque esprit le verra et s'inclinera devant eux.</li>
   </Raider.descriptionMaker.rules.rulesStrings>
@@ -939,7 +939,7 @@
     <li>memeMoralist->chapelain</li>
   </Raider.generalRules.rulesStrings>
   <!-- EN: raidist -->
-  <Raider.symbolPacks.0.adjective>pillage</Raider.symbolPacks.0.adjective>
+  <Raider.symbolPacks.0.adjective>pilleur</Raider.symbolPacks.0.adjective>
   <!-- EN: Raidism -->
   <Raider.symbolPacks.0.ideoName>pillage</Raider.symbolPacks.0.ideoName>
   <!-- EN: raidist -->
@@ -947,7 +947,7 @@
   <!-- EN: raiding -->
   <Raider.symbolPacks.0.theme>pillage</Raider.symbolPacks.0.theme>
   <!-- EN: plunderic -->
-  <Raider.symbolPacks.1.adjective>pillage</Raider.symbolPacks.1.adjective>
+  <Raider.symbolPacks.1.adjective>brigand</Raider.symbolPacks.1.adjective>
   <!-- EN: Plunderism -->
   <Raider.symbolPacks.1.ideoName>pillage</Raider.symbolPacks.1.ideoName>
   <!-- EN: plunderer -->
@@ -955,7 +955,7 @@
   <!-- EN: plundering -->
   <Raider.symbolPacks.1.theme>pillage</Raider.symbolPacks.1.theme>
   <!-- EN: lootist -->
-  <Raider.symbolPacks.2.adjective>pillage</Raider.symbolPacks.2.adjective>
+  <Raider.symbolPacks.2.adjective>pillard</Raider.symbolPacks.2.adjective>
   <!-- EN: Lootism -->
   <Raider.symbolPacks.2.ideoName>pillage</Raider.symbolPacks.2.ideoName>
   <!-- EN: looter -->
@@ -963,7 +963,7 @@
   <!-- EN: looting -->
   <Raider.symbolPacks.2.theme>pillage</Raider.symbolPacks.2.theme>
   <!-- EN: kleptic -->
-  <Raider.symbolPacks.3.adjective>volé</Raider.symbolPacks.3.adjective>
+  <Raider.symbolPacks.3.adjective>voleur</Raider.symbolPacks.3.adjective>
   <!-- EN: Kleptism -->
   <Raider.symbolPacks.3.ideoName>vol</Raider.symbolPacks.3.ideoName>
   <!-- EN: kleptor -->
@@ -1002,10 +1002,10 @@
   <Rancher.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Rancher)        ->[deity0_name] créa les animaux, puis l'homme, et donna les animaux à l'homme pour qu'ils les chérissent, les élèvent et les abattent comme actes de vénération envers [deity0_objective].</li>
     <li>episode(uses=1,tag=meme_Rancher)  ->[deity0_name] créa tous les nobles animaux et bêtes de la terre, et dit : « Prenez ces nobles bêtes, et à travers elles, rendez-vous féconds en mon honneur. »</li>
-    <li>intro(tag=meme_Rancher)           ->Les premiers éleveurs [ranchingAnimal] de [place_summary] [place_name] construisirent un grand [altarName] à [deity0_name].</li>
-    <li>conflict(tag=meme_Rancher)        ->Un puissant [foeLeader] méprisa les [memberNamePlural] et leurs manières, et acheta toutes les prairies pour y faire pousser des [Légumes].</li>
-    <li>founderJoin(tag=meme_Rancher)     ->Le sauveur de [memberName] [founderName] est né un matin de printemps dans une humble grange, au milieu de [ranchingAnimal]s, et ses parents étaient un [rancherParent1] et une [rancherParent2].</li>
-    <li>victory(tag=meme_Rancher)         ->[founderName] se rendit à la [place_community] sur un bon cheval et défia le [foeLeader] en duel avec [place_personalWeapon]s à midi. Le [foeLeader] ne pouvait refuser sans perdre la confiance de ses [foeSoldiers]. [founderName] tua le [foeLeader].</li>
+    <li>intro(tag=meme_Rancher)           ->Sur [place_name], [place_summary], les premiers éleveurs d'animaux de l'espèce [ranchingAnimal] construisirent un grand monument à [deity0_name], [altarName].</li>
+    <li>conflict(tag=meme_Rancher)        ->Un puissant [foeLeader] méprisa les [memberNamePlural] et leurs manières, et acheta toutes les prairies pour y faire pousser des [Vegetable_AnyPlural].</li>
+    <li>founderJoin(tag=meme_Rancher)     ->[founderName], à qui les [memberNamePlural] doivent leur salut, naquit un matin de printemps dans une humble grange, au milieu d'animaux de l'espèce [ranchingAnimal], et ses parents étaient un [rancherParent1] et une [rancherParent2].</li>
+    <li>victory(tag=meme_Rancher)         ->[founderName] arriva au point de rencontre ([place_community]) sur un bon cheval et défia le [foeLeader] en duel à midi, [place_personalWeapon] à la main. Le [foeLeader] ne pouvait refuser sans perdre la confiance de ses [foeSoldiers]. [founderName] tua le [foeLeader].</li>
     <li>setup(tag=meme_Rancher)           ->Les agriculteurs furent persécutés, alors ils s'enfuirent à la campagne où ils ont pu construire une bonne société pastorale.</li>
     <li>story(uses=1,tag=meme_Rancher)    ->Les croyants se répandirent sur la terre et augmentèrent en nombre alors qu'ils vivaient dans leurs ranchs et leurs fermes idylliques.</li>
     <li>lessonIntro(tag=meme_Rancher)         ->Partenaire, sur les plages, nous avons eu un dicton parmi les anciens :</li>
@@ -1036,7 +1036,7 @@
     <li>memeLeaderNoun->sheepdog</li>
   -->
   <Rancher.generalRules.rulesStrings>
-    <li>memeAdjective->ranch</li>
+    <li>memeAdjective->pastoral</li>
     <li>memeAdjective->rural</li>
     <li>memeAdjective->campagnard</li>
     <li>memeHyphenPrefix->ranch</li>
@@ -1048,7 +1048,7 @@
     <li>memeLeaderNoun->chien de berger</li>
   </Rancher.generalRules.rulesStrings>
   <!-- EN: ranch -->
-  <Rancher.symbolPacks.0.adjective>élevé</Rancher.symbolPacks.0.adjective>
+  <Rancher.symbolPacks.0.adjective>éleveur</Rancher.symbolPacks.0.adjective>
   <!-- EN: Ranchism -->
   <Rancher.symbolPacks.0.ideoName>Elevisme</Rancher.symbolPacks.0.ideoName>
   <!-- EN: rancher -->
@@ -1056,13 +1056,13 @@
   <!-- EN: ranching -->
   <Rancher.symbolPacks.0.theme>élevage</Rancher.symbolPacks.0.theme>
   <!-- EN: herdic -->
-  <Rancher.symbolPacks.1.adjective>herbique</Rancher.symbolPacks.1.adjective>
+  <Rancher.symbolPacks.1.adjective>pastoral</Rancher.symbolPacks.1.adjective>
   <!-- EN: Herdism -->
   <Rancher.symbolPacks.1.ideoName>Herbisme</Rancher.symbolPacks.1.ideoName>
   <!-- EN: herder -->
-  <Rancher.symbolPacks.1.member>herbeur</Rancher.symbolPacks.1.member>
+  <Rancher.symbolPacks.1.member>berger</Rancher.symbolPacks.1.member>
   <!-- EN: herding -->
-  <Rancher.symbolPacks.1.theme>herbe</Rancher.symbolPacks.1.theme>
+  <Rancher.symbolPacks.1.theme>pastoralisme</Rancher.symbolPacks.1.theme>
   <!-- EN: pasturic -->
   <Rancher.symbolPacks.2.adjective>pâturique</Rancher.symbolPacks.2.adjective>
   <!-- EN: Pasturism -->
@@ -1099,9 +1099,9 @@
   <Transhumanist.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Transhumanist)        ->[deity0_name] nous accorda la connaissance de la technologie, afin que nous puissions l'utiliser pour nous améliorer et nous remodeler à son image.</li>
     <li>episode(uses=1,tag=meme_Transhumanist)  ->Les bio-ingénieurs humains étudièrent les travaux de [deity0_name], ce qui lui plut.</li>
-    <li>intro(tag=meme_Transhumanist)           ->Sur le [place_summary] [place_name], les [memberNamePlural] trouvèrent les mots de [deity0_name] chuchotant à travers leurs machines.</li>
-    <li>conflict(tag=meme_Transhumanist)        ->Un luddite [foeLeader] envia les progrès accrus des [memberNamePlural]. Ses [foeSoldiers] détruisirent leurs ateliers avec des [place_personalWeapon].</li>
-    <li>founderJoin(tag=meme_Transhumanist)     ->Un [place_job] rusé nommé [founderName] fabriqua un implant de capteur pour avertir les [memberNamePlural] de l'approche des [foeSoldiers].</li>
+    <li>intro(tag=meme_Transhumanist)           ->Sur [place_name], [place_summary], les [memberNamePlural] trouvèrent les mots de [deity0_name] chuchotant à travers leurs machines.</li>
+    <li>conflict(tag=meme_Transhumanist)        ->Un [foeLeader] luddite envia les progrès accrus des [memberNamePlural]. Ses [foeSoldiers] détruisirent leurs ateliers, [place_personalWeapon] à la main.</li>
+    <li>founderJoin(tag=meme_Transhumanist)     ->[founderName], [place_job] plein de ruse, fabriqua un implant de capteur pour avertir les [memberNamePlural] de l'approche des [foeSoldiers].</li>
     <li>victory(tag=meme_Transhumanist)         ->[founderName] reçut des connaissances technologiques divines de [deity0_name] et les utilisa pour améliorer les corps et les esprits des [memberNamePlural] afin qu'ils puissent vaincre les [foeSoldiers].</li>
     <li>setup(tag=meme_Transhumanist)           ->[founderName] était un bio-scientifique aux premiers jours de la colonisation. Voyant les restrictions bureaucratiques des colonies communes, [founder_pronoun] prit un petit bateau pour fonder son propre mouvement.</li>
     <li>story(uses=1,tag=meme_Transhumanist)    ->[founderName] réunit une équipe de grands scientifiques et d'inventeurs pour redéfinir l'humanité.</li>
@@ -1114,7 +1114,7 @@
     <li>animistBasis(tag=meme_Transhumanist)    ->Le monde des esprits dirige chaque action dans l'univers, et ce n'est qu'en apprenant et en contrôlant les lois de l'univers que nous pouvons nous y intégrer.</li>
     <li>animistFact(tag=meme_Transhumanist)     ->Qui se ressemble s'assemble - construisez un appareil dans un but précis et il sera rempli d'un esprit de même nature.</li>
     <li>animistFact(tag=meme_Transhumanist)     ->Lorsque la technologie est fusionnée avec la chair, les esprits des deux sont combinés et deviennent plus puissants.</li>
-    <li>animistProphecy(tag=meme_Transhumanist) ->[itIsSaid] qu'un jour, le porteur de [relic0_name] invoquera son esprit qui enseignera à l'humanité la technologie ultime de bio-fusion.</li>
+    <li>animistProphecy(tag=meme_Transhumanist) ->[itIsSaid] qu'un jour, le porteur de la relique [relic0_name] invoquera son esprit qui enseignera à l'humanité la technologie ultime de bio-fusion.</li>
   </Transhumanist.descriptionMaker.rules.rulesStrings>
   <!-- EN:
     <li>memeAdjective->technological</li>
@@ -1156,7 +1156,7 @@
     <li>memeHyphenPrefix->haxor</li>
     <li>memeHyphenPrefix->câble</li>
     <li>memeConcept->la technologie</li>
-    <li>memeConcept->silicon</li>
+    <li>memeConcept->silicium</li>
     <li>memeConcept->l'artifice</li>
     <li>memeConcept->l'augmentation</li>
     <li>memeConcept->renforcement</li>
@@ -1245,11 +1245,11 @@
   -->
   <TreeConnection.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_TreeConnection)        ->[deity0_name] enracina fermement les arbres dans le sol, mais les fit pousser vers le ciel. Ceci est la première leçon de [deity0_name].</li>
-    <li>episode(uses=1,tag=meme_TreeConnection)  ->Les forêts de [deity0_name] renouvellent l'air que son peuple respire, donnent les branches sous lesquelles ils s'abritent, et est le garde-manger dans lequel ils se nourrissent.</li>
-    <li>intro(tag=meme_TreeConnection)           ->Lorsque les premiers arboriculteurs sont arrivés au [place_summary] [place_name], ils créèrent un bosquet sacré de [TreeType] où ils pouvaient adorer le [deity0_type] [deity0_name].</li>
+    <li>episode(uses=1,tag=meme_TreeConnection)  ->Les forêts de [deity0_name] renouvellent l'air que son peuple respire, donnent les branches sous lesquelles il s'abrite, et sont le garde-manger dans lequel il se nourrit.</li>
+    <li>intro(tag=meme_TreeConnection)           ->Lorsque les premiers arboriculteurs arrivèrent sur [place_name], [place_summary], ils créèrent un bosquet sacré de [TreeType] où ils pouvaient adorer [deity0_name], [deity0_type].</li>
     <li>conflict(tag=meme_TreeConnection)        ->Un [foeLeader] cupide abattit de nombreuses forêts pour ses fermes et usines, et les [memberNamePlural] pleurèrent pour les arbres assassinés.</li>
-    <li>founderJoin(tag=meme_TreeConnection)     ->Le prophète [founderName] est miraculeusement né d'un arbre à [place_name], et a été découvert par les parents de [founderName] dans les branches d'un vieil arbre [TreeType].</li>
-    <li>victory(tag=meme_TreeConnection)         ->[founderName] trouva le [foeLeader] endormi dans le [place_powerCenter] et plaça un gland sur la poitrine du [foeLeader]. Avec le pouvoir féroce de [deity0_name], il s'est enraciné là, se développant à travers le corps de [foeLeader], prenant notre revanche sur le tueur d'arbres.</li>
+    <li>founderJoin(tag=meme_TreeConnection)     ->[founderName], prophète, naquit miraculeusement d'un arbre à [place_name], et ses parents [founder_accusative] découvrirent dans les branches d'un [TreeType] ancien.</li>
+    <li>victory(tag=meme_TreeConnection)         ->[founderName] trouva le [foeLeader] endormi au siège du pouvoir ([place_powerCenter]) et plaça un gland sur sa poitrine. Avec le pouvoir féroce de [deity0_name], le gland s'enracina là, se développant à travers le corps du [foeLeader], prenant notre revanche sur le tueur d'arbres.</li>
     <li>setup(tag=meme_TreeConnection)           ->Dans un monde dépourvu de profondeur et de sens, [founderName] médita dans une forêt, se connectant à la branche, à la racine et à la feuille, et fonda notre mouvement.</li>
     <li>story(uses=1,tag=meme_TreeConnection)    ->[founderName] amena les fatigués dans la forêt afin qu'ils puissent se reposer dans son ombre, respirer son air et se renouveler.</li>
     <li>lessonIntro(tag=meme_TreeConnection)         ->Vous penserez peut-être qu'il s'agit d'une plaisanterie si je vous dis que j'ai appris cela en étant assis sous un arbre. Mais en écoutant ses feuilles chuchoter, j'ai su que</li>
@@ -1293,7 +1293,7 @@
     <li>memeConcept->arbres</li>
     <li>memeConcept->forêts</li>
     <li>memeAdjective->robuste</li>
-    <li>memeAdjective->barky</li>
+    <li>memeAdjective->noueux</li>
     <li>memeHyphenPrefix->arbre</li>
     <li>memeHyphenPrefix->tonnelle</li>
     <li>memeHyphenPrefix->brindille</li>
@@ -1335,15 +1335,15 @@
   <Tunneler.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Tunneler)        ->[deity0_name] naquit sous la terre au centre du monde. [deity0_pronoun] bénit les personnes les plus proches de [deity0_objective] dans les vallées et les tunnels les plus profonds.</li>
     <li>episode(uses=1,tag=meme_Tunneler)  ->[deity0_name] remplit les roches de minéraux et de ressources riches comme cadeau pour ceux qui sont assez sages pour creuser pour se rapprocher de [deity0_objective].</li>
-    <li>intro(tag=meme_Tunneler)           ->Lorsque les premiers colons arrivèrent au [place_summary] [place_name], le [deity0_type] [deity0_name] utilisa une éruption solaire brutale pour les forcer à vivre sous terre, afin qu'ils puissent entendre sa sagesse dans le silence des tunnels.</li>
-    <li>conflict(tag=meme_Tunneler)        ->Un [foeLeader] claustrophobe proposa d'utiliser [dangerousMining] pour extraire des minéraux, mettant en danger les maisons souterraines des [memberNamePlural]</li>
-    <li>founderJoin(tag=meme_Tunneler)     ->Le prophète [founderName] naquit miraculeusement de la pierre de [place_name] et fut découvert lorsque ses parents ouvrirent une géode recouverte de champignons.</li>
-    <li>victory(tag=meme_Tunneler)         ->Les [memberNamePlural] creusèrent un tunnel sous le [place_powerCenter] de [foeLeader], et [founderName] utilisa des phéromones pour invoquer des insectes géants qui ont envahi les [foeSoldiers] de [foeLeader]. [founderName] traîna le [foeLeader] dans un donjon profond et l'emprisonna.</li>
+    <li>intro(tag=meme_Tunneler)           ->Lorsque les premiers colons arrivèrent sur [place_name], [place_summary], [deity0_name], [deity0_type], utilisa une éruption solaire brutale pour les forcer à vivre sous terre, afin qu'ils puissent entendre sa sagesse dans le silence des tunnels.</li>
+    <li>conflict(tag=meme_Tunneler)        ->Un [foeLeader] claustrophobe proposa d'utiliser [dangerousMining] pour extraire des minéraux, mettant en danger les maisons souterraines des [memberNamePlural].</li>
+    <li>founderJoin(tag=meme_Tunneler)     ->[founderName], prophète, naquit miraculeusement de la pierre de [place_name], et ses parents [founder_accusative] découvrirent en ouvrant une géode recouverte de champignons.</li>
+    <li>victory(tag=meme_Tunneler)         ->Les [memberNamePlural] creusèrent un tunnel sous le siège du pouvoir ([place_powerCenter]) du [foeLeader], et [founderName] utilisa des phéromones pour invoquer des insectes géants qui envahirent les [foeSoldiers] du [foeLeader]. [founderName] traîna le [foeLeader] dans un donjon profond et l'emprisonna.</li>
     <li>dangerousMining->une exploitation minière à ciel ouvert</li>
     <li>dangerousMining->des insectes micropucés</li>
     <li>dangerousMining->un dynamitage nucléaire</li>
     <li>setup(tag=meme_Tunneler)           ->Dans un monde superficiel et vide de sens, [founderName] médita dans une grotte souterraine, y trouva un sens, et fonda notre mouvement.</li>
-    <li>story(uses=1,tag=meme_Tunneler)    ->[founderName] cacha des trésors dans des cavernes souterraine, afin que les [memberNamePlural] puissent apprendre à creuser profondément.</li>
+    <li>story(uses=1,tag=meme_Tunneler)    ->[founderName] cacha des trésors dans des cavernes souterraines, afin que les [memberNamePlural] puissent apprendre à creuser profondément.</li>
     <li>lessonIntro(tag=meme_Tunneler)         ->Le codex que j'ai trouvé dans la Cité des Profondeurs m'a appris une leçon plus importante que les autres :</li>
     <li>lesson(tag=meme_Tunneler)              ->le plein air ensoleillé n'est pas un lieu d'épanouissement humain, mais un lieu de mort humaine</li>
     <li>lessonReinforcement(tag=meme_Tunneler) ->Alors prends une pelle et commence à creuser avec moi. S'il y a un obstacle, ce n'est qu'une tombe.</li>
@@ -1351,7 +1351,7 @@
     <li>archistFact(tag=meme_Tunneler)     ->Les bio-ingenieurs archotechs ont conçu des nutrifungus afin que l'humanité puisse prospérer sous terre, à proximité des esprits archotech enfouis.</li>
     <li>archistProphecy(tag=meme_Tunneler) ->[inTheEnd], les archotechs nous feront entrer dans leurs paradis souterrains.</li>
     <li>animistFact(tag=meme_Tunneler)     ->Les esprits dans la roche protégeront ceux qui les visiteront.</li>
-    <li>animistFact(tag=meme_Tunneler)     ->Les esprits les plus nobles sont ceux de la pierre, et les pierres plus profondes sont plus fortes et meilleur que celles d'en haut.</li>
+    <li>animistFact(tag=meme_Tunneler)     ->Les esprits les plus nobles sont ceux de la pierre, et les pierres plus profondes sont plus fortes et meilleures que celles d'en haut.</li>
     <li>animistFact(tag=meme_Tunneler)     ->Les humains anxieux rendent les esprits des rochers anxieux, ce qui invoque des insectes géants.</li>
   </Tunneler.descriptionMaker.rules.rulesStrings>
   <!-- EN:
