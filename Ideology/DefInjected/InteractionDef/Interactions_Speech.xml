@@ -320,16 +320,16 @@
     <li>speechtopic->de l'histoire des [Mechanoid_Plural]</li>
     <!--NOTE: laisser "de le"/"de la" pour déclencher une élision
         ex: de l'espoir, du charisme -->
-    <li>speechtopic->de la signification de le [ConceptPositive]</li>
+    <li>speechtopic->de la signification {replace: de le [ConceptPositive]; "de le a"-"de l'a"; "de le e"-"de l'e"; "de le i"-"de l'i"; "de le "-"du "}</li>
     <li>speechtopic->de la signification de la [ConceptPositive_Feminine]</li>
-    <li>speechtopic->de le [ConceptPositive] de la colonie</li>
+    <li>speechtopic->{replace: de le [ConceptPositive]; "de le a"-"de l'a"; "de le e"-"de l'e"; "de le i"-"de l'i"; "de le "-"du "} de la colonie</li>
     <li>speechtopic->de la [ConceptPositive_Feminine] de la colonie</li>
     <li>speechtopic->de comment être [AdjectiveBadass] sans être [AdjectiveBadass]</li>
     <li>speechtopic->de comment [AdjectiveBadass_Feminine] la colonie est</li>
     <li>speechtopic->des [AdjectiveNatural_Plural] [TerrainFeature_Plural]</li>
     <li>speechtopic->des [AdjectiveNatural_FemPlural] [TerrainFeature_FemPlural]</li>
     <li>speechtopic->du potentiel [AdjectiveLarge] de la colonie</li>
-    <li>speechtopic->de le [PersonalCharacteristic] de chaque colon</li>
+    <li>speechtopic->{replace: de le [PersonalCharacteristic]; "de le a"-"de l'a"; "de le e"-"de l'e"; "de le hon"-"de l'hon"; "de le â"-"de l'â"; "de le é"-"de l'é"; "de le œ"-"de l'œ"; "de le "-"du "} de chaque colon</li>
     <li>speechtopic->de la [PersonalCharacteristic_Feminine] de chaque colon</li>
     <li>speechtopic->du terrible [PersonalCharacteristic] des ennemis de la colonie</li>
     <li>speechtopic->de la terrible [PersonalCharacteristic_Feminine] des ennemis de la colonie</li>

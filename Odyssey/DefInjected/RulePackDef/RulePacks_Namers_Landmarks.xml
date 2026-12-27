@@ -31,9 +31,9 @@
     <li>terrain_word->heat ducts</li>
   -->
   <NamerLandmark_AncientHeatVent.rulePack.rulesStrings>
-    <li>terrain_word(p=2)->évent thermique</li>
-    <li>terrain_word->évent thermales</li>
-    <li>terrain_word->évent infernales</li>
+    <li>terrain_word(p=2)->évents thermiques</li>
+    <li>terrain_word->évents thermaux</li>
+    <li>terrain_word->évents infernaux</li>
     <li>terrain_word->trous de l'enfer</li>
     <li>terrain_word->conduits de chaleur</li>
   </NamerLandmark_AncientHeatVent.rulePack.rulesStrings>
@@ -74,11 +74,11 @@
     <li>terrain_word->fume vents</li>
   -->
   <NamerLandmark_AncientToxVent.rulePack.rulesStrings>
-    <li>terrain_word(p=2)->évent cracheur de gaz toxique</li>
-    <li>terrain_word->évent empoisonnées</li>
-    <li>terrain_word->évent nocives</li>
+    <li>terrain_word(p=2)->évents toxiques</li>
+    <li>terrain_word->évents empoisonnés</li>
+    <li>terrain_word->évents nocifs</li>
     <li>terrain_word->conduits toxiques</li>
-    <li>terrain_word->évent à fumée</li>
+    <li>terrain_word->évents à fumée</li>
   </NamerLandmark_AncientToxVent.rulePack.rulesStrings>
   
   <!-- EN:
@@ -99,7 +99,7 @@
     <li>terrain_word(p=3)->archipel</li>
     <li>terrain_word->récif</li>
     <li>terrain_word->roches</li>
-    <li>terrain_word->ilots</li>
+    <li>terrain_word->îlots</li>
     <li>terrain_word->points</li>
     <li>terrain_word->chaîne</li>
   </NamerLandmark_Archipelago.rulePack.rulesStrings>
@@ -131,7 +131,7 @@
     <li>terrain_word->cove</li>
   -->
   <NamerLandmark_Bay.rulePack.rulesStrings>
-    <li>r_name(p=0.2)->golfe de [narrative_name]</li>
+    <li>r_name(p=0.2)->{replace: golfe de [narrative_name]; "de œ"-"d'œ"}</li>
     <li>terrain_word(p=6)->baie</li>
     <li>terrain_word->anse</li>
     <li>terrain_word->golfe</li>
@@ -200,7 +200,7 @@
   <NamerLandmark_CoastalIsland.rulePack.rulesStrings>
     <li>r_name(p=0.2)->île [narrative_name]</li>
     <li>terrain_word(p=4)->île</li>
-    <li>terrain_word(p=2)->ilot</li>
+    <li>terrain_word(p=2)->îlot</li>
     <li>terrain_word->îlot</li>
   </NamerLandmark_CoastalIsland.rulePack.rulesStrings>
   
@@ -246,8 +246,8 @@
   -->
   <NamerLandmark_Fjord.rulePack.rulesStrings>
     <li>terrain_word(p=2)->fjord</li>
-    <li>terrain_word->criée</li>
-    <li>terrain_word->son</li>
+    <li>terrain_word->bras de mer</li>
+    <li>terrain_word->détroit</li>
   </NamerLandmark_Fjord.rulePack.rulesStrings>
   
   <!-- EN:
@@ -259,9 +259,12 @@
     <li>terrain_word->city</li>
   -->
   <NamerLandmark_FrozenRuins.rulePack.rulesStrings>
-    <li>r_name(p=0.4)->[narrative_name] [ruin_adjective]</li>
+    <li>r_name(p=0.32)->[narrative_name_masculine] [ruin_adjective]</li>
+    <li>r_name(p=0.08)->[narrative_name_feminine] [ruin_adjective_feminine]</li>
     <li>ruin_adjective->en ruines</li>
     <li>ruin_adjective->gelé</li>
+    <li>ruin_adjective_feminine->en ruines</li>
+    <li>ruin_adjective_feminine->gelée</li>
     <li>terrain_word(p=2)->ruines gelées</li>
     <li>terrain_word->ville de glace</li>
     <li>terrain_word->ville</li>
@@ -352,9 +355,9 @@
     <li>fallen->infested</li>
   -->
   <NamerLandmark_InfestedSettlement.rulePack.rulesStrings>
-    <li>r_name(p=18)->[chute] [nom_ville_gen]</li>
-    <li>r_name(p=18)->ruche de [nom_ville_gen]</li>
-    <li>fallen->tombé</li>
+    <li>r_name(p=18)->[townname_wordgen] [fallen]</li>
+    <li>r_name(p=18)->{replace: ruche de [townname_wordgen]; "de œ"-"d'œ"}</li>
+    <li>fallen->déchu</li>
     <li>fallen->infesté</li>
   </NamerLandmark_InfestedSettlement.rulePack.rulesStrings>
   
@@ -474,10 +477,13 @@
     <li>terrain_word->town</li>
   -->
   <NamerLandmark_Ruins.rulePack.rulesStrings>
-    <li>r_name(p=0.4)->[ruin_adjective] [narrative_name]</li>
-    <li>r_name(p=0.2)->la [story_result] de [NamePerson]</li>
+    <li>r_name(p=0.32)->[narrative_name_masculine] [ruin_adjective]</li>
+    <li>r_name(p=0.08)->[narrative_name_feminine] [ruin_adjective_feminine]</li>
+    <li>r_name(p=0.2)->{replace: la [story_result] de [NamePerson]; "la vice "-"le vice "; "la bonheur "-"le bonheur "; "la joyau "-"le joyau "; "la jackpot "-"le jackpot "; "la trophée "-"le trophée "; "la cataclysme "-"le cataclysme "; "la dénouement "-"le dénouement "; "la bluff "-"le bluff "; "la masque "-"le masque "}</li>
     <li>ruin_adjective->ruiné</li>
     <li>ruin_adjective->délabré</li>
+    <li>ruin_adjective_feminine->ruinée</li>
+    <li>ruin_adjective_feminine->délabrée</li>
     <li>terrain_word(p=2)->ruines</li>
     <li>terrain_word->ville</li>
     <li>terrain_word->village</li>
@@ -509,21 +515,20 @@
   <NamerLandmark_TerraformingScar.rulePack.rulesStrings>
     <li>r_name(p=0.3)->[terrain_word] de [NamePerson]</li>
     <li>r_name(p=0.2)->[mistake] de [NamePerson]</li>
-    <li>r_name(p=0.2)->Le [large] [terrain_word]</li>
+    <li>r_name(p=0.2)->la [large] [terrain_word]</li>
     <li>r_name(p=0.1)->[dread] [terrain_word]</li>
-    <li>r_name(p=0.05)->La [terrain_word]</li>
-    <li>r_name(p=0.05)->L'[terrain_word_vowel]</li>
+    <li>r_name(p=0.05)->la [terrain_word]</li>
     <li>terrain_word(p=3)->cicatrice</li>
     <li>terrain_word->faille</li>
     <li>terrain_word->séparation</li>
     <li>terrain_word->blessure</li>
     <li>terrain_word->faute</li>
-    <li>terrain_word_vowel->hurlement</li>
+    <li>terrain_word->clameur</li>
     <li>mistake->erreur</li>
     <li>mistake->folie</li>
     <li>mistake->illusion</li>
     <li>mistake->défaut</li>
-    <li>large->grand</li>
+    <li>large->grande</li>
     <li>large->grandiose</li>
     <li>dread->redoutable</li>
     <li>dread->lugubre</li>

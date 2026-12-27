@@ -16,7 +16,7 @@
   <NamerArchipelago.rulePack.rulesStrings>
     <li>r_name(p=0.2)->île [narrative_name]</li>
     <li>terrain_word(p=4)->îles</li>
-    <li>terrain_word(p=3)->ilôts</li>
+    <li>terrain_word(p=3)->îlots</li>
     <li>terrain_word(p=3)->archipel</li>
     <li>terrain_word->récif</li>
     <li>terrain_word->atoll</li>
@@ -57,7 +57,7 @@
     <li>terrain_word->cove</li>
   -->
   <NamerBay.rulePack.rulesStrings>
-    <li>r_name(p=0.2)->golfe de [narrative_name]</li>
+    <li>r_name(p=0.2)->{replace: golfe de [narrative_name]; "de œ"-"d'œ"}</li>
     <li>terrain_word(p=6)->baie</li>
     <li>terrain_word->anse</li>
     <li>terrain_word->golfe</li>
@@ -111,7 +111,8 @@
     <li>terrain_word->barrens</li>
   -->
   <NamerDesert.rulePack.rulesStrings>
-    <li>r_name(p=0.4)->[narrative_name] [desert_adjective]</li>
+    <li>r_name(p=0.32)->[narrative_name_masculine] [desert_adjective]</li>
+    <li>r_name(p=0.08)->[narrative_name_feminine] [desert_adjective_feminine]</li>
     <li>desert_adjective->plat</li>
     <li>desert_adjective->blanc</li>
     <li>desert_adjective->interminable</li>
@@ -123,12 +124,29 @@
     <li>desert_adjective->ensoleillé</li>
     <li>desert_adjective->éblouissant</li>
     <li>desert_adjective->chaud</li>
-    <li>desert_adjective->transpirant</li>
+    <li>desert_adjective->moite</li>
     <li>desert_adjective->sablonneux</li>
     <li>desert_adjective->rocheux</li>
     <li>desert_adjective->désolé</li>
     <li>desert_adjective->désertique</li>
     <li>desert_adjective->aride</li>
+    <li>desert_adjective_feminine->plate</li>
+    <li>desert_adjective_feminine->blanche</li>
+    <li>desert_adjective_feminine->interminable</li>
+    <li>desert_adjective_feminine->impitoyable</li>
+    <li>desert_adjective_feminine->desséchée</li>
+    <li>desert_adjective_feminine->sèche</li>
+    <li>desert_adjective_feminine->longue</li>
+    <li>desert_adjective_feminine->brûlante</li>
+    <li>desert_adjective_feminine->ensoleillée</li>
+    <li>desert_adjective_feminine->éblouissante</li>
+    <li>desert_adjective_feminine->chaude</li>
+    <li>desert_adjective_feminine->moite</li>
+    <li>desert_adjective_feminine->sablonneuse</li>
+    <li>desert_adjective_feminine->rocheuse</li>
+    <li>desert_adjective_feminine->désolée</li>
+    <li>desert_adjective_feminine->désertique</li>
+    <li>desert_adjective_feminine->aride</li>
     <!-- nom géographique -->
     <li>terrain_word(p=6)->désert</li>
     <li>terrain_word->plateau</li>
@@ -251,7 +269,8 @@
     <li>terrain_word->expanse</li>
   -->
   <NamerOcean.rulePack.rulesStrings>
-    <li>r_name(p=0.4)->[narrative_name] [ocean_adjective]</li>
+    <li>r_name(p=0.32)->[narrative_name_masculine] [ocean_adjective]</li>
+    <li>r_name(p=0.08)->[narrative_name_feminine] [ocean_adjective_feminine]</li>
     <li>ocean_adjective->bleu</li>
     <li>ocean_adjective->blanc</li>
     <li>ocean_adjective->gris</li>
@@ -266,6 +285,20 @@
     <li>ocean_adjective->ondulé</li>
     <li>ocean_adjective->paisible</li>
     <li>ocean_adjective->pacifique</li>
+    <li>ocean_adjective_feminine->bleue</li>
+    <li>ocean_adjective_feminine->blanche</li>
+    <li>ocean_adjective_feminine->grise</li>
+    <li>ocean_adjective_feminine->claire</li>
+    <li>ocean_adjective_feminine->venteuse</li>
+    <li>ocean_adjective_feminine->tumultueuse</li>
+    <li>ocean_adjective_feminine->calme</li>
+    <li>ocean_adjective_feminine->vaste</li>
+    <li>ocean_adjective_feminine->infinie</li>
+    <li>ocean_adjective_feminine->plate</li>
+    <li>ocean_adjective_feminine->tranquille</li>
+    <li>ocean_adjective_feminine->ondulée</li>
+    <li>ocean_adjective_feminine->paisible</li>
+    <li>ocean_adjective_feminine->pacifique</li>
     <li>terrain_word(p=6)->océan</li>
     <li>terrain_word(p=3)->mer</li>
     <li>terrain_word->étendue</li>
@@ -323,16 +356,26 @@
   -->
   <NamerSwamp.rulePack.rulesStrings>
     <li>r_name(p=0.1)->marais [narrative_name]</li>
-    <li>r_name(p=0.3)->[narrative_name] [swamp_adjective]</li>
+    <li>r_name(p=0.24)->[narrative_name_masculine] [swamp_adjective]</li>
+    <li>r_name(p=0.06)->[narrative_name_feminine] [swamp_adjective_feminine]</li>
     <li>swamp_adjective->humide</li>
-    <li>swamp_adjective->tropicale</li>
-    <li>swamp_adjective->suffocante</li>
+    <li>swamp_adjective->tropical</li>
+    <li>swamp_adjective->suffocant</li>
     <li>swamp_adjective->putride</li>
-    <li>swamp_adjective->putréfiée</li>
-    <li>swamp_adjective->envahissante</li>
-    <li>swamp_adjective->enchevêtrée</li>
-    <li>swamp_adjective->tortueuse</li>
-    <li>swamp_adjective->épineuse</li>
+    <li>swamp_adjective->putréfié</li>
+    <li>swamp_adjective->envahissant</li>
+    <li>swamp_adjective->enchevêtré</li>
+    <li>swamp_adjective->tortueux</li>
+    <li>swamp_adjective->épineux</li>
+    <li>swamp_adjective_feminine->humide</li>
+    <li>swamp_adjective_feminine->tropicale</li>
+    <li>swamp_adjective_feminine->suffocante</li>
+    <li>swamp_adjective_feminine->putride</li>
+    <li>swamp_adjective_feminine->putréfiée</li>
+    <li>swamp_adjective_feminine->envahissante</li>
+    <li>swamp_adjective_feminine->enchevêtrée</li>
+    <li>swamp_adjective_feminine->tortueuse</li>
+    <li>swamp_adjective_feminine->épineuse</li>
     <li>terrain_word(p=6)->marais</li>
     <li>terrain_word->bassin</li>
     <li>terrain_word->marécage</li>
@@ -359,14 +402,22 @@
     <li>terrain_word->tangle</li>
   -->
   <NamerTropicalRainforest.rulePack.rulesStrings>
-    <li>r_name(p=0.3)->[narrative_name] [rainforest_adjective]</li>
+    <li>r_name(p=0.24)->[narrative_name_masculine] [rainforest_adjective]</li>
+    <li>r_name(p=0.06)->[narrative_name_feminine] [rainforest_adjective_feminine]</li>
     <li>rainforest_adjective->humide</li>
-    <li>rainforest_adjective->tropicale</li>
-    <li>rainforest_adjective->suffocante</li>
-    <li>rainforest_adjective->envahissante</li>
-    <li>rainforest_adjective->enchevêtrée</li>
-    <li>rainforest_adjective->tortueuse</li>
-    <li>rainforest_adjective->épineuse</li>
+    <li>rainforest_adjective->tropical</li>
+    <li>rainforest_adjective->suffocant</li>
+    <li>rainforest_adjective->envahissant</li>
+    <li>rainforest_adjective->enchevêtré</li>
+    <li>rainforest_adjective->tortueux</li>
+    <li>rainforest_adjective->épineux</li>
+    <li>rainforest_adjective_feminine->humide</li>
+    <li>rainforest_adjective_feminine->tropicale</li>
+    <li>rainforest_adjective_feminine->suffocante</li>
+    <li>rainforest_adjective_feminine->envahissante</li>
+    <li>rainforest_adjective_feminine->enchevêtrée</li>
+    <li>rainforest_adjective_feminine->tortueuse</li>
+    <li>rainforest_adjective_feminine->épineuse</li>
     <li>terrain_word(p=6)->forêt</li>
     <li>terrain_word(p=3)->jungle</li>
     <li>terrain_word->forêt</li>
@@ -472,28 +523,32 @@
     -->
     <li>r_name->[terrain_word] [narrative_name]</li>
     <li>r_name(p=0.05)->[terrain_word] [storyname]</li>
-    <li>narrative_name(p=12)->[WordTribal_Cap]</li>
-    <li>narrative_name(p=12)->[PlaceOutlander]</li>
-    <li>narrative_name->[NaturalObject] [Color]</li>
-    <li>narrative_name->[NaturalObject_Feminine] [Color_Feminine]</li>
-    <li>narrative_name->[BodyPart] [AdjectiveNatural]</li>
-    <li>narrative_name->[BodyPart_Feminine] [AdjectiveNatural_Feminine]</li>
-    <li>narrative_name->[Animal]</li>
-    <li>narrative_name->[Animal_Feminine]</li>
-    <li>narrative_name->[Animal]-[Color]</li>
-    <li>narrative_name->[Animal_Feminine]-[Color_Feminine]</li>
-    <li>narrative_name->[Animal]-[AdjectiveNatural]</li>
-    <li>narrative_name->[Animal_Feminine]-[AdjectiveNatural_Feminine]</li>
+    <li>narrative_name(p=32)->[narrative_name_masculine]</li>
+    <li>narrative_name(p=8)->[narrative_name_feminine]</li>
+    <li>narrative_name_masculine(p=12)->[WordTribal_Cap]</li>
+    <li>narrative_name_masculine(p=12)->[PlaceOutlander]</li>
+    <li>narrative_name_masculine->[NaturalObject] [Color]</li>
+    <li>narrative_name_feminine->[NaturalObject_Feminine] [Color_Feminine]</li>
+    <li>narrative_name_masculine->[BodyPart] [AdjectiveNatural]</li>
+    <li>narrative_name_feminine->[BodyPart_Feminine] [AdjectiveNatural_Feminine]</li>
+    <li>narrative_name_masculine->[Animal]</li>
+    <li>narrative_name_feminine->[Animal_Feminine]</li>
+    <li>narrative_name_masculine->[Animal]-[Color]</li>
+    <li>narrative_name_feminine->[Animal_Feminine]-[Color_Feminine]</li>
+    <li>narrative_name_masculine->[Animal]-[AdjectiveNatural]</li>
+    <li>narrative_name_feminine->[Animal_Feminine]-[AdjectiveNatural_Feminine]</li>
     <!-- <li>narrative_name->[Animal][BodyPartAny]</li> -->
-    <li>narrative_name->[Animal] [Color]</li>
-    <li>narrative_name->[Animal_Feminine] [Color_Feminine]</li>
-    <li>narrative_name->[Animal] [AdjectiveNatural]</li>
-    <li>narrative_name->[Animal_Feminine] [AdjectiveNatural_Feminine]</li>
-    <li>narrative_name->[BodyPartAny] de [Animal]</li>
-    <li>narrative_name->[BodyPartAny] de [Animal_Feminine]</li>
-    <li>storyname(p=50)->[story_result] de [subject]</li>
-    <li>storyname(p=2)->[BodyPartAny] de [subject]</li>
-    <li>storyname->[Gore] de [subject]</li>
+    <li>narrative_name_masculine->[Animal] [Color]</li>
+    <li>narrative_name_feminine->[Animal_Feminine] [Color_Feminine]</li>
+    <li>narrative_name_masculine->[Animal] [AdjectiveNatural]</li>
+    <li>narrative_name_feminine->[Animal_Feminine] [AdjectiveNatural_Feminine]</li>
+    <li>narrative_name_masculine(p=0.5)->[BodyPart] de [Animal]</li>
+    <li>narrative_name_feminine(p=0.5)->[BodyPart_Feminine] de [Animal]</li>
+    <li>narrative_name_masculine(p=0.5)->[BodyPart] de [Animal_Feminine]</li>
+    <li>narrative_name_feminine(p=0.5)->[BodyPart_Feminine] de [Animal_Feminine]</li>
+    <li>storyname(p=50)->[story_result] {replace: de [subject]; "de le a"-"de l'a"; "de le e"-"de l'e"; "de le hip"-"de l'hip"; "de le hy"-"de l'hy"; "de le i"-"de l'i"; "de le o"-"de l'o"; "de le â"-"de l'â"; "de le é"-"de l'é"; "de le ê"-"de l'ê"; "de le "-"du "}</li>
+    <li>storyname(p=2)->[BodyPartAny] {replace: de [subject]; "de le a"-"de l'a"; "de le e"-"de l'e"; "de le hip"-"de l'hip"; "de le hy"-"de l'hy"; "de le i"-"de l'i"; "de le o"-"de l'o"; "de le â"-"de l'â"; "de le é"-"de l'é"; "de le ê"-"de l'ê"; "de le "-"du "}</li>
+    <li>storyname->[Gore] {replace: de [subject]; "de le a"-"de l'a"; "de le e"-"de l'e"; "de le hip"-"de l'hip"; "de le hy"-"de l'hy"; "de le i"-"de l'i"; "de le o"-"de l'o"; "de le â"-"de l'â"; "de le é"-"de l'é"; "de le ê"-"de l'ê"; "de le "-"du "}</li>
     <li>subject(p=5)->[NamePerson]</li>
     <li>subject->le [Animal]</li>
     <li>subject->la [Animal_Feminine]</li>

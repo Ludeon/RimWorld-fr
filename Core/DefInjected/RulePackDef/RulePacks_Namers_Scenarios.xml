@@ -16,22 +16,33 @@
     <li>r_name->[story] [RomanNumeral]</li>
   -->
   <NamerScenario.rulePack.rulesStrings>
-    <li>r_name->[story] [Trans] le [Weapon]</li>
+    <li>r_name->[story] {replace: [Trans] le [Weapon]; "de le a"-"de l'a"; "de le o"-"de l'o"; "de le "-"du "}</li>
     <li>r_name->[story] [Trans] la [Weapon_Feminine]</li>
-    <li>r_name->[story] [Trans] le [Animal]</li>
+    <li>r_name->[story] {replace: [Trans] le [Animal]; "de le a"-"de l'a"; "de le e"-"de l'e"; "de le hip"-"de l'hip"; "de le hy"-"de l'hy"; "de le i"-"de l'i"; "de le o"-"de l'o"; "de le â"-"de l'â"; "de le é"-"de l'é"; "de le ê"-"de l'ê"; "de le "-"du "}</li>
     <li>r_name->[story] [Trans] la [Animal_Feminine]</li>
-    <li>r_name->[story] [Trans] le [TerrainFeature]</li>
+    <li>r_name->[story] {replace: [Trans] le [TerrainFeature]; "de le a"-"de l'a"; "de le o"-"de l'o"; "de le é"-"de l'é"; "de le "-"du "}</li>
     <li>r_name->[story] [Trans] la [TerrainFeature_Feminine]</li>
     <li>r_name->[story] [Trans] les [PersonJob_AnyPlural]</li>
-    <li>r_name->[story] [Trans] le [ConceptAny_Masculine]</li>
+    <li>r_name->[story] {replace: [Trans] le [ConceptAny_Masculine]; "de le a"-"de l'a"; "de le e"-"de l'e"; "de le i"-"de l'i"; "de le é"-"de l'é"; "de le "-"du "}</li>
     <li>r_name->[story] [Trans] la [ConceptAny_Feminine]</li>
     <li>r_name->[story] [ConceptAny]</li>
     <li>r_name->[story] [Trans] [CommunityAny_indef]</li>
-    <li>r_name->une [story] [AdjectiveAny_Feminine]</li>
-    <li>r_name->[story] [Trans] [GameAnyDef]</li>
+    <li>r_name(p=0.5)->un [story_Masculine] [AdjectiveAny]</li>
+    <li>r_name(p=0.5)->une [story_Feminine] [AdjectiveAny_Feminine]</li>
+    <li>r_name->[story] {replace: [Trans] [GameAnyDef]; "de le "-"du "}</li>
     <li>r_name->[story] en [Color] et [Color]</li>
-    <li>r_name->[story] [Color]</li>
+    <li>r_name(p=0.5)->[story_Masculine] [Color]</li>
+    <li>r_name(p=0.5)->[story_Feminine] [Color_Feminine]</li>
     <li>r_name->[story] [RomanNumeral]</li>
   </NamerScenario.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>story->Words/Nouns/Stories</li>
+  -->
+  <NamerScenario.rulePack.rulesFiles>
+    <li>story->Words/Nouns/Stories</li>
+    <li>story_Masculine->Words/Nouns/Stories_Masculine</li>
+    <li>story_Feminine->Words/Nouns/Stories_Feminine</li>
+  </NamerScenario.rulePack.rulesFiles>
   
 </LanguageData>
