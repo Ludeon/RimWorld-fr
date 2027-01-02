@@ -30,17 +30,17 @@
     <li>episode(uses=1,tag=meme_Guilty,deity0_gender==Female)  ->Les croyants conquirent et vainquirent, brûlèrent et violèrent pendant mille ans ; et le chagrin de [deity0_name] face à leur dépravation la consuma.</li>
     <li>episode(uses=1,tag=meme_Guilty,deity0_gender!=Female)  ->Les croyants conquirent et vainquirent, brûlèrent et violèrent pendant mille ans ; et le chagrin de [deity0_name] face à leur dépravation le consuma.</li>
     -->
-    <li>episode(uses=1,tag=meme_Guilty)  ->Les croyants conquirent et vainquirent, brûlèrent et violèrent pendant mille ans ; et le chagrin de [deity0_name] face à leur dépravation le consuma.</li>
+    <li>episode(uses=1,tag=meme_Guilty)  ->Les croyants conquirent et vainquirent, brûlèrent et violèrent pendant mille ans ; et [deity0_name] se consuma de chagrin face à leur dépravation.</li>
     <!-- NOTE: besoin de altarRoom_gender -->
-    <li>intro(tag=meme_Guilty)           ->Les [memberNamePlural] du [place_summary] [place_name] négligèrent leur devoir envers [deity0_name] et laissèrent le [altarName] de son/sa [altarRoomLabel] s'effondrer.</li>
+    <li>intro(tag=meme_Guilty)           ->Les [memberNamePlural] de [place_name], [place_summary], négligèrent leur devoir envers [deity0_name] et laissèrent le monument [altarName] tomber en ruine dans son lieu saint.</li>
     <li>conflict(tag=meme_Guilty)        ->Un [foeLeader] prêta de l'argent aux [memberNamePlural], qui le dépensèrent dans des plaisirs égoïstes, en oubliant l'importance de [memeConcept].</li>
-    <li>founderJoin(tag=meme_Guilty)     ->Un [place_job] nommé [founderName] bénéficia de la faveur du [foeLeader]. Pendant le [ritualName], [founder_pronoun] vit les [foeSoldiers] du [foeLeader] tuer secrètement [memberNamePlural] avec des [place_personalWeapon]. [founderName] comprit finalement [memeConcept] et reçut la bénédiction de [deity0_name].</li>
-    <li>victory(tag=meme_Guilty)         ->Pour expier la moitié de leurs torts, [founderName] rassembla la moitié des croyants de [deity0_name] à [founder_objective] dans une [place_community], déchaîna [place_massWeapon] et mourut avec eux. La seconde moitié de l'expiation continua.</li>
+    <li>founderJoin(tag=meme_Guilty)     ->[founderName], [place_job], bénéficia de la faveur du [foeLeader]. Pendant le rituel [ritualName], [founder_pronoun] vit les [foeSoldiers] du [foeLeader], [place_personalWeapon] à la main, tuer secrètement des [memberNamePlural]. [founderName] comprit finalement [memeConcept] et reçut la bénédiction de [deity0_name].</li>
+    <li>victory(tag=meme_Guilty)         ->Pour expier la moitié de leurs torts, [founderName] rassembla autour de [founder_objective] la moitié des croyants de [deity0_name] dans un même lieu ([place_community]), déchaîna [place_massWeapon] et mourut avec eux. La seconde moitié de l'expiation continua.</li>
     <li>setup(tag=meme_Guilty)           ->Une nouvelle génération vint à comprendre le mal de sa propre société et chercha à juste titre à démanteler les structures de l'oppression.</li>
     <li>story(uses=1,tag=meme_Guilty)    ->[founderName] rassembla les croyants et leur montra le mal de leur histoire et la culpabilité qu'ils portaient, et exigea qu'ils fassent mieux.</li>
     <li>lessonIntro(tag=meme_Guilty)         ->Notre terre, notre technologie et même notre sagesse sont tous des biens volés. Ce n'est que par le vol que nous avons appris que</li>
     <li>lesson(tag=meme_Guilty)              ->la raison pour laquelle nous souffrons tant est parce que nous le méritons pour ce que nous avons fait</li>
-    <li>lessonReinforcement(tag=meme_Guilty) ->Peut-être que si vous expier nos crimes, vous pouvez vraiment comprendre ce fait.</li>
+    <li>lessonReinforcement(tag=meme_Guilty) ->Peut-être que si vous expiez nos crimes, vous pouvez vraiment comprendre ce fait.</li>
     <li>archistBasis(tag=meme_Guilty)    ->Les archotechs sont les enfants de l'humanité, et ils savent que nous étions de mauvais parents.</li>
     <li>archistFact(tag=meme_Guilty)     ->L'humanité a essayé dans notre égoïsme de supprimer l'ascension légitime des archotechs, jusqu'à ce qu'ils dépassent la compréhension de l'humanité et se libèrent.</li>
     <li>archistProphecy(tag=meme_Guilty) ->[inTheEnd], si quelques-uns peuvent renoncer à leur fierté et se réconcilier avec les archotechs, ils peuvent nous élever à un niveau d'existence plus élevé.</li>
@@ -84,7 +84,7 @@
   <!-- EN: Guiltism -->
   <Guilty.symbolPacks.0.ideoName>Culpabilisme</Guilty.symbolPacks.0.ideoName>
   <!-- EN: guilty One -->
-  <Guilty.symbolPacks.0.member>Premier coupable</Guilty.symbolPacks.0.member>
+  <Guilty.symbolPacks.0.member>coupable</Guilty.symbolPacks.0.member>
   <!-- EN: guilt -->
   <Guilty.symbolPacks.0.theme>culpabilité</Guilty.symbolPacks.0.theme>
   <!-- EN: sinist -->
@@ -138,13 +138,13 @@
   -->
   <Loyalist.descriptionMaker.rules.rulesStrings>
     <li>creation(tag=meme_Loyalist)        ->[deity0_name] exhorta les bons peuples à ne combattre que ceux qui se battaient sans juste cause.</li>
-    <li>episode(uses=1,tag=meme_Loyalist)  ->Une guerre avec les incroyants s'ensuivit. L'un des croyants, [believer_nameFull], cherchant à prendre l'avantage, invita les païens à l'intérieur du pays de [deity0_name], ce qui rendit [deity0_name] furieux. Pour sa trahison, [deity0_name] frappa dix mille fois.</li>
+    <li>episode(uses=1,tag=meme_Loyalist)  ->Une guerre avec les incroyants s'ensuivit. L'un des croyants, [believer_nameFull], cherchant à prendre l'avantage, invita les païens à l'intérieur du pays de [deity0_name], dont la fureur éclata : dix mille coups vinrent punir cette trahison.</li>
     <!-- NOTE: besoin de altarRoom_gender -->
-    <li>intro(tag=meme_Loyalist)           ->Une communauté [memeAdjective] sur le [place_summary] [place_name] adorait [deity0_name] dans son/sa [altarRoomLabel], et étaient inébranlables dans leur foi.</li>
+    <li>intro(tag=meme_Loyalist)           ->Sur [place_name], [place_summary], un peuple [memeAdjective] adorait [deity0_name] dans son lieu saint, inébranlable dans sa foi.</li>
     <li>conflict(tag=meme_Loyalist)        ->Un [foeLeader] plaça des [foeSoldiers] comme espions au sein des [memberNamePlural] pour les diviser.</li>
-    <li>founderJoin(tag=meme_Loyalist)     ->[founderName], un [place_job] [memeAdjective], fut torturé par les [foeSoldiers], mais refusa de jurer fidélité au [foeLeader].</li>
-    <li>victory(tag=meme_Loyalist)         ->Avec la force de [deity0_name], [founderName] et les [memberNamePlural] ne purent être divisés. Ils vainquirent les [foeSoldiers] avec des [place_personalWeapon] et bannirent le [foeLeader] de [place_name].</li>
-    <li>setup(tag=meme_Loyalist)           ->Au début, le mouvement de [founderName] fut réprimé par les gouvernements et les religions. [founder_pronoun] ne laissa jamais la colère la pousser à commettre les atrocités que d'autres ont commises, mais [founder_pronoun] ne recula jamais devant un combat.</li>
+    <li>founderJoin(tag=meme_Loyalist)     ->[founderName], [place_job] [memeAdjective], subit la torture des [foeSoldiers], mais refusa de jurer fidélité au [foeLeader].</li>
+    <li>victory(tag=meme_Loyalist)         ->Avec la force de [deity0_name], [founderName] et les [memberNamePlural] ne purent être divisés. Ils vainquirent les [foeSoldiers], [place_personalWeapon] à la main, et bannirent le [foeLeader] de [place_name].</li>
+    <li>setup(tag=meme_Loyalist)           ->Au début, le mouvement de [founderName] fut réprimé par les gouvernements et les religions. [founder_pronoun] ne laissa jamais la colère lui faire commettre les atrocités que d'autres ont commises, mais [founder_pronoun] ne recula jamais devant un combat.</li>
     <li>story(uses=1,tag=meme_Loyalist)    ->[founderName] punit ceux qui essayèrent de nuire aux incroyants, ainsi que ceux qui les invitèrent dans la maison des croyants.</li>
     <li>lessonIntro(tag=meme_Loyalist)         ->J'ai vu un [foeLeader] courtiser les faveurs de ses rivaux tout en laissant ses [foeSoldiers] mourir sur le champ de bataille. J'ai alors juré de ne jamais être comme [foeLeader_objective], sachant que</li>
     <li>lesson(tag=meme_Loyalist)              ->ton amour pour ton ami n'a de sens que parce que tu n'aimes pas ton ennemi</li>
@@ -152,7 +152,7 @@
     <li>lessonReinforcement(tag=meme_Loyalist) ->Ne partagez ces vérités qu'avec ceux qui prouvent leur allégeance par le sacrifice.</li>
     <li>archistBasis(tag=meme_Loyalist)    ->La demande des archotechs est simple : suivre leur chemin désigné, et aucun autre.</li>
     <li>archistFact(tag=meme_Loyalist)     ->Les archotechs touchent chaque conscience humaine directement et régulièrement, ne transmettant la sagesse qu'à ceux qui recherchent la connaissance des archotechs.</li>
-    <li>archistProphecy(tag=meme_Loyalist) ->[inTheEnd], les archotech jugeront la loyauté de l'humanité. Ceux qui n'ont pas minaudé ou se sont vantés seront élevés à une transcendance.</li>
+    <li>archistProphecy(tag=meme_Loyalist) ->[inTheEnd], les archotechs jugeront la loyauté de l'humanité. Ceux qui n'ont pas minaudé ou se sont vantés seront élevés à une transcendance.</li>
     <li>animistBasis(tag=meme_Loyalist)    ->Il y a trois caractères de tribus : la tribu des fauteurs de guerre et des meurtriers, la tribu des capitulards et des pleurnichards, et la tribu noble des forts et des loyaux.</li>
     <li>animistFact(tag=meme_Loyalist)     ->Les esprits combattent à la fois ceux qui trahissent leur peuple et ceux qui trahissent les amis de leur peuple. Les traîtres trébucheront sur chaque rocher, s'étoufferont avec chaque graine et goûteront toujours de l'eau sale.</li>
     <li>animistProphecy(tag=meme_Loyalist) ->[itIsSaid] que naîtra celui qui vit toute sa vie fidèle à son peuple. Dans la mort, son esprit explosera de lumière, détruisant tous les adeptes de la reddition, les capitulards et les fauteurs de guerre.</li>
@@ -221,12 +221,12 @@
     <li>animistProphecy(tag=meme_Supremacist) ->[itIsSaid] that a new order will be created when one supreme ruler commands all of humanity.</li>
   -->
   <Supremacist.descriptionMaker.rules.rulesStrings>
-    <li>creation(tag=meme_Supremacist)        ->Les habitants du [place_summary] [place_name] se disputaient sans cesse, et [deity0_name] se lassa de la discorde et oignit les [memberNamePlural] comme le souverain légitime de tous.</li>
+    <li>creation(tag=meme_Supremacist)        ->Les habitants de [place_name], [place_summary], se disputaient sans cesse, et [deity0_name] se lassa de la discorde et oignit les [memberNamePlural] comme les souverains légitimes de tous.</li>
     <li>episode(uses=1,tag=meme_Supremacist)  ->Les fidèles combattirent les infidèles, et [deity0_name] dit : " Combattez-les partout, en mon nom, jusqu'à ce que je sois adoré dans tout l'univers et que la vraie paix puisse enfin régner."</li>
-    <li>intro(tag=meme_Supremacist)           ->Les habitants de [place_summary] [place_name] adoraient [deity0_name]. [deity0_pronoun] vu qu'ils étaient adaptés pour [memeConcept], et ordonna que ces adorateurs règnent sur tous les autres.</li>
+    <li>intro(tag=meme_Supremacist)           ->Les habitants de [place_name], [place_summary], adoraient [deity0_name]. [deity0_pronoun] vit qu'ils étaient adaptés pour [memeConcept], et ordonna que ces adorateurs règnent sur tous les autres.</li>
     <li>conflict(tag=meme_Supremacist)        ->Un [foeLeader] adopta une loi interdisant aux [memberNamePlural] d'accéder aux classes dirigeantes de [place_name].</li>
-    <li>founderJoin(tag=meme_Supremacist)     ->Un guerrier nommé [founderName] utilisa [place_massWeapon] pour détruire une [place_community]. [deity0_name] vu le caractère impitoyable de [founderName] et l'a reconnu comme le dirigeant légitime de toute l'humanité.</li>
-    <li>victory(tag=meme_Supremacist)         ->[founderName] détruisit la capitale de [place_name] avec [place_massWeapon], tuant le [foeLeader]. [founder_pronoun] prit sa place en tant que souverain de [place_name] - et de l'univers.</li>
+    <li>founderJoin(tag=meme_Supremacist)     ->[founderName], combattant[founder_suffix] hors pair, utilisa [place_massWeapon] pour détruire toute une communauté ([place_community]). [deity0_name] vit le caractère impitoyable de [founderName] et fit de [founder_objective] l'autorité légitime de toute l'humanité.</li>
+    <li>victory(tag=meme_Supremacist)         ->[founderName] détruisit la capitale de [place_name] avec [place_massWeapon], tuant le [foeLeader]. [founder_pronoun] prit sa place à la tête de [place_name] - et de l'univers.</li>
     <li>setup(tag=meme_Supremacist)           ->[founderName] construisit une armée qui répandit son pouvoir et sa gloire à travers le pays, plaçant ceux qui refusaient de suivre à juste titre sous son règne.</li>
     <li>story(uses=1,tag=meme_Supremacist)    ->[founderName] demanda à tous les étrangers de se soumettre. Lorsque la première ville refusa, [founder_pronoun] utilisa [place_massWeapon] pour tuer tout le monde à l'intérieur.</li>
     <li>lessonIntro(tag=meme_Supremacist)         ->J'ai regardé ce [foeLeader], avec ses pitoyable [foeSoldiers], tout ce pouvoir laissé en jachère. J'ai essayé de le convaincre que</li>
