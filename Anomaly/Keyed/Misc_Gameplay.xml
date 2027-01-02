@@ -138,12 +138,12 @@
   <!-- EN: Obelisk mutation -->
   <ObeliskTentacleLetterLabel>Mutation de l'obélisque</ObeliskTentacleLetterLabel>
   <!-- EN: While interacting with the obelisk, {PAWN_nameDef} felt {PAWN_possessive} arm tingling. Moments later, {PAWN_possessive} skin split open as a fleshy growth erupted from {PAWN_possessive} body. {PAWN_possessive} arm has been replaced by a squirming tentacle!\n\n{PAWN_nameDef} lost some blood, but seems otherwise unharmed. -->
-  <ObeliskTentacleLetter>En interagissant avec l'obélisque, {PAWN_nameDef} a senti des démangeaisons dans son bras. Quelques instants plus tard, sa peau s'est déchirée et une éruption d'affreuses excroissances de chair a transformé son bras en tentacule !\n\n{PAWN_nameDef}En dehors du sang qu'{PAWN_pronoun} a perdu,  semble indemne.</ObeliskTentacleLetter>
+  <ObeliskTentacleLetter>En interagissant avec l'obélisque, {PAWN_nameDef} a senti des démangeaisons dans son bras. Quelques instants plus tard, sa peau s'est déchirée et une éruption d'affreuses excroissances de chair a transformé son bras en tentacule !\n\nEn dehors du sang qu'{PAWN_pronoun} a perdu, {PAWN_nameDef} semble indemne.</ObeliskTentacleLetter>
 
   <!-- EN: Obelisk mutation -->
   <ObeliskFleshWhipLetterLabel>Mutation de l'obélisque</ObeliskFleshWhipLetterLabel>
   <!-- EN: While interacting with the obelisk, {PAWN_nameDef} felt {PAWN_possessive} arm tingling. Moments later, {PAWN_possessive} skin split open violently as a growth burst from {PAWN_possessive} body. {PAWN_possessive} arm has been replaced by a tentacle tipped with a bony blade!\n\n{PAWN_nameDef} lost some blood, but seems otherwise unharmed by this disturbing event. The tentacle is hideous, but it will make an excellent melee weapon. -->
-  <ObeliskFleshWhipLetter>En interagissant avec l'obélisque, {PAWN_nameDef} a senti des démangeaisons dans son bras. Quelques instants plus tard, sa peau s'est brusquement déchirée et une éruption d'affreuses excroissances a transformé son bras en tentacule terminé par un os tranchant !\n\n{PAWN_nameDef}En dehors du sang qu'{PAWN_pronoun} a perdu,  semble indemne. Malgré son aspect hideux, ce tentacule fera une excellente arme de mêlée.</ObeliskFleshWhipLetter>
+  <ObeliskFleshWhipLetter>En interagissant avec l'obélisque, {PAWN_nameDef} a senti des démangeaisons dans son bras. Quelques instants plus tard, sa peau s'est brusquement déchirée et une éruption d'affreuses excroissances a transformé son bras en tentacule terminé par un os tranchant !\n\nEn dehors du sang qu'{PAWN_pronoun} a perdu, {PAWN_nameDef} semble indemne. Malgré son aspect hideux, ce tentacule fera une excellente arme de mêlée.</ObeliskFleshWhipLetter>
 
   <!-- EN: Obelisk interaction -->
   <MutatorObeliskFailedArmLetterLabel>Interaction avec l'obélisque</MutatorObeliskFailedArmLetterLabel>
@@ -507,7 +507,7 @@
   <HighestSkill>Compétence la plus élevée</HighestSkill>
   
   <!-- EN: {0} dropped a shard of dark archotechnology. You can collect and make use of it. -->
-  <MessageShardDropped>{0_gender ? un : une : un(e)} {0} a perdu un fragment d'archotechnologie noire. vous pouvez le récupérer pour vous en servir.</MessageShardDropped>
+  <MessageShardDropped>{0_gender ? un : une : un(e)} {0} a perdu un fragment d'archotechnologie noire. Vous pouvez le récupérer pour vous en servir.</MessageShardDropped>
   
   <!-- Blood rain -->
   <!-- EN: The blood rain has driven {0_nameIndef} into a berserk rage! -->
@@ -655,7 +655,7 @@
   <!-- EN: Cannot slaughter: {PAWN_labelShort} does not have flesh. -->
   <MessageSlaughterNoFlesh>Abattage impossible : {PAWN_labelShort} n'a pas de chair.</MessageSlaughterNoFlesh>
   <!-- EN: Cannot slaughter: {PAWN_labelShort} is too large. -->
-  <MessageSlaughterTooBig>Abattage : {PAWN_labelShort} est {0_gender ? grand : grande : grand(e)}.</MessageSlaughterTooBig>
+  <MessageSlaughterTooBig>Abattage : {PAWN_labelShort} est trop {0_gender ? grand : grande : grand(e)}.</MessageSlaughterTooBig>
   
   <!-- Labyrinth -->
   <!-- EN: Entering the labyrinth -->

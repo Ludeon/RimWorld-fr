@@ -260,10 +260,10 @@
     <li>mapContents->des esquisses rapides des [mapSubject] [mapSubjectAdj]</li>
     <li>mapContents->des esquisses rapides des [mapSubject_feminine] [mapSubjectAdj_feminine]</li>
     <li>mapContents->des listes des [mapSubject] remarquables. La liste la plus longue est intitulée '[AdjectiveBadass]!' Il est encerclé à l'encre rouge</li>
-    <li>mapContents->des bordures brûlées et des lignes tachées. La carte centrale montre des [mapSubject] [mapSubjectAdj] mais les lignes sont obscurcies par des tâche de [stainAnyIndef]</li>
-    <li>mapContents->des bordures brûlées et des lignes tachées. La carte centrale montre des [mapSubject_feminine] [mapSubjectAdj_feminine] mais les lignes sont obscurcies par des tâche de [stainAnyIndef]</li>
-    <li>mapContents->des bordures brûlées et des lignes tachées. La carte centrale montre des [mapSubject] [mapSubjectAdj] mais les lignes sont obscurcies par des tâche d'[stain_vowel]</li>
-    <li>mapContents->des bordures brûlées et des lignes tachées. La carte centrale montre des [mapSubject_feminine] [mapSubjectAdj_feminine] mais les lignes sont obscurcies par des tâche d'[stain_vowel]</li>
+    <li>mapContents->des bordures brûlées et des lignes tachées. La carte centrale montre des [mapSubject] [mapSubjectAdj] mais les lignes sont obscurcies par des taches de [stainAnyIndef]</li>
+    <li>mapContents->des bordures brûlées et des lignes tachées. La carte centrale montre des [mapSubject_feminine] [mapSubjectAdj_feminine] mais les lignes sont obscurcies par des taches de [stainAnyIndef]</li>
+    <li>mapContents->des bordures brûlées et des lignes tachées. La carte centrale montre des [mapSubject] [mapSubjectAdj] mais les lignes sont obscurcies par des taches d'[stain_vowel]</li>
+    <li>mapContents->des bordures brûlées et des lignes tachées. La carte centrale montre des [mapSubject_feminine] [mapSubjectAdj_feminine] mais les lignes sont obscurcies par des taches d'[stain_vowel]</li>
     <li>mapContents->de nouveaux diagrammes à chaque page. Certains diagrammes détaillent les [mapSubject], dont la plus grande est indéniablement [mapSubjectAdj]</li>
     <li>mapContents->un mélange de fantastique des [mapSubject] et des [mapSubject] historique</li>
     <li>mapContents->des dizaines de diagrammes anciens des [mapSubject] [mapSubjectAdj]</li>
@@ -404,8 +404,8 @@
     <li>smell_vowel->amande</li>
     <li>smell->désinfectant</li>
     <li>smell_vowel->excrément de [Animal]</li>
-    <li>conditionStains->Des entailles et des tâches de [stainAnyIndef] obscurcissent certains détails, ce qui rend la lecture difficile.</li>
-    <li>conditionStains->Des entailles et des tâches d'[stain_vowel] obscurcissent certains détails, ce qui rend la lecture difficile.</li>
+    <li>conditionStains->Des entailles et des taches de [stainAnyIndef] obscurcissent certains détails, ce qui rend la lecture difficile.</li>
+    <li>conditionStains->Des entailles et des taches d'[stain_vowel] obscurcissent certains détails, ce qui rend la lecture difficile.</li>
     <li>conditionStains->Les tâches de [stainAnyIndef] et les traces de brûlures témoignent d'une utilisation régulière dans des conditions difficiles.</li>
     <li>conditionStains->Les tâches d'[stain_vowel] et les traces de brûlures témoignent d'une utilisation régulière dans des conditions difficiles.</li>
     <li>conditionStains->Les diagrammes sont obscurcis par ce qui semble être du [stain].</li>
@@ -435,8 +435,8 @@
     <li>maybe_authorInfo->\n\n[authorInfo]</li>
     <li>authorInfo->On ignore qui est à l'origine de cette carte.</li>
     <li>authorInfo->La carte a été créée par [ANYPAWN_nameFull], {ANYPAWN_gender ? un : une : un(e)} [ANYPAWN_kind] de [ANYPAWN_factionName].</li>
-    <li>authorInfo->[noteLocation], la carte est signée par [ANYPAWN_nameIndef] {ANYPAWN_gender ? "le [PersonJob]" : la [PersonJob_Feminine] : le/la [PersonJob]}.</li>
-    <li>authorInfo->La carte est accompagnée d'une petite biographie de son auteur, [ANYPAWN_nameIndef] {ANYPAWN_gender ? le : "la " : "le/la "}[ANYPAWN_kind].</li>
+    <li>authorInfo->[noteLocation], la carte est signée par [ANYPAWN_nameIndef] {ANYPAWN_gender ? le [PersonJob] : la [PersonJob_Feminine] : le/la [PersonJob]}.</li>
+    <li>authorInfo->La carte est accompagnée d'une petite biographie de son auteur, [ANYPAWN_nameIndef] {ANYPAWN_gender ? le : la : le/la} [ANYPAWN_kind].</li>
     <li>authorInfo->L'{ANYPAWN_gender ? ancien détenteur : ancienne détentrice : ancien(ne) détenteur(trice)} de cette carte semble avoir été {ANYPAWN_gender ? un dénommé : une dénommée : un(e) dénommé(e)} [ANYPAWN_nameIndef].</li>
     <li>authorInfo->Cette carte a appartenu à {ANYPAWN_gender ? un : une : un(e)} [ANYPAWN_kind] anonyme. Les marques suggèrent qu'[ANYPAWN_pronoun] était membre de [ANYPAWN_factionName].</li>
     <li>has->a</li>

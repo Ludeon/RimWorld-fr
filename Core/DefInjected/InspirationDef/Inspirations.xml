@@ -9,7 +9,7 @@
   <Frenzy_Go.beginLetter>[PAWN_nameIndef] marchera plus vite durant les 8 prochains jours.</Frenzy_Go.beginLetter>
   <Frenzy_Go.beginLetterLabel>Frénésie de mouvement</Frenzy_Go.beginLetterLabel>
   <!-- EN: {0} is no longer inspired (go frenzy). -->
-  <Frenzy_Go.endMessage>{0} n'est plus inspir{0_gender ? é : ée : é(e)}. Sa frénésie de mouvement a cessé.</Frenzy_Go.endMessage>
+  <Frenzy_Go.endMessage>{0} n'est plus inspir{PAWN_gender ? é : ée : é(e)}. Sa frénésie de mouvement a cessé.</Frenzy_Go.endMessage>
   
   <!-- EN: shoot frenzy -->
   <Frenzy_Shoot.label>frénésie de tir</Frenzy_Shoot.label>
@@ -19,7 +19,7 @@
   <Frenzy_Shoot.beginLetter>La précision de [PAWN_nameIndef] avec les armes à distance sera améliorée durant les 8 prochains jours.</Frenzy_Shoot.beginLetter>
   <Frenzy_Shoot.beginLetterLabel>Frénésie de tir</Frenzy_Shoot.beginLetterLabel>
   <!-- EN: {0} is no longer inspired (shoot frenzy). -->
-  <Frenzy_Shoot.endMessage>{0} n'est plus inspir{0_gender ? é : ée : é(e)}. Sa frénésie de tir a cessé.</Frenzy_Shoot.endMessage>
+  <Frenzy_Shoot.endMessage>{0} n'est plus inspir{PAWN_gender ? é : ée : é(e)}. Sa frénésie de tir a cessé.</Frenzy_Shoot.endMessage>
   
   <!-- EN: work frenzy -->
   <Frenzy_Work.label>frénésie de travail</Frenzy_Work.label>
@@ -29,7 +29,7 @@
   <Frenzy_Work.beginLetter>[PAWN_nameIndef] travaillera plus vite durant les 8 prochains jours.</Frenzy_Work.beginLetter>
   <Frenzy_Work.beginLetterLabel>Frénésie de travail</Frenzy_Work.beginLetterLabel>
   <!-- EN: {0} is no longer inspired (work frenzy). -->
-  <Frenzy_Work.endMessage>{0} n'est plus inspir{0_gender ? é : ée : é(e)}. Sa frénésie de travail a cessé.</Frenzy_Work.endMessage>
+  <Frenzy_Work.endMessage>{0} n'est plus inspir{PAWN_gender ? é : ée : é(e)}. Sa frénésie de travail a cessé.</Frenzy_Work.endMessage>
   
   <!-- EN: inspired creativity -->
   <Inspired_Creativity.label>illumination artistique</Inspired_Creativity.label>
@@ -49,7 +49,7 @@
   <Inspired_Recruitment.beginLetter>[PAWN_nameIndef] recrutera à coup sûr le prochain prisonnier à qui [PAWN_pronoun] parlera, peu importe la difficulté du recrutement.\n\nCette inspiration s'arrêtera après 8 jours, ou quand le prisonnier sera recruté.</Inspired_Recruitment.beginLetter>
   <Inspired_Recruitment.beginLetterLabel>Tactique de recrutement</Inspired_Recruitment.beginLetterLabel>
   <!-- EN: {0} is no longer inspired (inspired recruitment). -->
-  <Inspired_Recruitment.endMessage>{0} n'est plus inspir{0_gender ? é : ée : é(e)} par une tactique de recrutement.</Inspired_Recruitment.endMessage>
+  <Inspired_Recruitment.endMessage>{0} n'est plus inspir{PAWN_gender ? é : ée : é(e)} par une tactique de recrutement.</Inspired_Recruitment.endMessage>
   
   <!-- EN: inspired surgery -->
   <Inspired_Surgery.label>lucidité propice à la chirurgie</Inspired_Surgery.label>
@@ -59,7 +59,7 @@
   <Inspired_Surgery.beginLetter>Les chances de succès de la prochaine opération chirurgicale que [PAWN_nameIndef] réalisera seront doublées. Il reste cependant une petite chance d'échec.\n\nCet état d'esprit ne durera que 8 jours ou jusqu'à ce que l'opération soit finie.</Inspired_Surgery.beginLetter>
   <Inspired_Surgery.beginLetterLabel>Sérénité propice à la chirurgie</Inspired_Surgery.beginLetterLabel>
   <!-- EN: {0} is no longer inspired (inspired surgery). -->
-  <Inspired_Surgery.endMessage>{0} n'est plus inspir{0_gender ? é : ée : é(e)} par les opérations chirurgicales.</Inspired_Surgery.endMessage>
+  <Inspired_Surgery.endMessage>{0} n'est plus inspir{PAWN_gender ? é : ée : é(e)} par les opérations chirurgicales.</Inspired_Surgery.endMessage>
   
   <!-- EN: inspired taming -->
   <Inspired_Taming.label>inspiration pour le dressage</Inspired_Taming.label>
@@ -68,7 +68,7 @@
   <!-- EN: [PAWN_pronoun] will successfully tame the next animal regardless of difficulty.\n\nThe inspiration will end after 8 days, or when an animal was tamed. -->
   <Inspired_Taming.beginLetter>[PAWN_nameIndef] réussira à apprivoiser l'animal suivant, quelle que soit la difficulté.\n\nSon inspiration se terminera après 8 jours, ou dès qu'un animal sera apprivoisé.</Inspired_Taming.beginLetter>
   <!-- EN: {0} is no longer inspired (inspired taming). -->
-  <Inspired_Taming.endMessage>{0} n'est plus inspir{0_gender ? é : ée : é(e)} par le dressage.</Inspired_Taming.endMessage>
+  <Inspired_Taming.endMessage>{0} n'est plus inspir{PAWN_gender ? é : ée : é(e)} par le dressage.</Inspired_Taming.endMessage>
   
   <!-- EN: inspired trade -->
   <Inspired_Trade.label>inspiration pour une stratégie de négociation</Inspired_Trade.label>
@@ -78,6 +78,6 @@
   <Inspired_Trade.beginLetter>[PAWN_nameIndef] obtiendra un bonus significatif sur les prix la prochaine fois qu'[PAWN_pronoun] commercera.\n\nSon inspiration s'arrêtera après 8 jours, ou à la fin de la négociation.</Inspired_Trade.beginLetter>
   <Inspired_Trade.beginLetterLabel>Stratégie de négociation</Inspired_Trade.beginLetterLabel>
   <!-- EN: {0} is no longer inspired (inspired trade). -->
-  <Inspired_Trade.endMessage>{0} n'est plus inspir{0_gender ? é : ée : é(e)} par la négociation.</Inspired_Trade.endMessage>
+  <Inspired_Trade.endMessage>{0} n'est plus inspir{PAWN_gender ? é : ée : é(e)} par la négociation.</Inspired_Trade.endMessage>
   
 </LanguageData>

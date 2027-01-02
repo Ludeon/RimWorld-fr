@@ -53,7 +53,7 @@
   <!-- EN: Tynan's X -->
   <TynansX>X de Tynan</TynansX>
   <!-- EN: Tynan's design book -->
-  <TynansDesignBook>Livre sur le design de jeux videos par Tynan</TynansDesignBook>
+  <TynansDesignBook>Livre sur le design de jeux vidéo par Tynan</TynansDesignBook>
   <!-- EN: Help translate RimWorld -->
   <HelpTranslate>Aidez-nous à traduire RimWorld</HelpTranslate>
   <!-- EN: Create world -->
@@ -223,7 +223,7 @@
   <!-- EN: All disabled mods -->
   <AllDisabledMods>Tous les mods désactivés</AllDisabledMods>
   <!-- EN: All incompatible mods -->
-  <AllIncompatibleMods>Tous les mods incompatible</AllIncompatibleMods>
+  <AllIncompatibleMods>Tous les mods incompatibles</AllIncompatibleMods>
   <!-- EN: Workshop page -->
   <WorkshopPage>Page du Workshop</WorkshopPage>
   <!-- EN: Upload to Steam Workshop -->
@@ -279,7 +279,7 @@
   <!-- EN: This mod was made for a newer version of RimWorld than this, and will probably not work correctly. -->
   <ModNotMadeForThisVersion_Newer>Ce mod a été fait pour une nouvelle version de RimWorld, il ne fonctionnera peut-être pas correctement.</ModNotMadeForThisVersion_Newer>
   <!-- EN: Mod needs properly formatted supported version information in About.xml. Like this: <supportedVersions><li>{0}</li></supportedVersions> - <targetVersion> is deprecated. Check log for further information. -->
-  <MessageModNeedsWellFormattedTargetVersion>Le mod nécessite une liste de versions supportées correctement formatée dans About.xml. Comme ceci : {0}. Le tag est obsolète. Vérifiez le fichier journal pour plus d'information.</MessageModNeedsWellFormattedTargetVersion>
+  <MessageModNeedsWellFormattedTargetVersion>Le mod nécessite une liste de versions supportées correctement formatée dans About.xml. Comme ceci : &lt;supportedVersions>&lt;li>{0}&lt;/li>&lt;/supportedVersions>. Le tag &lt;targetVersion> est obsolète. Vérifiez le fichier journal pour plus d'information.</MessageModNeedsWellFormattedTargetVersion>
   <!-- EN: Mod needs a unique, properly formatted packageId in About.xml. It must must meet following requirements:\n\n  - Alphanumeric characters and dot only.\n  - No spaces.\n  - At least one dot.\n  - No repeated dots in a row, or starting or ending with a dot.\n  - 60 characters or less.\n  - Cannot contain word "Ludeon".\n\nFor example:\n<packageId>AuthorName.ModName</packageId>\n<packageId>AuthorName.ModName.Specific</packageId> -->
   <MessageModNeedsWellFormattedPackageId>Le mod a besoin d'un packageId unique et correctement formaté dans About.xml. Il doit répondre aux exigences suivantes :\n\n - Caractères alphanumériques et point uniquement.\n - Pas d'espaces.\n - Au moins un point.\n - Pas de points répétés à la suite, ou une ID commençant ou se terminant par un point.\n - 60 caractères ou moins.\n - Ne peut pas contenir le mot "Ludeon".\n\nPar exemple :\nAuthorName.ModName\nAuthorName.ModName.Specific</MessageModNeedsWellFormattedPackageId>
   <!-- EN: This mod has issues in LoadFolders.xml, that you need to resolve before uploading: -->
@@ -297,7 +297,7 @@
   <!-- EN: Invalid version order: 'default' should be defined first. -->
   <ModLoadFolderOutOfOrderDefault>Ordre de version non valide : «par défaut» doit être défini en premier.</ModLoadFolderOutOfOrderDefault>
   <!-- EN: Using 'default' in load folders is deprecated. Please define folders for each version using the <v...> tags. -->
-  <ModLoadFolderDefaultDeprecated>L'utilisation de "default" dans les dossiers de chargement est obsolète. Veuillez définir des dossiers pour chaque version à l'aide des balises  &lt;v…></ModLoadFolderDefaultDeprecated>
+  <ModLoadFolderDefaultDeprecated>L'utilisation de "default" dans les dossiers de chargement est obsolète. Veuillez définir des dossiers pour chaque version à l'aide des balises &lt;v…></ModLoadFolderDefaultDeprecated>
   <!-- EN: Version {0} is defined in load folders, but is not listed in 'supportedVersions' of mod's About.xml. -->
   <ModLoadFolderDefinesUnsupportedGameVersion>La version {0} est définie dans les dossiers de chargement, mais n'est pas répertoriée dans les 'versions prises en charge' du mod About.xml.</ModLoadFolderDefinesUnsupportedGameVersion>
   <!-- EN: Drag to reorder -->
@@ -329,7 +329,7 @@
   <!-- EN: All text fields must be filled. -->
   <TextFieldsMustBeFilled>Tous les champs de texte doivent être remplis.</TextFieldsMustBeFilled>
   <!-- EN: Are you sure you want to upload this to the Steam Workshop?\n\nYou must agree to the Steam Workshop terms of service. Find the full terms here:\n\nhttp://steamcommunity.com/sharedfiles/workshoplegalagreement -->
-  <ConfirmSteamWorkshopUpload>Êtes-vous sûr de vouloir envoyer cela au Steam Workshop ?\n\nVous devez agréer aux conditions de service Steam Workshop. Lisez toutes les conditions ici :\n\nhttp://steamcommunity.com/sharedfiles/workshoplegalagreement</ConfirmSteamWorkshopUpload>
+  <ConfirmSteamWorkshopUpload>Êtes-vous sûr de vouloir envoyer cela au Steam Workshop ?\n\nVous devez accepter les conditions d'utilisation du Steam Workshop. Lisez toutes les conditions ici :\n\nhttp://steamcommunity.com/sharedfiles/workshoplegalagreement</ConfirmSteamWorkshopUpload>
   <!-- EN: Obviously you should only upload content that you created yourself.\n\nDid you create this content yourself? -->
   <ConfirmContentAuthor>Évidemment, vous devez envoyer du contenu que vous avez vous-même créé.\n\nAvez-vous créé ce contenu vous-même ?</ConfirmContentAuthor>
   <!-- EN: Incompatible -->
@@ -357,13 +357,13 @@
   <!-- EN: Reload anytime mode -->
   <ReloadAnytimeMode>Mode Rechargeable à tout moment</ReloadAnytimeMode>
   <!-- EN: Please choose commitment mode or reload anytime mode. -->
-  <MustChoosePermadeath>Merci de choisir le mode Engagement ou Rechargeable à tout moment</MustChoosePermadeath>
+  <MustChoosePermadeath>Merci de choisir le mode Engagement ou Rechargeable à tout moment.</MustChoosePermadeath>
   <!-- EN: You can save and load the game at any time.\n\nThis is a good choice if you're still learning the game, if it fits your personal playstyle, if you're using mods that may break your game, or if you intend to self-enforce commitment mode. -->
   <ReloadAnytimeModeInfo>En mode Rechargeable à tout moment, vous pouvez sauvegarder et recharger le jeu à n'importe quel moment.\n\nC'est un bon choix si vous êtes toujours en phase d'apprentissage, si cela correspond à votre style de jeu ou à vos objectifs, si vous utilisez des mods qui pourraient compromettre votre partie, ou si vous comptez vous entrainer pour le mode Engagement.</ReloadAnytimeModeInfo>
   <!-- EN: You can only save when quitting the game.\n\nSince RimWorld is a story generator, even losing all but one person is not the end of the game - it's part of the story. The game is designed to allow recovery after losses.\n\nPlaying out these terrible situations makes a story with both tragedy and triumph. It's the way RimWorld was designed to be played.\n\nThere's a reason Luke Skywalker didn't quit and reload when his family got killed - loss and recovery is dramatic. -->
   <PermadeathModeInfo>En mode Engagement, un seul emplacement de sauvegarde est utilisable, et vous ne pourrez sauvegarder qu'en quittant la partie. Vous ne pourrez pas recharger le jeu pour réparer une erreur.\n\nTant qu'un personnage reste debout, le jeu continue. Récupérer de ces terribles situations construit une histoire avec des tragédies et des triomphes.\n\nC'est de cette manière que RimWorld est supposé être joué, où chaque évènement dramatique, qu'il soit tragique ou bienheureux, sera vécu avec toutes ses conséquences !</PermadeathModeInfo>
   <!-- EN: Storyteller and playstyle can be changed any time. -->
-  <CanChangeStorytellerSettingsDuringPlay>Narrateur IA et style de jeu modifiables à tout moment</CanChangeStorytellerSettingsDuringPlay>
+  <CanChangeStorytellerSettingsDuringPlay>Narrateur IA et style de jeu modifiables à tout moment.</CanChangeStorytellerSettingsDuringPlay>
 
   <!-- custom difficulty settings -->
   <!-- EN: Custom playstyle settings -->
@@ -474,7 +474,7 @@
   <!-- EN: Insect spawning rate -->
   <Difficulty_EnemyReproductionRateFactor_Label>Taux de ponte des insectes</Difficulty_EnemyReproductionRateFactor_Label>
   <!-- EN: Adjust the rate at which existing insect hives spawn new insects. Lower values means more time between spawn events.\n\nThis does not affect whether infestations can occur - only the speed at which active hives produce insects. -->
-  <Difficulty_EnemyReproductionRateFactor_Info>Ajuste la vitesse à laquelle les ruches d'insectes existantes génèrent de nouveaux insectes. Des valeurs plus basses signifient plus de temps entre les naissances.\n\nCela n'affecte pas la probabilité d'apparatition des infestations, seulement la vitesse à laquelle les ruches actives produisent des insectes.</Difficulty_EnemyReproductionRateFactor_Info>
+  <Difficulty_EnemyReproductionRateFactor_Info>Ajuste la vitesse à laquelle les ruches d'insectes existantes génèrent de nouveaux insectes. Des valeurs plus basses signifient plus de temps entre les naissances.\n\nCela n'affecte pas la probabilité d'apparition des infestations, seulement la vitesse à laquelle les ruches actives produisent des insectes.</Difficulty_EnemyReproductionRateFactor_Info>
   <!-- EN: Deep drilling infestations -->
   <Difficulty_DeepDrillInfestationChanceFactor_Label>Infestations par forage</Difficulty_DeepDrillInfestationChanceFactor_Label>
   <!-- EN: Adjust the chance that deep drilling will trigger an infestation. -->
@@ -539,7 +539,7 @@
   <!-- EN: Low pop conversion boost -->
   <Difficulty_LowPopConversionBoost_Label>Bonus de conversion (faible pop.)</Difficulty_LowPopConversionBoost_Label>
   <!-- EN: With a single colonist of the player's starting ideoligion, conversion chance to their ideoligion is multiplied by this amount. Conversion attempts against them have their impact divided by that amount.\n\nWith two colonists of the player's starting ideoligion, the effect is halved.\n\nWith three or more colonists of the player's starting ideoligion, this has no effect. -->
-  <Difficulty_LowPopConversionBoost_Info>Avec un seul colon de l'idéologion de départ du joueur, les probabilités de conversion vers son idéologion sont multipliées par ce montant. Les tentatives de conversion contre eux sont divisées par ce montant.\n\nAvec deux colons de l'idéologion de départ du joueur, l'effet est réduit de moitié.\n\nAvec trois colons ou plus de l'idéologion de départ du joueur, cela n'a aucun effet.</Difficulty_LowPopConversionBoost_Info>
+  <Difficulty_LowPopConversionBoost_Info>Avec un seul colon de l'idéoligion de départ du joueur, les probabilités de conversion vers son idéoligion sont multipliées par ce montant. Les tentatives de conversion contre eux sont divisées par ce montant.\n\nAvec deux colons de l'idéoligion de départ du joueur, l'effet est réduit de moitié.\n\nAvec trois colons ou plus de l'idéoligion de départ du joueur, cela n'a aucun effet.</Difficulty_LowPopConversionBoost_Info>
 
   <!-- Site select -->
   <!-- EN: Select starting site -->
